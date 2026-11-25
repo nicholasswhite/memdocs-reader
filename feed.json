@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-21T02:37:07.740014Z",
-  "latest_commit_at": "2026-11-21T02:36:22Z",
+  "generated_at": "2026-11-25T20:32:49.925839Z",
+  "latest_commit_at": "2026-11-25T20:32:04Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,42 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 10994,
+  "total_updates": 10995,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "a909822ad720-dc818ba7dc17",
+      "observed_at": "2026-11-25T20:32:04Z",
+      "observed_date": "2026-11-25",
+      "commit_sha": "a909822ad720b3c77410cf192acc59ebeef4b5c9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a909822ad720b3c77410cf192acc59ebeef4b5c9",
+      "title": "Microsoft Intune for US Government GCC High and DoD service description",
+      "summary": "The captured documentation changed in “Intune features not available in GCC High and DoD”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "| [Microsoft Store for Business](https://learn.microsoft.com/en-us/windows/configuration/store/?tabs=intune) | n/a |",
+      "after": "| [Microsoft Store](https://learn.microsoft.com/en-us/windows/configuration/store/?tabs=intune) | n/a |",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/fundamentals/government-service.md",
+          "title": "Microsoft Intune for US Government GCC High and DoD service description",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/government-service",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/bf04d14d7e36191dd3d5b6cfa1aaf02de94f1244/intune/fundamentals/government-service.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a909822ad720b3c77410cf192acc59ebeef4b5c9/intune/fundamentals/government-service.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
     {
       "id": "bf04d14d7e36-db98b04c6afe",
       "observed_at": "2026-11-21T02:36:22Z",
@@ -31376,54 +31407,6 @@
             "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
             "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
           ],
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "6e26907cb50b-1c0bb275ba38",
-      "observed_at": "2026-10-29T19:33:30Z",
-      "observed_date": "2026-10-29",
-      "commit_sha": "6e26907cb50baec2f6e21e68208bc969fbd9475b",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6e26907cb50baec2f6e21e68208bc969fbd9475b",
-      "title": "Overview of Windows Autopilot device preparation",
-      "summary": "The captured documentation changed in “Requirements; Process overview”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Device Preparation",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Windows Autopilot device preparation is used to set up and configure new devices, getting them ready for productive use. Windows Autopilot device preparation aims to simplify device deployment by delivering consistent configurations, enhancing the overall setup speed, and improving troubleshooting capabilities.\nThis article explores the capabilities of the Windows Autopilot device preparation, its benefits for administrators, and the user experience it offers including:\n- Reducing the time IT spends on deploying devices.\n- Reducing the infrastructure required to maintain the devices.\n- Maximizing ease of use for all types of end users.\n- Improved troubleshooting.\n- Near real-time deployment status and monitoring.\n- Microsoft Entra ID - only Microsoft Entra join is supported.\n- If the device is registered as a Windows Autopilot device, which deployment runs depends on the device's association state. If the device isn't associated with the tenant, the Windows Autopilot profile takes precedence. If the device is associated, device association takes precedence and the Windows Autopilot device preparation deployment runs. To use Windows Autopilot device preparation on a registered device without associating it, first [deregister the device](../registration-overview.md#deregister-a-device).\nWhen new Windows devices are initially deployed, Windows Autopilot device preparation uses the OEM-optimized version of Windows client. The OEM-optimized version of Windows client is preinstalled on the device, so custom images and drivers don't need to be maintained for every device model. Instead of re-imaging the device, with Windows Autopilot device preparation, the existing Windows installation can be transformed into a \"business-ready\" state that can:\nWindows Autopilot device prepara\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Use Windows Autopilot device preparation to set up and configure new devices, getting them ready for productive use. Windows Autopilot device preparation aims to simplify device deployment by delivering consistent configurations, enhancing the overall setup speed, and improving troubleshooting capabilities.\nThis article explores the capabilities of the Windows Autopilot device preparation, its benefits for administrators, and the user experience it offers.\n- Reduce the time IT spends on deploying devices.\n- Reduce the infrastructure required to maintain the devices.\n- Maximize ease of use for all types of end users.\n- Improve troubleshooting.\n- Achieve near real-time deployment status and monitoring.\n- Microsoft Entra ID. Only Microsoft Entra join is supported.\n- If the device is registered as a Windows Autopilot device, which deployment runs depends on the device's association state.\n\n  - If the device isn't associated with the tenant, the Windows Autopilot profile takes precedence.\n  - If the device is associated, device association takes precedence and the Windows Autopilot device preparation deployment runs.\n\n  To use Windows Autopilot device preparation on a registered device without associating it, first [deregister the device](../registration-overview.md#deregister-a-device).\nWhen new Windows devices are initially deployed, Windows Autopilot device preparation uses the OEM-optimized version of Windows client. The OEM-optimized version of Windows client is preinstalled on the device. You don't need to maintain custom images and drivers for every device model. Instead of re-imaging the device, by using Windows Autopilot device preparation, you can transform the existing Windows installation into a *business-ready* state that can:\nWindows Autopilot device preparatio\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/device-preparation/overview.md",
-          "title": "Overview of Windows Autopilot device preparation",
-          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/overview",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/c957dc5ea0665f71b581749dc5b121b6ab44c6e2/autopilot/device-preparation/overview.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6e26907cb50baec2f6e21e68208bc969fbd9475b/autopilot/device-preparation/overview.md"
-        }
-      ],
-      "lines_added": 61,
-      "lines_removed": 52,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Windows Autopilot device preparation is used to set up and configure new devices, getting them ready for productive use.",
-          "after": "Learn how Windows Autopilot device preparation sets up and configures new devices, getting them ready for productive use.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-08-07T00:00:00Z",
-          "after": "2026-10-21T00:00:00Z",
           "first_captured": false
         }
       ],
