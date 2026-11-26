@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T20:32:49.925839Z",
-  "latest_commit_at": "2026-11-25T20:32:04Z",
+  "generated_at": "2026-11-26T02:37:24.843746Z",
+  "latest_commit_at": "2026-11-26T02:36:42Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,134 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 10995,
+  "total_updates": 10997,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "14425698de37-8ba401c5db58",
+      "observed_at": "2026-11-26T02:36:42Z",
+      "observed_date": "2026-11-26",
+      "commit_sha": "14425698de375707fc34e26739be4e26df1f6da3",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/14425698de375707fc34e26739be4e26df1f6da3",
+      "title": "Intune operated by 21Vianet in China",
+      "summary": "The captured documentation changed in “Features differences in Intune operated by 21Vianet; Intune features not available in Intune operated by 21Vianet”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "## Feature differences in Intune operated by 21Vianet\nBecause the China services are operated by a partner from inside China, there are some feature differences with Intune.\n- Intune operated by 21Vianet only supports standalone deployments. Customers can use co-management to attach their existing Configuration Manager deployment to the Microsoft Intune cloud.\n- Migrations from public clouds to sovereign clouds aren't supported. Customers interested in moving to Intune operated by 21Vianet must migrate manually.\n- The tenant attach feature (syncing devices to Intune without enrollment to support cloud console scenarios) isn't currently supported.\n- Derived Credentials aren't supported with Intune operated by 21Vianet.\n- Windows device management is supported using the modern MDM channel.\n- Intune operated by 21Vianet doesn't support on-premises Exchange Connector.\n- Intune operated by 21Vianet doesn't support [Microsoft Store for Business](https://learn.microsoft.com/en-us/lifecycle/announcements/microsoft-store-for-business-education-retiring).\n- [Windows Autopilot](../../autopilot/overview.md) features, including Autopilot with co-management, aren't supported with Intune operated by 21Vianet. [Windows Autopilot Device Preparation](../../autopilot/device-preparation/overview.md) is available on Intune operated by 21Vianet in China cloud.\n  To learn more about the differences, see [Compare Autopilot solutions](../../autopilot/device-preparation/compare.md).\n- Intune operated by 21Vianet supports the Company Portal for Windows app. Use WinGet to download the Company portal package and dependencies and then deploy as a Line-of-Business app using Intune. [Use the WinGet tool to install and manage applications](https://learn.microsoft.com/en-us/windows/package-manager/winge\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "## Features differences in Intune operated by 21Vianet\nThe following features are available in Intune operated by 21Vianet. The table describes differences from the commercial service.\n| Feature | Availability |\n| --- | --- |\n| **Deployments and co-management** | Only standalone Intune deployments are supported. You can use co-management to attach an existing Configuration Manager deployment to Intune.   For more information, see [Co-management for Windows devices](../configmgr/comanage/overview.md). |\n| **Windows device management** | Supported through the modern mobile device management (MDM) channel.   For more information, see [Windows enrollment methods](../device-enrollment/windows/guide.md). |\n| **Company Portal for Windows** | Supported. Use WinGet to download the Company Portal package and dependencies, then deploy it as a line-of-business app through Intune.   For more information, see [Use the WinGet tool to install and manage applications](https://learn.microsoft.com/en-us/windows/package-manager/winget/). |\n| **Company Portal for Android** | The app uses Google Mobile Services (GMS) to communicate with Intune. Because Google Play services are unavailable in China, some tasks can take up to 8 hours to finish.   For more information, see [Limitations of Intune management when GMS is unavailable](../app-management/manage-without-gms.md#limitations-of-intune-management-when-gms-is-unavailable). |\n| **Company Portal client experience** | The client experience can differ in China to meet local regulations and provide improved functionality.   For more information, see [Install Company Portal in People's Republic of China](../user-help/company-portal/install-android-china.md). |\n| **Mobile Application Management (MAM)** | Availability depends on whether the apps a\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/china.md",
+          "title": "Intune operated by 21Vianet in China",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/china",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a909822ad720b3c77410cf192acc59ebeef4b5c9/intune/fundamentals/china.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/14425698de375707fc34e26739be4e26df1f6da3/intune/fundamentals/china.md"
+        }
+      ],
+      "lines_added": 77,
+      "lines_removed": 32,
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Intune operated by 21Vianet in China.",
+          "after": "Review supported, unavailable, and planned features in Microsoft Intune operated by 21Vianet to plan device and app management in China.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-10-16T00:00:00Z",
+          "after": "2026-11-24T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "ms.topic",
+          "label": "Topic classification",
+          "before": "article",
+          "after": "concept-article",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "14425698de37-dc818ba7dc17",
+      "observed_at": "2026-11-26T02:36:42Z",
+      "observed_date": "2026-11-26",
+      "commit_sha": "14425698de375707fc34e26739be4e26df1f6da3",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/14425698de375707fc34e26739be4e26df1f6da3",
+      "title": "Microsoft Intune for US Government GCC High and DoD service description",
+      "summary": "The captured documentation changed in “Intune features planned for GCC High and DoD”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The following features are currently not available and aren't supported in GCC High and DoD clouds. Planning is started to support these features for GCC High and DoD environments. If ETAs are available, then they're listed.",
+      "after": "The following features are currently not available and aren't supported in GCC High and DoD clouds. This list is not comprehensive and is provided as directional guidance into key planned investments. Plans, target dates, and capabilities are subject to change. As features become generally available, or are cancelled or postponed, information will be removed from this list.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/fundamentals/government-service.md",
+          "title": "Microsoft Intune for US Government GCC High and DoD service description",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/government-service",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a909822ad720b3c77410cf192acc59ebeef4b5c9/intune/fundamentals/government-service.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/14425698de375707fc34e26739be4e26df1f6da3/intune/fundamentals/government-service.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
     {
       "id": "a909822ad720-dc818ba7dc17",
       "observed_at": "2026-11-25T20:32:04Z",
@@ -31274,139 +31397,6 @@
           "label": "Document date",
           "before": "2026-09-30T00:00:00Z",
           "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "7535f504cef1-1b095ce07f09",
-      "observed_at": "2026-11-07T13:27:23Z",
-      "observed_date": "2026-11-07",
-      "commit_sha": "7535f504cef1a1425225907f65b83804426feded",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/7535f504cef1a1425225907f65b83804426feded",
-      "title": "What's new in Microsoft Intune",
-      "summary": "The captured documentation changed in “Week of October 26, 2026 (Service release 2610); Week of June 15, 2026”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "iOS/iPadOS",
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "What's new",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "In the Intune admin center, the **Devices** &gt; **All Devices** &gt; select a device page is redesigned and available for you to preview. This feature was available in the [2604 service release](#preview-the-new-device-page-in-the-intune-admin-center-preview).\nWith the release of 26.4, Apple deprecated several intelligence-related settings in the MDM restrictions payload. To manage these settings, use the [DDM configurations released in March 2026](#new-updates-to-the-apple-settings-catalog-) instead.\n## Week of April 27, 2026 (Service release 2604)\n\n### Advanced capabilities\n\n#### Expanded support for Endpoint Privilege Management support approved elevation requests\n\nIntune's Endpoint Privilege Management (EPM) now supports [support approved elevation requests](../epm/manage-support-approvals.md) from all users of a device. This update expands the utility of support approved file elevations and helps to improve scenarios that involve shared devices.\n\nPreviously, file elevation requests that require support approval were supported from only a device's primary user or the user who enrolled the device.\n\nFor more information about this type of elevation request, see [Support approved file elevations for Endpoint Privilege Management](../epm/manage-support-approvals.md).\n\n### Device configuration\n\n#### Configure credential manager permissions for Android Enterprise devices\n\nYou can now control which applications act as system-level credential providers on managed Android Enterprise devices running Android 14 and higher. Credential providers are responsible for password autofill and passkey storage.\n\nTo configure credential manager permissions, go to **Apps** &gt; **Android** &gt; **Configuration** &gt; **Managed Devices** and choose **Android Enterprise** as the platform t\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "## Week of October 26, 2026 (Service release 2610)\n\n### App management\n\n#### Manage referenced apps on AOSP devices\n\nMicrosoft Intune now supports AOSP referenced app type that lets you identify an app by package name instead of uploading an APK on AOSP devices. You can assign Required or Uninstall intent to OEM, preloaded, or externally deployed apps that already exist on supported AOSP devices. Required makes an existing app unhidden, while Uninstall hides it. You'll also be able to target referenced apps with JSON-based app configuration policies; Configuration designer and Connected Apps won't be supported. This capability will help organizations manage device-resident apps without adding a new app distribution path.\n\nApplies to:\n\n- Android\n\n### Device configuration\n\n#### Enforce Routes capability in Apple VPN profiles\n\nMicrosoft Intune now supports Apple's Enforce Routes capability in iOS/iPadOS and macOS VPN profiles. Admins define routing behavior with **Include all networks** and **Exclude local networks**, and Intune automatically derives the appropriate Enforce Routes configuration. This helps reduce VPN traffic bypass and de-cloaking risks while keeping routing behavior consistent with Apple's platform semantics.\n\nFor more information, see [Add VPN settings to Apple devices in Microsoft Intune](../device-configuration/templates/ref-vpn-settings-apple.md).\n\nApplies to:\n\n- iOS/iPadOS\n- macOS\n\n#### Legacy Apple MDM software update workloads removed from Intune\n\nMicrosoft Intune is removing legacy Apple MDM software update workloads after Apple retired the underlying commands and payloads in OS 27. Admins should use Apple declarative device management update policies to continue managing software updates. This keeps Intune UI, Graph, and documentation aligned wit\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/whats-new/index.md",
-          "title": "What's new in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/whats-new/index",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6e26907cb50baec2f6e21e68208bc969fbd9475b/intune/whats-new/index.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/whats-new/index.md"
-        }
-      ],
-      "lines_added": 148,
-      "lines_removed": 567,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "lenewsad",
-          "after": "iceorbital",
-          "first_captured": false
-        },
-        {
-          "field": "manager",
-          "label": "Document manager",
-          "before": "laurawi",
-          "after": null,
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "lanewsad",
-          "after": "acabello",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-10-28T00:00:00Z",
-          "after": "2026-11-02T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "6e26907cb50b-435bdb4968c3",
-      "observed_at": "2026-10-29T19:33:30Z",
-      "observed_date": "2026-10-29",
-      "commit_sha": "6e26907cb50baec2f6e21e68208bc969fbd9475b",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6e26907cb50baec2f6e21e68208bc969fbd9475b",
-      "title": "Manually register devices with Windows Autopilot",
-      "summary": "The captured documentation changed in “Requirements; Required permissions”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Within an organization, Windows Autopilot device registration required the following actions:\n1. Manually collecting the hardware identity of devices, known as hardware hashes.\n2. Uploading the hardware hash information in a comma-separated-values (CSV) file.\nUp to 500 devices can be manually registered via a CSV file uploaded through the portal. Before proceeding with additional devices, check that the previous CSV file batch is successfully registered. If transferring devices hashes from one tenant to another tenant, see [Support tip: How to transfer Windows Autopilot devices between tenants](https://techcommunity.microsoft.com/t5/intune-customer-success/support-tip-how-to-transfer-windows-autopilot-devices-between/ba-p/3920555) for additional guidance.\nDevice owners can only register their devices with a hardware hash. Other methods (PKID, tuple) are available through OEMs or CSP partners.\n- [Windows Autopilot registration overview](registration-overview.md).\n- [Manual registration overview](manual-registration.md).\n- [Windows Autopilot for HoloLens 2](https://learn.microsoft.com/en-us/hololens/hololens2-autopilot#2-register-devices-in-windows-autopilot).\n- [Intune subscription](../intune/fundamentals/licensing.md).\n- [Windows automatic enrollment enabled](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/windows-enroll#enable-windows-automatic-enrollment).\n- [Microsoft Entra ID P1 or P2 subscription](https://learn.microsoft.com/en-us/azure/active-directory/active-directory-get-started-premium).\nDevice enrollment requires *Intune Administrator* or *Policy and Profile Manager* permissions. A custom Windows Autopilot device manager role can also be created by using [role-based access control (RBAC)](../intune/fundamentals/role-based-access-control/over\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Within an organization, Windows Autopilot device registration requires the following actions:\n1. Manually collecting the hardware identity of devices, known as *hardware hashes*.\n2. Uploading the hardware hash information in a comma separated values (CSV) file.\nYou can manually register up to 500 devices by using a CSV file uploaded through the portal. Before you proceed with more devices, check that the previous CSV file batch is successfully registered. To transfer device hashes to another tenant, see [Support tip: How to transfer Windows Autopilot devices between tenants](https://techcommunity.microsoft.com/t5/intune-customer-success/support-tip-how-to-transfer-windows-autopilot-devices-between/ba-p/3920555) for additional guidance.\nDevice owners can only register their devices by using a hardware hash. OEMs or CSP partners provide other methods, such as PKID and tuple.\n- [Windows Autopilot registration overview](registration-overview.md)\n- [Manual registration overview](manual-registration.md)\n- [Windows Autopilot for HoloLens 2](https://learn.microsoft.com/en-us/hololens/hololens2-autopilot#2-register-devices-in-windows-autopilot)\n- [Intune subscription](../intune/fundamentals/licensing.md)\n- [Windows automatic enrollment enabled](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/windows-enroll#enable-windows-automatic-enrollment)\n- [Microsoft Entra ID P1 or P2 subscription](https://learn.microsoft.com/en-us/azure/active-directory/active-directory-get-started-premium)\nDevice enrollment requires *Intune Administrator* or *Policy and Profile Manager* permissions. You can also create a custom Windows Autopilot device manager role by using [role-based access control (RBAC)](../intune/fundamentals/role-based-access-control/overview.md). Windows Autopilo\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/add-devices.md",
-          "title": "Manually register devices with Windows Autopilot",
-          "url": "https://learn.microsoft.com/en-us/autopilot/add-devices",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/c957dc5ea0665f71b581749dc5b121b6ab44c6e2/autopilot/add-devices.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6e26907cb50baec2f6e21e68208bc969fbd9475b/autopilot/add-devices.md"
-        }
-      ],
-      "lines_added": 79,
-      "lines_removed": 79,
-      "metadata_changes": [
-        {
-          "field": "cmproducts",
-          "label": "Product classification",
-          "before": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d"
-          ],
-          "after": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
-          ],
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-04-11T00:00:00Z",
-          "after": "2026-10-20T00:00:00Z",
-          "first_captured": false
-        },
-        {
-          "field": "spproducts",
-          "label": "Service product classification",
-          "before": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
-          ],
-          "after": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
-          ],
           "first_captured": false
         }
       ],
