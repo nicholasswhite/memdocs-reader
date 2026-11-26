@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-26T02:37:24.843746Z",
-  "latest_commit_at": "2026-11-26T02:36:42Z",
+  "generated_at": "2026-11-26T20:32:42.639070Z",
+  "latest_commit_at": "2026-11-26T20:32:03Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,42 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 10997,
+  "total_updates": 10998,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "7f26cca1730f-4eade4816f51",
+      "observed_at": "2026-11-26T20:32:03Z",
+      "observed_date": "2026-11-26",
+      "commit_sha": "7f26cca1730ff4659b0978c954c7100bef660ce0",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/7f26cca1730ff4659b0978c954c7100bef660ce0",
+      "title": "Prepare iOS Apps for App Protection Policies With the Intune App Wrapping Tool",
+      "summary": "Only Markdown link destinations changed; the surrounding wording is unchanged.",
+      "kind": "minor",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Developer",
+      "minor": true,
+      "summary_source": "automatic",
+      "before": "b. Create a provisioning profile for your app. For instructions, see [How to Obtain the Prerequisites for the Intune App Wrapping Tool for iOS](https://blogs.technet.microsoft.com/enterprisemobility/2015/02/25/how-to-obtain-the-prerequisites-for-the-intune-app-wrapping-tool-for-ios/).",
+      "after": "b. Create a provisioning profile for your app. For instructions, see [How to Obtain the Prerequisites for the Intune App Wrapping Tool for iOS](https://techcommunity.microsoft.com/blog/microsoft-security-blog/how-to-obtain-the-prerequisites-for-the-intune-app-wrapping-tool-for-ios/248929).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/developer/app-sdk/configure-wrapping-ios.md",
+          "title": "Prepare iOS Apps for App Protection Policies With the Intune App Wrapping Tool",
+          "url": "https://learn.microsoft.com/en-us/intune/developer/app-sdk/configure-wrapping-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/14425698de375707fc34e26739be4e26df1f6da3/intune/developer/app-sdk/configure-wrapping-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7f26cca1730ff4659b0978c954c7100bef660ce0/intune/developer/app-sdk/configure-wrapping-ios.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
     {
       "id": "14425698de37-8ba401c5db58",
       "observed_at": "2026-11-26T02:36:42Z",
@@ -31325,78 +31356,6 @@
           "label": "Document date",
           "before": "2026-09-18T00:00:00Z",
           "after": "2026-10-29T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "7535f504cef1-197c43bc0da0",
-      "observed_at": "2026-11-07T13:27:23Z",
-      "observed_date": "2026-11-07",
-      "commit_sha": "7535f504cef1a1425225907f65b83804426feded",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/7535f504cef1a1425225907f65b83804426feded",
-      "title": "In development for Microsoft Intune",
-      "summary": "The captured documentation changed in “Device configuration; Device management”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "Windows",
-        "iOS/iPadOS",
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "What's new",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "### Apple OS 27 DDM status data in device inventory\n\nMicrosoft Intune will add Apple OS 27 declarative device management (DDM) status data to device inventory. You'll be able to review system health information for supported hardware components, content cache details, and MDM state such as enrollment type, awaiting configuration, Return to Service, Shared iPad, and Lockdown Mode. Reported values will depend on the device's supported operating system, hardware, enrollment type, and available DDM capabilities.\n\nApplies to:\n\n- Apple devices running OS 27\n\n### Add support for the MEFERI OEMConfig app on Android Enterprise\n\nIntune will add support for the MEFERI OEMConfig app (`com.meferi.oemconfig`) for Android Enterprise devices. Once onboarded, admins will be able to use Intune's OEMConfig workflow to deploy and manage the device settings that MEFERI exposes through its OEM-provided schema. This update will expand the catalog of supported OEMConfig apps and reduce the need for custom management workarounds when organizations use MEFERI hardware. Admins will continue using the same OEMConfig pattern in Intune by adding the app from Managed Google Play, assigning it to devices, and creating OEMConfig profiles against the supported bundle.\n\nApplies to:\n\n- Android Enterprise\n\n### Enforce Routes capability in iOS/iPadOS and macOS VPN profiles\n\nMicrosoft Intune will support Apple's **[Enforce Routes](https://developer.apple.com/documentation/networkextension/nevpnprotocol/enforceroutes)** feature in iOS/iPadOS and macOS VPN profiles.\n\nThis feature helps prevent situations where VPN traffic accidentally or maliciously goes outside the VPN tunnel, like what happens with de-cloaking risks. It ensures VPN routing aligns with Apple's platform semantics.\n\nWhen you configure this feat\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "### New endpoint security template for Microsoft Defender for Endpoint safe deployment settings\nWe're working on a new endpoint security template in Intune dedicated to Microsoft Defender for Endpoint (MDE) safe deployment settings. This will give you a focused, purpose-built policy for managing how MDE updates roll out across your Windows devices.\n\nMicrosoft Defender for Endpoint follows a safe deployment practices approach to release updates. You can mirror this in your own environment by assigning devices to update channels that control when MDE platform updates, engine updates, and security intelligence updates are applied. Devices in earlier channels receive updates sooner, giving you an opportunity to validate behavior before changes reach your broader production fleet.\n\nWith this new template, you'll be able to configure safe deployment settings as a standalone policy for Windows devices managed through Intune or through MDE security settings management.\n\nFor more information, see:\n\n- [Use safe deployment practices to safeguard and manage your environment](https://learn.microsoft.com/en-us/defender-endpoint/mde-sdp-strategy)\n- [Manage endpoint security policies in Microsoft Intune](../device-security/microsoft-defender/security-settings-management.md)\n### Controlled Configuration for Microsoft Defender Antivirus on Windows\nIntune will support Controlled Configuration for Microsoft Defender Antivirus settings on Windows. When you enable it, antivirus settings delivered by Intune or Microsoft Defender for Endpoint security settings management will take precedence over conflicting settings from Group Policy, Configuration Manager, and local changes or scripts. You'll be able to protect administrator-defined antivirus settings from being overridden, rather than prote\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/whats-new/in-development.md",
-          "title": "In development for Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6e26907cb50baec2f6e21e68208bc969fbd9475b/intune/whats-new/in-development.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/whats-new/in-development.md"
-        }
-      ],
-      "lines_added": 17,
-      "lines_removed": 85,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "lenewsad",
-          "after": "iceorbital",
-          "first_captured": false
-        },
-        {
-          "field": "manager",
-          "label": "Document manager",
-          "before": "laurawi",
-          "after": null,
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "lanewsad",
-          "after": "acabello",
-          "first_captured": false
-        },
-        {
-          "field": "ms.custom",
-          "label": "Custom classifications",
-          "before": null,
-          "after": "msecd-doc-authoring-1030",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-09-30T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
           "first_captured": false
         }
       ],
