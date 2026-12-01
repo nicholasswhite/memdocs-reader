@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T02:42:14.061103Z",
-  "latest_commit_at": "2026-12-01T02:41:47Z",
+  "generated_at": "2026-12-01T20:37:27.580535Z",
+  "latest_commit_at": "2026-12-01T20:36:56Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,676 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11068,
+  "total_updates": 11082,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "11b7c4f1b341-937f880d8c57",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "How to Manage iOS and macOS Apps Purchased Through Apple Business Manager with Microsoft Intune",
+      "summary": "The captured documentation changed in “How are purchased apps licensed?; Upload an Apple VPP or Apple Business Manager location token”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS",
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "App Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> Device-licensed VPP apps must be installed and updated through the MDM channel only. Users can't go the store directly to manually install or update a VPP app.\n\n     > [!NOTE]\n     >\n     > DDM doesn't yet support available app assignments, setting DDM as the management type will only allow for VPP apps to be assigned as Required or Uninstall. Do not re-upload a token with existing available app assignments as these will be lost.\nDDM apps include near real time app status reporting along with new settings for managing automatic app updates, controlling downloads over cellular, among many others. You should continue to use MDM for managing apps assigned as available and for those that rely on app configuration policies, until these workloads are available for DDM apps.",
+      "after": "> Device-licensed VPP apps must be installed and updated through device management. Users can't use the App Store directly to manually install or update a VPP app.\nDDM apps include near real time app status reporting along with new settings for managing automatic app updates, controlling downloads over cellular, among many others. The iOS/iPadOS Company Portal app supports both VPP and line-of-business (LOB) apps managed through DDM and assigned as **Available for enrolled devices**. Continue to use MDM for apps that rely on Intune app configuration policies.\n\n> [!IMPORTANT]\n>\n> The iOS/iPadOS Company Portal app itself must be configured as a DDM-managed app to display available DDM app assignments. This requirement applies to both VPP and line-of-business (LOB) apps.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/app-management/deployment/manage-vpp-apple.md",
+          "title": "How to Manage iOS and macOS Apps Purchased Through Apple Business Manager with Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/app-management/deployment/manage-vpp-apple.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/app-management/deployment/manage-vpp-apple.md"
+        }
+      ],
+      "lines_added": 7,
+      "lines_removed": 7,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-26T00:00:00Z",
+          "after": "2026-11-30T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "11b7c4f1b341-10727411953d",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Change Review Agent overview",
+      "summary": "This file was removed from the public tracker commit. That alone does not establish that Microsoft retired the article.",
+      "kind": "removed",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Change Review Agent overview\n\n> [!IMPORTANT]\n>\n> **Starting August 31, 2026, the Policy Configuration Agent (PCA) and Change Review Agent (CRA) will no longer be available in the Microsoft Intune admin center.**\n>\n> Review any existing processes that use these agents and complete any active agent runs before this date. Avoid creating new dependencies on these agents.\n>\n> **What this change means for you**:\n>\n> - You can continue using existing Policy Configuration Agent (PCA) and Change Review Agent (CRA) experiences until August 31, 2026.\n> - After August 31, 2026, these agents and their associated experiences are no longer accessible in the Microsoft Intune admin center.\n> - If your organization relies on these agents, review and update affected operational processes before the retirement date.\n>\n> **Recommended actions**:\n>\n> - Complete any active Policy Configuration Agent (PCA) and Change Review Agent (CRA) activities before **August 31, 2026.**\n> - Avoid creating new workflows or dependencies that rely on these agents.\n> - Review existing administrative processes that depend on these agents and plan alternative approaches before the retirement date\n\nIn public preview, the Microsoft Intune Change Review Agent uses Microsoft Security Copilot's generative AI to evaluate Multi Admin Approval requests for PowerShell scripts on Windows devices. It provides risk-based recommendations and contextual insights to help administrators understand script behavior and associated risks. These insights help Intune administrators make informed decisions more quickly about whether to approve or deny requests.\n\nTo generate these recommendations, the agent aggregates signals from multiple sources:\n\n- Microsoft Defender Vulnerability Management - for threat insights\n- Microsoft -Entr\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/change-review-agent.md",
+          "title": "Change Review Agent overview",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/change-review-agent.md",
+          "new_url": null
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 217
+    },
+    {
+      "id": "11b7c4f1b341-3fae1eafdc48",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Get started with the Device Offboarding Agent",
+      "summary": "This file was removed from the public tracker commit. That alone does not establish that Microsoft retired the article.",
+      "kind": "removed",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Get started with the Device Offboarding Agent\n\n> [!IMPORTANT]\n>\n> **Starting June 1, 2026, the Device Offboarding Agent will no longer be available.**\n>\n> Review your existing offboarding processes and transition to previously used device lifecycle and remediation options in Microsoft Intune before this date.\n>\n> **Device Offboarding Agent timeline**\n>\n> - **April 30, 2026**: You can't set up the Device Offboarding Agent.\n> - **June 1, 2026**: The Device Offboarding Agent is removed from the Intune admin center and isn't available.\n>\n> **What this change means for you**\n>\n> - You can continue using the Device Offboarding Agent until **June 1, 2026** if it's already set up.\n> - If you delete the agent between **April 30, 2026** and **June 1, 2026**, you can't set it up again.\n> - After **June 1, 2026**, the Device Offboarding Agent isn't accessible.\n>\n> **Recommended actions**\n>\n> - Complete any active offboarding actions before **June 1, 2026**.\n> - Avoid creating new dependencies on the Device Offboarding Agent.\n> - Transition existing offboarding workflows to previously used device lifecycle and remediation options in Intune.\n\nThe *Device Offboarding Agent* identifies stale or misaligned devices across Intune and Entra ID, providing actionable insights and requiring admin approval before offboarding any devices. The Device Offboarding Agent complements existing Intune automation by surfacing insights and handling ambiguous cases where automated cleanup may not suffice.\n\n## Prerequisites\n\n![](../../media/icons/16/cloud.svg) **Cloud requirements**\n\n> The agent is supported on the public cloud only. It isn't supported on government clouds.\n\n![](../../media/icons/16/licensing.svg) **Licensing requirements**\n\n> To use Security Copilot agents in Microsoft Intune, your org\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/device-offboarding-agent.md",
+          "title": "Get started with the Device Offboarding Agent",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/device-offboarding-agent.md",
+          "new_url": null
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 266
+    },
+    {
+      "id": "11b7c4f1b341-23c3ca3ade27",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Security Copilot agents in Intune overview",
+      "summary": "The captured documentation changed in “Available agents”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "#### Change Review Agent\n\n![](icons/change-review-agent.svg)\n\n> The *Change Review Agent* evaluates the effect of approval requests in Intune and makes recommendations for the actions you can take.\n>\n> [Learn more](change-review-agent.md)\n\n#### Device Offboarding Agent\n\n![](icons/device-offboarding-agent.svg)\n\n> The *Device Offboarding Agent* identifies stale or misaligned devices across Intune and Microsoft Entra ID, providing actionable insights and requiring admin approval before offboarding any devices.\n>\n> [Learn more](device-offboarding-agent.md)\n\n#### Policy Configuration Agent\n\n![](icons/policy-configuration-agent.svg)\n\n> With the *Policy Configuration Agent*, you import documents or write instructions in plain language. The agent uses this information to find matching settings in the Intune settings catalog and recommends values for these settings. You can then use the agent to create a policy with those settings and their values.\n>\n> [Learn more](policy-configuration-agent.md)",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/index.md",
+          "title": "Security Copilot agents in Intune overview",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/copilot/agents/index.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 25,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-11-10T00:00:00Z",
+          "after": "2026-11-16T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "11b7c4f1b341-c690e8bc97ed",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Use the Change Review Agent",
+      "summary": "This file was removed from the public tracker commit. That alone does not establish that Microsoft retired the article.",
+      "kind": "removed",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Use the Change Review Agent\n\nThe [Change Review Agent](change-review-agent.md) (public preview) is a generative AI feature in Intune. It evaluates Multi Admin Approval requests for PowerShell scripts on Windows devices and provides risk-based recommendations with contextual insights. These insights help administrators understand script behavior and associated risks, so they can decide whether to approve or deny requests more quickly.\n\nAfter the [agent is set up](change-review-agent.md#set-up-the-agent), its recommendations can be viewed, and the agent can be run again on demand to refresh its recommendations.\n\n## Prerequisites\n\nBefore you start, review the requirements in the [Change Review Agent overview](change-review-agent.md#prerequisites) article.\n\n## Explore the Change Review Agent\n\nAfter configuration, manage the agent from the Change Review Agent pane.\n\nIn the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431), select **Agents** &gt; **Change Review Agent**. The agent includes the following three tabs:\n\n- **Overview** - View the agent's current status, suggestions for the top Multi Admin Approval requests, and the records of recent agent activity.\n- **Suggestions** - Here you'll find the full list of suggestions for assessed approval requests.\n- **Settings** - This tab displays the agent's configuration details.\n\nTo learn more about each tab, select the following tabs:\n\n- [**Overview**](#tabpanel_1_overview)\n- [**Suggestions**](#tabpanel_1_suggestions)\n- [**Settings**](#tabpanel_1_settings)\n\n<a id=\"tabpanel_1_overview\"></a>\n\n\n\nThe Overview tab includes:\n\n- **Agent status** - Various tiles introduce the agent, detail whether the agent is available and its current run status.\n- **Agent suggestions** – This short list highlights the\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/manage-change-review-agent.md",
+          "title": "Use the Change Review Agent",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/manage-change-review-agent.md",
+          "new_url": null
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 208
+    },
+    {
+      "id": "11b7c4f1b341-f611ef630faf",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Use the Device Offboarding Agent",
+      "summary": "This file was removed from the public tracker commit. That alone does not establish that Microsoft retired the article.",
+      "kind": "removed",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Use the Device Offboarding Agent\n\n> [!IMPORTANT]\n>\n> **Starting June 1, 2026, the Device Offboarding Agent will no longer be available.**\n>\n> Review your existing offboarding processes and transition to previously used device lifecycle and remediation options in Microsoft Intune before this date.\n>\n> **Device Offboarding Agent timeline**\n>\n> - **April 30, 2026**: You can't set up the Device Offboarding Agent.\n> - **June 1, 2026**: The Device Offboarding Agent is removed from the Intune admin center and isn't available.\n>\n> **What this change means for you**\n>\n> - You can continue using the Device Offboarding Agent until **June 1, 2026** if it's already set up.\n> - If you delete the agent between **April 30, 2026** and **June 1, 2026**, you can't set it up again.\n> - After **June 1, 2026**, the Device Offboarding Agent isn't accessible.\n>\n> **Recommended actions**\n>\n> - Complete any active offboarding actions before **June 1, 2026**.\n> - Avoid creating new dependencies on the Device Offboarding Agent.\n> - Transition existing offboarding workflows to previously used device lifecycle and remediation options in Intune.\n\nThe *Device Offboarding Agent* identifies stale or misaligned devices across Intune and Entra ID, providing actionable insights and requiring admin approval before offboarding any devices. The Device Offboarding Agent complements existing Intune automation by surfacing insights and handling ambiguous cases where automated cleanup may not suffice.\n\nThis article provides sample responses to show how the agent helps with device offboarding.\n\n## Before you begin\n\n- This feature is in [public preview](../../fundamentals/public-preview.md).\n- Confirm that your environment meets the prerequisites described in [Get started with the Device Offboarding Agent](device\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/manage-device-offboarding-agent.md",
+          "title": "Use the Device Offboarding Agent",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/manage-device-offboarding-agent.md",
+          "new_url": null
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 194
+    },
+    {
+      "id": "11b7c4f1b341-bf0893e43a79",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Use the Policy Configuration Agent",
+      "summary": "This file was removed from the public tracker commit. That alone does not establish that Microsoft retired the article.",
+      "kind": "removed",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Use the Policy Configuration Agent\n\nThe [Policy Configuration Agent](policy-configuration-agent.md) is a generative AI feature in Intune. It helps IT admins translate complex requirements and industry standard documents into actionable Intune settings.\n\nAfter you [set up the agent](policy-configuration-agent.md), the next step is to upload documents and benchmarks as **knowledge sources**. Or, enter natural language instructions on what to include in the policy draft. The agent analyzes these knowledge sources to suggest relevant Intune settings and then can create device configuration policies using these settings.\n\nThis article shows you how to use the Policy Configuration Agent, including:\n\n- Adding, saving, and viewing a knowledge source\n- Creating a policy from a knowledge source and natural language prompts\n\nTo learn about the agent and how to set it up, see [Set up the Policy Configuration Agent](policy-configuration-agent.md).\n\nThis feature applies to:\n\n- Windows\n\n## Before you begin\n\n- This feature is in [public preview](../../fundamentals/public-preview.md).\n- Make sure you meet the [Policy Configuration Agent](policy-configuration-agent.md#prerequisites) prerequisites, including signing in with an appropriate account.\n- You can upload one knowledge source file at a time. If you have multiple baseline documents, run them separately through the agent.\n- Well-structured, well-written input results in better mappings. If a document is poorly formatted or uses unclear language, the agent can produce low-confidence matches. We recommend you review your source documents for clarity.\n- You can add text files up to 25 KB in size. Large or complex documents with hundreds of pages of requirements might challenge the agent's ability to process them effectively.\n\n## Use\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/manage-policy-configuration-agent.md",
+          "title": "Use the Policy Configuration Agent",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/manage-policy-configuration-agent.md",
+          "new_url": null
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 245
+    },
+    {
+      "id": "11b7c4f1b341-531787ce710d",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Policy Configuration Agent in Microsoft Intune",
+      "summary": "This file was removed from the public tracker commit. That alone does not establish that Microsoft retired the article.",
+      "kind": "removed",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Policy Configuration Agent in Microsoft Intune\n\n> [!IMPORTANT]\n>\n> **Starting August 31, 2026, the Policy Configuration Agent (PCA) and Change Review Agent (CRA) will no longer be available in the Microsoft Intune admin center.**\n>\n> Review any existing processes that use these agents and complete any active agent runs before this date. Avoid creating new dependencies on these agents.\n>\n> **What this change means for you**:\n>\n> - You can continue using existing Policy Configuration Agent (PCA) and Change Review Agent (CRA) experiences until August 31, 2026.\n> - After August 31, 2026, these agents and their associated experiences are no longer accessible in the Microsoft Intune admin center.\n> - If your organization relies on these agents, review and update affected operational processes before the retirement date.\n>\n> **Recommended actions**:\n>\n> - Complete any active Policy Configuration Agent (PCA) and Change Review Agent (CRA) activities before **August 31, 2026.**\n> - Avoid creating new workflows or dependencies that rely on these agents.\n> - Review existing administrative processes that depend on these agents and plan alternative approaches before the retirement date\n\nThe Intune Policy Configuration Agent uses the generative AI-powered features in Security Copilot. It helps IT admins translate complex requirements and industry standard documents into actionable Intune settings.\n\nAdmins can quickly generate Intune [settings catalog](../../device-configuration/settings-catalog/index.md) policies that align with organizational or regulatory baselines, including any hardening initiatives.\n\nWith the agent, you:\n\n- Upload a document or industry benchmark, and the agent identifies relevant and matching Intune settings.\n\n  You can upload compliance standards and common i\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/policy-configuration-agent.md",
+          "title": "Policy Configuration Agent in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/policy-configuration-agent.md",
+          "new_url": null
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 221
+    },
+    {
+      "id": "11b7c4f1b341-57aec0a1da82",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Microsoft Copilot in Intune",
+      "summary": "The captured documentation changed in “Intune agents”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- **[Change Review Agent](agents/change-review-agent.md)** – Evaluates Multi Admin Approval requests and recommends actions.\n- **[Device Offboarding Agent](agents/device-offboarding-agent.md)** – Identifies stale or misaligned devices and provides insights before offboarding the devices.\n- **[Policy Configuration Agent](agents/policy-configuration-agent.md)** – Converts plain-language documents and common industry baselines into recommended settings and policies.",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/copilot/index.md",
+          "title": "Microsoft Copilot in Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/copilot/index.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 4,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-05-26T00:00:00Z",
+          "after": "2026-11-16T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "11b7c4f1b341-99af7b4839dd",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Use access policies to require multi admin approval",
+      "summary": "The captured documentation changed in “How Multi Admin Approval and Access policies work”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "### Change Review Agent suggestions in Multi Admin Approval\n\nWhen the [Change Review Agent](../../copilot/agents/change-review-agent.md) is set up and has completed a run, the **My requests** and **All requests** tabs display an **Agent Response** column for Windows PowerShell script requests. When a suggestion is available, you can select it to open and complete the Change Review Agent's approval workflow for that request without leaving the Multi Admin Approval node.\n\nChange Review Agent suggestions continue to be available in the [agent's primary experience](../../copilot/agents/manage-change-review-agent.md) as well. For more information about the agent, see [Change Review Agent overview](../../copilot/agents/change-review-agent.md).",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/fundamentals/role-based-access-control/multi-admin-approval.md",
+          "title": "Use access policies to require multi admin approval",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/role-based-access-control/multi-admin-approval",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/fundamentals/role-based-access-control/multi-admin-approval.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/fundamentals/role-based-access-control/multi-admin-approval.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 7,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-07-30T00:00:00Z",
+          "after": "2026-11-16T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "11b7c4f1b341-2f98169cbe0a",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "Centrally manage common admin tasks in Microsoft Intune",
+      "summary": "The captured documentation changed in “Role-based access control for Admin tasks; Related content”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Governance",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- [Device Offboarding tasks](../copilot/agents/device-offboarding-agent.md) - Found in the admin center at *Agents &gt; Device Offboarding Agent*.\n- [Device Offboarding tasks](../copilot/agents/device-offboarding-agent.md#prerequisites)\n- [Device Offboarding Agent](../copilot/agents/device-offboarding-agent.md)",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/governance/admin-tasks.md",
+          "title": "Centrally manage common admin tasks in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/governance/admin-tasks",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/governance/admin-tasks.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/governance/admin-tasks.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 7,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/c671beaa-a830-4c9f-aceb-97379ee031ca"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative tasks from Device Offboarding, Endpoint Privilege Management, and more.",
+          "after": "Centrally manage admin tasks in Microsoft Intune. Use the unified Admin tasks view to organize and act on administrative tasks from Endpoint Privilege Management, Microsoft Defender, and Multi Admin Approval.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-01-26T00:00:00Z",
+          "after": "2026-11-16T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/8921374c-4dbe-4ed0-b011-a39e18bfbd98"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "11b7c4f1b341-0c20f7caf2f5",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "What's new in the Microsoft Intune - previous months",
+      "summary": "The captured documentation changed in “Week of April 27, 2026 (Service release 2604); Week of November 17, 2025”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The [Change Review Agent](../copilot/agents/change-review-agent.md) now provides risk-based recommendations directly in the Multi Admin Approval experience for Windows PowerShell scripts. On the *My requests* and *All requests* tabs, a new **Agent Response** column displays when a suggestion is available. You can then select the suggestion to open and complete the Change Review Agent's approval workflow for that request without leaving the Multi Admin Approval node.\nFor more information, see [Change Review Agent suggestions in Multi Admin Approval](../fundamentals/role-based-access-control/multi-admin-approval.md#change-review-agent-suggestions-in-multi-admin-approval).\n- The **[Change Review Agent](../copilot/agents/change-review-agent.md)** evaluates Multi Admin Approval requests for Windows PowerShell scripts on Windows devices. It provides risk-based recommendations and contextual insights to help admins understand script behavior and associated risks.\n- The **[Device Offboarding Agent](../copilot/agents/device-offboarding-agent.md)** identifies stale or misaligned devices across Intune and Microsoft Entra ID. It provides actionable insights and requires admin approval before offboarding any devices. This agent complements existing Intune automation by showing insights and handling ambiguous cases where automated cleanup isn't enough.\n- The **[Policy Configuration Agent](../copilot/agents/policy-configuration-agent.md)** analyzes uploaded documents or industry benchmarks and automatically identifies matching Intune settings. Admins can upload their requirements, like compliance standards or internal policy documents, and the agent intelligently shows relevant settings from the Intune settings catalog.",
+      "after": "The Change Review Agent now provides risk-based recommendations directly in the Multi Admin Approval experience for Windows PowerShell scripts. On the *My requests* and *All requests* tabs, a new **Agent Response** column displays when a suggestion is available. You can then select the suggestion to open and complete the Change Review Agent's approval workflow for that request without leaving the Multi Admin Approval node.\nFor more information, see Change Review Agent suggestions in Multi Admin Approval.\n- The **[Change Review Agent](../copilot/agents/index.md)** evaluates Multi Admin Approval requests for Windows PowerShell scripts on Windows devices. It provides risk-based recommendations and contextual insights to help admins understand script behavior and associated risks.\n- The **[Device Offboarding Agent](../copilot/agents/index.md)** identifies stale or misaligned devices across Intune and Microsoft Entra ID. It provides actionable insights and requires admin approval before offboarding any devices. This agent complements existing Intune automation by showing insights and handling ambiguous cases where automated cleanup isn't enough.\n- The **[Policy Configuration Agent](../copilot/agents/index.md)** analyzes uploaded documents or industry benchmarks and automatically identifies matching Intune settings. Admins can upload their requirements, like compliance standards or internal policy documents, and the agent intelligently shows relevant settings from the Intune settings catalog.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/archive.md",
+          "title": "What's new in the Microsoft Intune - previous months",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/archive",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/whats-new/archive.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/whats-new/archive.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 5
+    },
+    {
+      "id": "11b7c4f1b341-197c43bc0da0",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "In development for Microsoft Intune",
+      "summary": "The captured documentation changed in “Microsoft Intune Suite; Device management”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "## App management\n\n### Declarative VPP app download in Company Portal\n\nThe iOS/iPadOS Company Portal will support Declarative Volume-Purchased Program (VPP) app downloads from the Apps tab. Declarative VPP apps provide an improved end-user experience by reducing app installation latency, allowing for automatic overnight app updates, and providing the end user with a live status of an app installation. If you choose not to use Declarative VPP apps, there will be no changes to the admin and user experience.\n\nApplies to:\n\n- iOS/iPadOS\n\n### Agentic identity for the Policy Configuration Agent (public preview)\n\nThe Intune Policy Configuration Agent will update to use a Microsoft Entra agentic identity instead of a human user identity. This enables the agent to run policy configuration actions securely and independently.\n\nFor existing agents, admins will be able to transition to an agentic identity from the agent's **Settings** tab by selecting **Create new identity**. After the identity is provisioned, the agent will now run on behalf of the logged-in user and the information will be scoped by the permissions of that account. For new agents, an agentic identity will be auto provisioned at setup.",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/in-development.md",
+          "title": "In development for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/whats-new/in-development.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/whats-new/in-development.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-17T00:00:00Z",
+          "after": "2026-11-30T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "11b7c4f1b341-1b095ce07f09",
+      "observed_at": "2026-12-01T20:36:56Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/11b7c4f1b34151c349d070d83abecc61bed2eaf9",
+      "title": "What's new in Microsoft Intune",
+      "summary": "The captured documentation changed in “Week of November 30, 2026”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "## Week of November 30, 2026\n\n### App management\n\n#### Install available declarative VPP and LOB apps in Company Portal\n\nThe iOS/iPadOS Company Portal app now supports apps managed through declarative device management (DDM) and assigned as **Available for enrolled devices**, including both Apple volume-purchased (VPP) apps and line-of-business (LOB) apps. Admins can assign these apps to user groups so users can choose and install them from the **Apps** tab on their enrolled iPhone or iPad.\n\n> [!IMPORTANT]\n>\n> The iOS/iPadOS Company Portal app itself must be configured as a DDM-managed app to display available DDM app assignments. This requirement applies to both VPP and line-of-business (LOB) apps.\n\nFor more information, see [Manage Apple volume-purchased apps](../app-management/deployment/manage-vpp-apple.md#assign-a-volume-purchased-app) and [Add an iOS/iPadOS line-of-business app](../app-management/deployment/add-lob-ios.md#step-3---assignments).\n\nApplies to:\n\n- iOS/iPadOS",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/index.md",
+          "title": "What's new in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/whats-new/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/whats-new/index.md"
+        }
+      ],
+      "lines_added": 19,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> - [Windows Autopilot: What's new](../../autopilot/whats-new.md)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications)."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Week of November 16, 2026 (Service release 2611)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> - [Windows Autopilot: What's new](../../autopilot/whats-new.md)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "## Week of November 30, 2026"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "### App management"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "#### Install available declarative VPP and LOB apps in Company Portal"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "The iOS/iPadOS Company Portal app now supports apps managed through declarative device management (DDM) and assigned as **Available for enrolled devices**, including both Apple volume-purchased (VPP) apps and line-of-business (LOB) apps. Admins can assign these apps to user groups so users can choose and install them from the **Apps** tab on their enrolled iPhone or iPad."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> The iOS/iPadOS Company Portal app itself must be configured as a DDM-managed app to display available DDM app assignments. This requirement applies to both VPP and line-of-business (LOB) apps."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "For more information, see [Manage Apple volume-purchased apps](../app-management/deployment/manage-vpp-apple.md#assign-a-volume-purchased-app) and [Add an iOS/iPadOS line-of-business app](../app-management/deployment/add-lob-ios.md#step-3---assignments)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Applies to:"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "- iOS/iPadOS"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Week of November 16, 2026 (Service release 2611)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-17T00:00:00Z",
+          "after": "2026-11-30T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "edeff04a57b8-27f00af24e97",
       "observed_at": "2026-12-01T02:41:47Z",
@@ -27345,635 +28010,6 @@
           "label": "Document date",
           "before": "2025-06-05T00:00:00Z",
           "after": "2026-11-02T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-852f2749d16d",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Tutorial: Enable co-management for existing Configuration Manager clients",
-      "summary": "The captured documentation changed in “Prerequisites; Set up hybrid Microsoft Entra ID”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Configuration Manager",
-      "area": "Comanage",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "With co-management, you can keep your well-established processes for using Configuration Manager to manage PCs in your organization. At the same time, you're investing in the cloud through use of Intune for security and modern provisioning.\n  If you can't deploy a hybrid Microsoft Entra ID that joins your on-premises AD with Microsoft Entra ID, we recommend following our companion tutorial, [Enable co-management for new internet-based Windows devices](tutorial-co-manage-new-devices.md).\n**In this tutorial you will:**\nIf not already present in your environment, during this tutorial you'll configure [Microsoft Entra Connect](https://learn.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-install-select-installation) between your on-premises Active Directory and your Microsoft Entra tenant.\n- The mobile device management (MDM) authority must be set to Intune.\n  - Make sure you've assigned an Intune license to the account that you use to sign in to your tenant. Otherwise, sign in fails with the error message *An unanticipated error occurred*.\n> This tutorial details a bare-bones process to set up hybrid Microsoft Entra ID for a managed domain. We recommend you be familiar with the process and not rely on this tutorial as your guide to understanding and deploying hybrid Microsoft Entra ID.\nTo configure Microsoft Entra Connect, you need credentials of a Global Administrator for Microsoft Entra ID. The following procedure should not be considered authoritative for set up of Microsoft Entra Connect but is provided here to help streamline configuration of co-management between Intune and Configuration Manager. For the authoritative content on this and related procedures for set up of Microsoft Entra ID, see [Configure Microsoft Entra hybrid join for managed domain\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "By using co-management, you can keep your well-established processes for using Configuration Manager to manage PCs in your organization. At the same time, you're investing in the cloud through use of Intune for security and modern provisioning.\n  If you can't deploy a hybrid Microsoft Entra ID that joins your on-premises AD with Microsoft Entra ID, follow our companion tutorial, [Enable co-management for new internet-based Windows devices](tutorial-co-manage-new-devices.md).\n**In this tutorial you:**\nIf not already present in your environment, during this tutorial you configure [Microsoft Entra Connect](https://learn.microsoft.com/en-us/azure/active-directory/hybrid/how-to-connect-install-select-installation) between your on-premises Active Directory and your Microsoft Entra tenant.\n- The mobile device management (MDM) authority set to Intune\n  - Ensure you assign an Intune license to the account that you use to sign in to your tenant. Otherwise, sign-in fails with the error message *An unanticipated error occurred*.\n> This tutorial shows a bare-bones process to set up hybrid Microsoft Entra ID for a managed domain. Be familiar with the process and don't rely on this tutorial as your guide to understanding and deploying hybrid Microsoft Entra ID.\nTo configure Microsoft Entra Connect, you need credentials of a Global Administrator for Microsoft Entra ID. The following procedure shouldn't be considered authoritative for set up of Microsoft Entra Connect but is provided here to help streamline configuration of co-management between Intune and Configuration Manager. For the authoritative content on this and related procedures for set up of Microsoft Entra ID, see [Configure Microsoft Entra hybrid join for managed domains](https://learn.microsoft.com/en-us/azure/active-direc\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/comanage/tutorial-co-manage-clients.md",
-          "title": "Tutorial: Enable co-management for existing Configuration Manager clients",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/comanage/tutorial-co-manage-clients",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/configmgr/comanage/tutorial-co-manage-clients.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/configmgr/comanage/tutorial-co-manage-clients.md"
-        }
-      ],
-      "lines_added": 26,
-      "lines_removed": 24,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-10-18T00:00:00Z",
-          "after": "2026-10-29T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-b7b1a1a41f67",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Tutorial: Enable co-management for new internet-based devices",
-      "summary": "The captured documentation changed in “Enable co-management in Configuration Manager”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Configuration Manager",
-      "area": "Comanage",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "When you're enabling co-management, you can use the Azure public cloud, Azure Government cloud, or Azure China 21Vianet cloud (added in version 2006). To enable co-management, follow these instructions:\n5. For internet-based devices that are already enrolled in Intune, copy and save the command on the **Enablement** page. You'll use this command to install the Configuration Manager client as an app in Intune for internet-based devices. If you don't save this command now, you can review the co-management configuration at any time to get this command.\n   - **Pilot Intune**: Switches the associated workload only for the devices in the pilot collections that you'll specify on the **Staging** page. Each workload can have a different pilot collection.",
-      "after": "When you enable co-management, you can use the Azure public cloud, Azure Government cloud, or Azure China 21Vianet cloud (added in version 2006). To enable co-management, follow these instructions:\n5. For internet-based devices that are already enrolled in Intune, copy and save the command on the **Enablement** page. Use this command to install the Configuration Manager client as an app in Intune for internet-based devices. If you don't save this command now, you can review the co-management configuration at any time to get this command.\n   - **Pilot Intune**: Switches the associated workload only for the devices in the pilot collections that you specify on the **Staging** page. Each workload can have a different pilot collection.",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/configmgr/comanage/tutorial-co-manage-new-devices.md",
-          "title": "Tutorial: Enable co-management for new internet-based devices",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/comanage/tutorial-co-manage-new-devices",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/configmgr/comanage/tutorial-co-manage-new-devices.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/configmgr/comanage/tutorial-co-manage-new-devices.md"
-        }
-      ],
-      "lines_added": 3,
-      "lines_removed": 3
-    },
-    {
-      "id": "38421fd767ae-84499e4384a6",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Co-management workloads",
-      "summary": "The captured documentation changed in “Compliance policies; Windows Update policies”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Configuration Manager",
-      "area": "Comanage",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "You don't have to switch any of the workloads. When you're ready, you can switch them individually, several at once, or all at the same time. However, until you switch the workloads over to Intune, Configuration Manager continues to manage the workloads that you don't switch to Intune, along with all other features of Configuration Manager that co-management doesn't support.\nIf you switch a workload to Intune, but later change your mind, you can switch it back to Configuration Manager, although there might be an impact. For example, Windows and Office versions will remain at a later version if installed by Intune.\nFor more information on the Intune feature, see [Use compliance policies to set rules for devices you manage with Intune](../../device-security/compliance/overview.md).\nWindows Update client policies (formerly known as Windows Update for Business policies) let you configure deferral policies for Windows 10 or later feature updates or quality updates for Windows 10 or later devices.\nAfter moving the Windows Update workload to Intune, the client settings in Configuration Manager need to be adjusted manually. Either modify existing client settings, or create a new custom client setting to disable the software update workflow. Deploy the setting to the collection of computers that are connected directly to Windows Update (which was also called Windows Update for Business).\n> To use Windows Autopatch with these devices, this workload must be moved to Intune, and client settings for Software Updates set to 'No' in Configuration Manager. For more information, see [Prerequisites for Windows Autopatch](https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/prepare/windows-autopatch-prerequisites).\n> Starting in version 2203, these company resource acces\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "You don't have to switch any of the workloads. When you're ready, you can switch them individually, several at once, or all at the same time. Until you switch the workloads over to Intune, Configuration Manager continues to manage the workloads that you don't switch to Intune, along with all other features of Configuration Manager that co-management doesn't support.\nIf you switch a workload to Intune, but later change your mind, you can switch it back to Configuration Manager, although there might be an impact. For example, Windows and Office versions remain at a later version if Intune installs them.\nFor more information about the Intune feature, see [Use compliance policies to set rules for devices you manage with Intune](../../device-security/compliance/overview.md).\n*Windows Update client policies*, formerly known as Windows Update for Business policies, let you configure deferral policies for Windows 10 or later feature updates or quality updates for Windows 10 or later devices.\nAfter you move the Windows Update workload to Intune, you need to adjust the client settings in Configuration Manager manually. Either modify existing client settings, or create a new custom client setting to disable the software update workflow. Deploy the setting to the collection of computers that are connected directly to Windows Update, which was also called Windows Update for Business.\n> To use Windows Autopatch with these devices, you must move this workload to Intune, and set client settings for Software Updates to 'No' in Configuration Manager. For more information, see [Prerequisites for Windows Autopatch](https://learn.microsoft.com/en-us/windows/deployment/windows-autopatch/prepare/windows-autopatch-prerequisites).\n> Starting in version 2203, Configuration Manager no longer supp\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/comanage/workloads.md",
-          "title": "Co-management workloads",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/comanage/workloads",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/configmgr/comanage/workloads.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/configmgr/comanage/workloads.md"
-        }
-      ],
-      "lines_added": 35,
-      "lines_removed": 34,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn about the workloads that you can switch from Configuration Manager to Microsoft Intune.",
-          "after": "Co-management workloads let you shift compliance, Windows Update, and app management from Configuration Manager to Intune. Learn which workloads you can switch.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-05-12T00:00:00Z",
-          "after": "2026-10-29T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-18ff11c894ec",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "How to deploy clients to Windows computers in Configuration Manager",
-      "summary": "The captured documentation changed in “Client push installation; Software update-based installation”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Configuration Manager",
-      "area": "Core",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "This article provides details on how to deploy the Configuration Manager client to Windows computers. For more information on planning and preparing for client deployment, see these articles:\n- When you configure client push installation for a site, client installation automatically runs on computers that the site discovers. This method is scoped to the site's configured boundaries when those boundaries are configured as a boundary group.\n- Use the Client Push Installation Wizard to install the Configuration Manager client, which you can use to [query](../../servers/manage/introduction-to-queries.md) the result. The installation will succeed only if one of the items returned by the query is the **ResourceID** attribute of the **System Resource** class.\nClient log files provide more detailed information for troubleshooting. The log files don't require a fallback status point. For example, the CCM.log file on the site server records any problems that occur when the site server connects to the computer. The CCMSetup.log file on the client records the installation process.\n2. Select the site for which you want to configure automatic site-wide client push installation.\n   It is recommended to disable this option in existing environments, where possible, to increase security.\n   > When it uses client push to install the Configuration Manager client, the site server creates a remote connection to the client. Starting in version 1806, the site can require Kerberos mutual authentication by not allowing fallback to NTLM before establishing the connection. This enhancement helps to secure the communication between the server and the client.\n   > Depending on your security policies, your environment might already prefer or require Kerberos over the older NTLM authentication. For mo\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "This article describes how to deploy the Configuration Manager client to Windows computers. For more information on planning and preparing for client deployment, see these articles:\n- When you configure client push installation for a site, client installation automatically runs on computers that the site discovers. This method is scoped to the site's configured boundaries when you configure those boundaries as a boundary group.\n- Use the Client Push Installation Wizard to install the Configuration Manager client, which you can use to [query](../../servers/manage/introduction-to-queries.md) the result. The installation succeeds only if one of the items returned by the query is the **ResourceID** attribute of the **System Resource** class.\nClient log files provide more detailed information for troubleshooting. The log files don't require a fallback status point. For example, the `CCM.log` file on the site server records any problems that occur when the site server connects to the computer. The `CCMSetup.log` file on the client records the installation process.\n2. Select the site where you want to configure automatic site-wide client push installation.\n   We recommend you disable this option in existing environments, where possible, to increase security.\n   > When it uses client push to install the Configuration Manager client, the site server creates a remote connection to the client. Starting in version 1806, the site can require Kerberos mutual authentication by not allowing fallback to NTLM before it establishes the connection. This enhancement helps secure the communication between the server and the client.\n   > Depending on your security policies, your environment might already prefer or require Kerberos over the older NTLM authentication. For more information on th\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/core/clients/deploy/deploy-clients-to-windows-computers.md",
-          "title": "How to deploy clients to Windows computers in Configuration Manager",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/deploy-clients-to-windows-computers",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/configmgr/core/clients/deploy/deploy-clients-to-windows-computers.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/configmgr/core/clients/deploy/deploy-clients-to-windows-computers.md"
-        }
-      ],
-      "lines_added": 65,
-      "lines_removed": 60,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn how to deploy the Configuration Manager client to Windows computers.",
-          "after": "Deploy Configuration Manager clients faster with client push, logon scripts, and package installs. Learn which method fits your Windows environment.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-12-04T00:00:00Z",
-          "after": "2026-10-29T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-5bc430098ab6",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Install in-console updates for Configuration Manager",
-      "summary": "The captured documentation changed in “Start the install; Install process”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Configuration Manager",
-      "area": "Core",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "This article describes how to install updates from within the Configuration Manager console. Before you start, make sure to [Prepare to install in-console updates](prepare-in-console-updates.md).\nWhen you're ready to install updates from within the Configuration Manager console, begin with the top-level site of your hierarchy. This site is either the central administration site (CAS) or a standalone primary site.\n- After the primary parent site update is complete, manually update secondary sites from within the Configuration Manager console. Automatic update of secondary site servers isn't supported.\n- After the site server successfully completes installation of an update, it automatically updates all applicable site system roles. However, all distribution points don't reinstall and go offline to update at the same time. Instead, the site server uses the site's content distribution settings to distribute the update to a subset of distribution points at a time. The result is that only some distribution points go offline to install the update. Distribution points that haven't begun to update or that have completed the update remain online and able to provide content to clients.\nAfter the parent primary site updates, update the secondary site from within the Configuration Manager console.\nTo monitor the update installation on a secondary site, select the secondary site, and choose **Show Install Status** in the ribbon. Also add the **Version** column to the Sites node so that you can view the version of each secondary site.\nThe status in the console may not refresh or it might show that the update failed. After a secondary site successfully updates, use the **Retry installation** option. This option doesn't reinstall the update for a secondary site that successfully instal\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "This article describes how to install updates from within the Configuration Manager console. Before you start, ensure you [Prepare to install in-console updates](prepare-in-console-updates.md).\nWhen you're ready to install updates from the Configuration Manager console, begin with the top-level site of your hierarchy. This site is either the central administration site (CAS) or a standalone primary site.\n- After the primary parent site update is complete, manually update secondary sites from the Configuration Manager console. Automatic update of secondary site servers isn't supported.\n- After the site server successfully completes installation of an update, it automatically updates all applicable site system roles.\n\n  Not all distribution points reinstall and go offline to update at the same time. Instead, the site server uses the site's content distribution settings to distribute the update to a subset of distribution points at a time. The result is that only some distribution points go offline to install the update. Distribution points that haven't begun to update or that have completed the update remain online and able to provide content to clients.\nAfter the parent primary site updates, update the secondary site from the Configuration Manager console.\nTo monitor the update installation on a secondary site, select the secondary site, and choose **Show Install Status** in the ribbon. Also add the **Version** column to the **Sites** node so that you can view the version of each secondary site.\nThe status in the console might not refresh or it might show that the update failed. After a secondary site successfully updates, use the **Retry installation** option. This option doesn't reinstall the update for a secondary site that successfully installed the update, but it fo\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/core/servers/manage/install-in-console-updates.md",
-          "title": "Install in-console updates for Configuration Manager",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/servers/manage/install-in-console-updates",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/configmgr/core/servers/manage/install-in-console-updates.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/configmgr/core/servers/manage/install-in-console-updates.md"
-        }
-      ],
-      "lines_added": 36,
-      "lines_removed": 33,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Install updates to Configuration Manager from the Microsoft cloud.",
-          "after": "Install in-console updates for Configuration Manager from the top-level site. Learn how to start, monitor, and complete updates across your hierarchy.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-12-04T00:00:00Z",
-          "after": "2026-10-29T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-8ecbeafcc84f",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Microsoft Defender for Endpoint",
-      "summary": "The captured documentation changed in “Prerequisites; Onboarding to Microsoft Defender for Endpoint with Configuration Manager 2207 and later versions”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Configuration Manager",
-      "area": "Protect",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Endpoint Protection can help manage and monitor [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/microsoft-defender-advanced-threat-protection). Microsoft Defender for Endpoint helps enterprises detect, investigate, and respond to advanced attacks on their networks. Configuration Manager policies can help you onboard and monitor Windows 10 or later clients.\nMicrosoft Defender for Endpoint's cloud-based portal is [Microsoft Defender Security Center](https://securitycenter.windows.com). By adding and deploying a client onboarding configuration file, Configuration Manager can monitor deployment status and Microsoft Defender for Endpoint agent health. Microsoft Defender for Endpoint is supported on PCs running the Configuration Manager client or [managed by Microsoft Intune](https://learn.microsoft.com/en-us/mem/intune-service/protect/advanced-threat-protection).\n- Clients computers running the Configuration Manager client\n- Clients using an OS listed in the [supported client operating systems](#bkmk_os) section below.\nYou can onboard the following operating systems using Configuration Manager:\n> Operating systems that have reached the end of their [product lifecycle](https://learn.microsoft.com/en-us/lifecycle/faq/general-lifecycle) aren't typically supported for onboarding unless they have been enrolled into the [Extended Security Updates (ESU program)](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates). For more information about supported operating systems and capabilities with Microsoft Defender for Endpoint, see [Minimum requirements for Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/minimum-requirements#supp\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Use Endpoint Protection to manage and monitor [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/windows/security/threat-protection/microsoft-defender-atp/microsoft-defender-advanced-threat-protection). Microsoft Defender for Endpoint helps enterprises detect, investigate, and respond to advanced attacks on their networks. Use Configuration Manager policies to onboard and monitor Windows 10 or later clients.\nMicrosoft Defender Security Center is Microsoft Defender for Endpoint's cloud-based portal. By adding and deploying a client onboarding configuration file, Configuration Manager can monitor deployment status and Microsoft Defender for Endpoint agent health. PCs running the Configuration Manager client or [managed by Microsoft Intune](https://learn.microsoft.com/en-us/mem/intune-service/protect/advanced-threat-protection) support Microsoft Defender for Endpoint.\n- Client computers running the Configuration Manager client\n- Clients using an operating system listed in the [supported client operating systems](#bkmk_os) section.\nUse Configuration Manager to onboard the following operating systems:\n> Operating systems that reached the end of their [product lifecycle](https://learn.microsoft.com/en-us/lifecycle/faq/general-lifecycle) typically don't support onboarding unless they're enrolled in the [Extended Security Updates (ESU) program](https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates). For more information about supported operating systems and capabilities with Microsoft Defender for Endpoint, see [Minimum requirements for Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/minimum-requirements#supported-windows-versions).\nInstructions for [Onboarding to Microsoft Defender\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/protect/deploy-use/defender-advanced-threat-protection.md",
-          "title": "Microsoft Defender for Endpoint",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/defender-advanced-threat-protection",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/configmgr/protect/deploy-use/defender-advanced-threat-protection.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/configmgr/protect/deploy-use/defender-advanced-threat-protection.md"
-        }
-      ],
-      "lines_added": 61,
-      "lines_removed": 56,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-12-16T00:00:00Z",
-          "after": "2026-10-29T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-afc489386ba4",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Authentication methods for automated device enrollment in Intune",
-      "summary": "The captured documentation changed in “Option 1: Intune Company Portal app; Option 2: Setup Assistant with modern authentication”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "This article describes the authentication methods available for iOS/iPadOS devices enrolled in Intune via automated device enrollment. Available authentication methods include:\n- Automatically install the Company Portal app during enrollment. If your company uses the Volume Purchase Program (VPP), you can automatically install Company Portal app during enrollment without user Apple IDs.\n- You want to lock the device until the Company Portal app installs.\n> Intune will block an enrollment that uses this authentication method if the device user is targeted with an [account driven Apple user enrollment policy type](setup-account-driven-user.md). This behavior is expected. The user receives an error message that says their account doesn't support enrollment through the Company Portal app, and that they need to enroll through the Company Portal website. To ensure successful enrollments via automated device enrollment, use [Option 2: Setup Assistant with modern authentication](#option-2-setup-assistant-with-modern-authentication) as the authentication method when working with account driven Apple User Enrollment policy types.\nThis option provides the same security as Intune Company Portal authentication but is different because it lets the device user access parts of the device even if the Company Portal hasn't been installed. Use this option for authentication when you want to:\nIn both scenarios, the Company Portal installation option is hidden from the device user, and the Company Portal becomes a required app on their device. When the user reaches the home screen, Intune automatically applies the correct app configuration policy to the device.\n> Don't send a separate app configuration policy to the Company Portal for iOS/iPadOS devices after enrolling with Setup Assistant\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "This article describes the authentication methods available for iOS/iPadOS devices enrolled in Intune by using automated device enrollment. Available authentication methods include:\n- Automatically install the Company Portal app during enrollment. If your company uses the Volume Purchase Program (VPP), you can automatically install the Company Portal app during enrollment without user Apple IDs.\n- Lock the device until the Company Portal app installs.\n> Intune blocks an enrollment that uses this authentication method if the device user is targeted with an [account driven Apple user enrollment policy type](setup-account-driven-user.md). This behavior is expected. The user receives an error message that says their account doesn't support enrollment through the Company Portal app, and that they need to enroll through the Company Portal website.\n>\n> To ensure successful enrollments by using automated device enrollment, use [Option 2: Setup Assistant with modern authentication](#option-2-setup-assistant-with-modern-authentication) as the authentication method when working with account driven Apple User Enrollment policy types.\nThis option provides the same security as Intune Company Portal authentication but it lets the device user access parts of the device even if the Company Portal isn't installed. Use this option for authentication when you want to:\nIn both scenarios, the Company Portal installation option is hidden from the device user. The Company Portal becomes a required app on their device. When the user reaches the home screen, Intune automatically applies the correct app configuration policy to the device.\n> Don't send a separate app configuration policy to the Company Portal for iOS/iPadOS devices after enrolling with Setup Assistant with modern authentication. D\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/ref-automated-authentication-methods.md",
-          "title": "Authentication methods for automated device enrollment in Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/ref-automated-authentication-methods",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/device-enrollment/apple/ref-automated-authentication-methods.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/device-enrollment/apple/ref-automated-authentication-methods.md"
-        }
-      ],
-      "lines_added": 31,
-      "lines_removed": 28,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Describes the Intune-supported authentication methods you can use with automated device enrollment.",
-          "after": "Learn about authentication methods for Apple automated device enrollment in Intune include Company Portal and Setup Assistant.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-10-28T00:00:00Z",
-          "after": "2026-11-02T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-02a03eb664e5",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Export Intune Reports Using Graph APIs",
-      "summary": "The captured documentation changed in “Example devices report request and response; Report parameters”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Management",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "All reports that have been migrated to the Intune reporting infrastructure will be available for export from a single top-level export API. You must use the Microsoft Graph API to make the HTTP call. Microsoft Graph is a RESTful web API that enables you to access Microsoft Cloud service resources.\nMicrosoft Intune will export reports using the following Microsoft Graph API endpoint:\nWhen making the request, you must provide a `reportName` parameter as part of the request body based on the report that you would like to export. Below is an example of an export request for the **Devices** report. You must use the POST HTTP method on your request. The POST method is used to create a new resource or perform an action.\nThe below request contains the HTTP method used on the request to Microsoft Graph.\n> To retrieve data, select specific columns, such as those specified in the above example. Don't build automation around default columns of any report export. You should build your automation to explicitly select relevant columns.\nBased on the above POST request, Graph returns a response message. The response message is the data that you requested or the result of the operation.\nYou can then use the `id` field to query the status of the export with a GET request:\n- `select`: Not required. Specify which columns from the report you want. Only valid column names relevant to the report you're calling will be accepted.\n- *enum value*: The *enum value* column contains either a raw string, or a set of numbers that don't change, regardless of locale. This column is under the original column name (see example).\n- *localized string value*: This column is the original column name with _loc appended. It contains string values that are human readable, and locale conditional (see example).\nTo\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "You can export all reports that are migrated to the Intune reporting infrastructure from a single top-level export API. Use the Microsoft Graph API to make the HTTP call. Microsoft Graph is a RESTful web API that you can use to access Microsoft Cloud service resources.\nMicrosoft Intune exports reports by using the following Microsoft Graph API endpoint:\nWhen you make the request, include a `reportName` parameter in the request body that corresponds to the report you want to export. The following example shows an export request for the **Devices** report. Use the POST HTTP method in your request. The POST method creates a new resource or performs an action.\nThe following request contains the HTTP method used in the request to Microsoft Graph.\n> To retrieve data, select specific columns, such as those specified in the preceding example. Don't build automation around default columns of any report export. Build your automation to explicitly select relevant columns.\nBased on the preceding POST request, Graph returns a response message. The response message contains the data you requested or the result of the operation.\nYou can use the `id` field to query the status of the export with a GET request.\n- `select`: Not required. Specify which columns from the report you want. Only valid column names relevant to the report you're calling are accepted.\n- *enum value*: The *enum value* column contains either a raw string, or a set of numbers that don't change, regardless of locale. This column is under the original column name, as in the example.\n- *localized string value*: This column is the original column name with `_loc` appended. It contains string values that are human readable, and locale conditional, as in the example.\nTo ensure that the `exportJobs` API doesn't have too man\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/device-management/reports/export-graph-apis.md",
-          "title": "Export Intune Reports Using Graph APIs",
-          "url": "https://learn.microsoft.com/en-us/intune/device-management/reports/export-graph-apis",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/device-management/reports/export-graph-apis.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/device-management/reports/export-graph-apis.md"
-        }
-      ],
-      "lines_added": 19,
-      "lines_removed": 17,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn about exporting Intune reports using Graph APIs.",
-          "after": "Export Intune reports with Microsoft Graph APIs. Learn how to submit export requests, check job status, and download report data as CSV or JSON files.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-02-28T00:00:00Z",
-          "after": "2026-11-09T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-d8d36f73ac66",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Use shell scripts on macOS devices in Intune",
-      "summary": "The captured documentation changed in “Prerequisites; Important considerations before using shell scripts”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Management",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "# Use Shell Scripts on macOS Devices in Intune\nUse shell scripts to extend device management capabilities in Intune, beyond what is supported by the macOS operating system.\n> Rosetta 2 is required to run x64 (Intel) version of apps on Apple Silicon Macs. To install Rosetta 2 on Apple Silicon Macs automatically, you can deploy a shell script in Intune. To view a sample script, see [Rosetta 2 Installation Script](https://github.com/microsoft/shell-intune-samples/tree/master/macOS/Config/Rosetta2).\n- Devices are running macOS 12.0 or later.\n- Devices are managed by Intune.\n- Devices are connected directly to the Internet. Connection through a proxy is not supported.\n- Shell scripts begin with `#!` and must be in a valid location such as `#!/bin/sh` or `#!/usr/bin/env zsh`.\n- Shell scripts that are run as the signed-in user will run for all currently signed-in user accounts on the device at the time of the run.\n- An end user is required to sign in to the device to execute scripts running as a signed-in user.\n- Root user privileges are required if the script requires making changes that a standard user account cannot.\n- Shell scripts will attempt to run more frequently than the chosen script frequency for certain conditions, such as if the disk is full, if the storage location is tampered with, if the local cache is deleted, or if the Mac device restarts.\n- Shell scripts that are running for longer than 60 minutes are stopped and reported as \"failed\".\n   - **Description**: Enter a description for the shell script. This setting is optional, but recommended.\n   - **Hide script notifications on devices:** By default, script notifications are shown for each script that is run. End users see a *IT is configuring your computer* notification from Intune on macOS devices.\n   - **Scr\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "# Use shell scripts on macOS devices in Intune\nUse shell scripts to extend device management capabilities in Intune, beyond what the macOS operating system supports.\n> Rosetta 2 is required to run x64 (Intel) version of apps on Apple Silicon Macs. To install Rosetta 2 on Apple Silicon Macs automatically, deploy a shell script in Intune. To view a sample script, see [Rosetta 2 Installation Script](https://github.com/microsoft/shell-intune-samples/tree/master/macOS/Config/Rosetta2).\n- Devices run macOS 12.0 or later.\n- Intune manages the devices.\n- Devices connect directly to the Internet. Intune doesn't support connection through a proxy.\n- Shell scripts begin with `#!` and are in a valid location such as `#!/bin/sh` or `#!/usr/bin/env zsh`.\n- Shell scripts that run as the signed-in user run for all currently signed-in user accounts on the device at the time of the run.\n- An end user must sign in to the device to execute scripts running as a signed-in user.\n- Root user privileges are required if the script needs to make changes that a standard user account can't make.\n- Shell scripts attempt to run more frequently than the chosen script frequency for certain conditions, such as if the disk is full, if the storage location is tampered with, if the local cache is deleted, or if the Mac device restarts.\n- Shell scripts that run for longer than 60 minutes are stopped and reported as *failed*.\n   - **Description**: Enter a description for the shell script. We recommend this optional setting.\n   - **Hide script notifications on devices:** By default, script notifications are shown for each script that runs. End users see a *IT is configuring your computer* notification from Intune on macOS devices.\n   - **Script frequency:** Select how often the script runs. Choose **Not confi\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/device-management/tools/run-shell-scripts-macos.md",
-          "title": "Use shell scripts on macOS devices in Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-management/tools/run-shell-scripts-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/device-management/tools/run-shell-scripts-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/device-management/tools/run-shell-scripts-macos.md"
-        }
-      ],
-      "lines_added": 67,
-      "lines_removed": 62,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Create, assign, monitor, and troubleshoot shell scripts for macOS devices in Microsoft Intune.",
-          "after": "Deploy shell scripts to macOS devices with Microsoft Intune. Configure run frequency, retries, and user context, then monitor results.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-08-08T00:00:00Z",
-          "after": "2026-11-02T00:00:00Z",
-          "first_captured": false
-        },
-        {
-          "field": "title",
-          "label": "Page title",
-          "before": "Use Shell Scripts on macOS Devices in Intune",
-          "after": "Use shell scripts on macOS devices in Intune",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-0b79a7ec435e",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Custom compliance settings in Microsoft Intune",
-      "summary": "The captured documentation changed in “Requirements; Create a policy with custom compliance settings”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "product": "Intune",
-      "area": "Device Security",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "To expand on Intune’s built-in device compliance options, you can use policies for custom compliance settings on managed devices. Custom settings provide flexibility to base compliance on the settings that are available on a device without having to wait for Intune to add these settings to the built-in policy templates.\nBefore you can add custom settings to a policy, you must prepare a JSON file and a discovery script for use with each supported platform. Both the script and JSON become part of the compliance policy. Each compliance policy supports a single script, and each script can discover multiple settings:\n- Discovery scripts are specific to the different platforms and are delivered to devices as part of the compliance policy. When a device evaluates its policy, the script detects (discovers) the settings from the JSON file, and then reports the results to Intune. Windows devices use a PowerShell script. Linux and macOS devices use a POSIX-compliant shell script.\n  You must upload the scripts to the Microsoft Intune admin center before you create a compliance policy. Select the script when you’re configuring a policy to support custom settings.\n- **Discovery script** - A PowerShell for Windows or a POSIX-compliant shell script for Linux or macOS that you create. The script runs on a device to discover the custom settings defined in your JSON file. The script returns the configuration value of those settings to Intune. You need to upload your script to the Microsoft Intune admin center before you create a compliance policy and then select the script you want to use when creating a policy.\n- **JSON file** - The JSON file defines the custom settings and the value that is to be considered as compliant. It can also contain messages for users on how to restore the devic\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "To expand on Intune's built-in device compliance options, use policies for custom compliance settings on managed devices. Custom settings provide flexibility to base compliance on the settings that are available on a device without waiting for Intune to add these settings to the built-in policy templates.\nBefore you can add custom settings to a policy, prepare a JSON file and a discovery script for use with each supported platform. Both the script and JSON become part of the compliance policy. Each compliance policy supports a single script, and each script can discover multiple settings:\n- Discovery scripts are specific to the different platforms and are delivered to devices as part of the compliance policy. When a device evaluates its policy, the script detects, or *discovers*, the settings from the JSON file, and then reports the results to Intune. Windows devices use a PowerShell script. Linux and macOS devices use a POSIX-compliant shell script.\n  You must upload the scripts to the Microsoft Intune admin center before you create a compliance policy. Select the script when you're configuring a policy to support custom settings.\n- **Discovery script**. A PowerShell script for Windows or a POSIX-compliant shell script for Linux or macOS that you create. The script runs on a device to discover the custom settings you define in your JSON file. The script returns the configuration value of those settings to Intune. You need to upload your script to the Microsoft Intune admin center before you create a compliance policy. Then, select the script you want to use when creating a policy.\n- **JSON file**. The JSON file defines the custom settings and the value that is to be considered as compliant. It can also contain messages for users on how to restore the device to complian\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/device-security/compliance/custom-settings.md",
-          "title": "Custom compliance settings in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/custom-settings",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/device-security/compliance/custom-settings.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/device-security/compliance/custom-settings.md"
-        }
-      ],
-      "lines_added": 23,
-      "lines_removed": 21,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-05-15T00:00:00Z",
-          "after": "2026-11-02T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-59730df02164",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Managed work and school apps for Android",
-      "summary": "The captured documentation changed in “App and data protection policies; How do I install work or school apps?”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "> Managed apps are not currently supported on AOSP devices.\nIntune-managed apps (*managed* apps for short) are work-approved apps managed by your organization and configured to prevent intentional or unintentional data loss. When signed in to a managed app with your work or school account, you might encounter your organization's requirements and restrictions for access. This article provides an overview of Intune-managed apps, how to get the ones you need for work or school, and their restrictions and requirements.\n- Access to internal company websites using Microsoft Edge and the Microsoft Entra ID proxy\n- How you sign in, using workplace credentials\nThese policies prevent sensitive work information from being shared or leaked outside of your org. Restrictions and requirements are only enforced when using an app for work or school, such as when:\n- You're signed in to an app with your work account.\n- You're using apps in the work profile area on your device.\n*Available* apps aren't necessarily required for you to install, but are appropriate apps to use for work or school. You can view all available apps in the Company Portal app. Apps are made available based on device type. For example, if you're using the Company Portal app on your Android device, you'll have access to Android apps, but not iOS apps.",
-      "after": "> Managed apps aren't currently supported on AOSP devices.\nIntune-managed apps (*managed* apps for short) are work-approved apps your organization manages. Your organization configures them to prevent intentional or unintentional data loss. When you sign in to a managed app with your work or school account, you might encounter your organization's requirements and restrictions for access. This article provides an overview of Intune-managed apps, how to get the ones you need for work or school, and their restrictions and requirements.\n- Access to internal company websites by using Microsoft Edge and the Microsoft Entra ID proxy\n- How you sign in, by using workplace credentials\nThese policies prevent sensitive work information from being shared or leaked outside of your organization. Restrictions and requirements are only enforced when you use an app for work or school, such as when:\n- You sign in to an app by using your work account.\n- You use apps in the work profile area on your device.\n*Available* apps aren't necessarily required for you to install, but are appropriate apps to use for work or school. You can view all available apps in the Company Portal app. Apps are made available based on device type. For example, if you're using the Company Portal app on your Android device, you have access to Android apps, but not iOS apps.",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/user-help/apps/managed-apps-android.md",
-          "title": "Managed work and school apps for Android",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/apps/managed-apps-android",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/user-help/apps/managed-apps-android.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/user-help/apps/managed-apps-android.md"
-        }
-      ],
-      "lines_added": 11,
-      "lines_removed": 10,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn about managed apps and where to get Android apps for work or school.",
-          "after": "Get managed work and school apps for Android through Google Play or Company Portal. Learn how app protection policies safeguard your organization's data.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-01-27T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-52019a7b15b8",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Add or change device passcode on work or school device",
-      "summary": "The captured documentation changed in “List of Company Portal messages; Next steps”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "When you enroll your device for work or school use, you might need to adjust the lock screen and startup settings you use to unlock your device so that they align with your organization's password and biometric requirements. Password and biometric requirements are put in place to prevent unauthorized individuals from gaining access to the work or school data on your device. Until you choose a more secure authentication method for your device's lock screen, you might be blocked from accessing your organization's network.\nFor a list of all passcode-related messages in Company Portal, see [Device password messages in Company Portal](ref-password-messages.md). Company Portal sends you one message per password requirement. For example, if your passcode is too short and too simple, you receive one message about the length and one message about the complexity. Your workplace chooses the password and biometric requirements for your device. If the Company Portal messages appear too vague, contact your IT support person directly for the exact password and biometric requirements for your device.\n- If you still receive password and authentication-related messages after updating your settings, try restarting your device.",
-      "after": "When you enroll your device for work or school use, you might need to adjust the lock screen and startup settings you use to unlock your device so that they align with your organization's password and biometric requirements. Password and biometric requirements prevent unauthorized individuals from gaining access to the work or school data on your device. Until you choose a more secure authentication method for your device's lock screen, you might be blocked from accessing your organization's network.\nFor a list of all passcode-related messages, see [Device password messages in Company Portal](ref-password-messages.md). Company Portal sends you one message per password requirement. For example, if your passcode is too short and too simple, you receive one message about the length and one message about the complexity. Your workplace chooses the password and biometric requirements for your device. If the Company Portal messages appear too vague, contact your IT support person directly for the exact password and biometric requirements for your device.\n- If you still receive password and authentication-related messages after you update your settings, try restarting your device.",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/user-help/compliance/password-requirements.md",
-          "title": "Add or change device passcode on work or school device",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/compliance/password-requirements",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/user-help/compliance/password-requirements.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/user-help/compliance/password-requirements.md"
-        }
-      ],
-      "lines_added": 4,
-      "lines_removed": 4,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-11-09T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-64535fdd5ad6",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Sync enrolled device for Windows",
-      "summary": "The captured documentation changed in “Sync from Company Portal app for Windows; Sync from device taskbar or Start menu”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Sync the enrolled device you're using for work to get the latest updates, requirements, and communications from your organization. Company Portal regularly syncs devices as long as you have a Wi-Fi connection. However, if you ever need to disconnect for an extended period of time, you can manually sync the device when you return to get any updates you missed. Syncing can also help resolve work-related downloads or other processes that are in progress or stalled. If you're experiencing slow or unusual behavior while installing or using a work app, try syncing your device to see if an update or requirement is missing.\n   ![Example screenshot of the Company Portal app homepage, highlighting the Settings option.](media/sync-device-windows/company-portal-windows-settings.png)\n   ![Example screenshot of the Company Portal app, highlighting Sync button.](media/sync-device-windows/company-portal-windows-sync.png)\nYou can access Company Portal syncing action from the desktop. This way is useful if you have the app pinned directly to your taskbar or Start menu, and want to quickly sync.\n2. Right-click the app's icon so its menu (also referred to as a jump list) appears.\n   ![Screenshot of the Windows taskbar on a device's desktop. Company Portal app icon was selected and shows a menu with options \"Pin to taskbar,\" \"Close window,\" and \"Sync this device\" action.](media/sync-device-windows/sync-device-from-start-menu-1807.png)\n   - If your screen shows the **Access work or school** option, jump to [Access work or school steps](#access-work-or-school-steps) in this article.\n   - If your screen shows the **Work access** option, jump to [Work access steps](#work-access-steps) in this article.\n   ![Choose your account name next to the briefcase or Microsoft logo.](media/sync-device-wind\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Sync the enrolled device you use for work to get the latest updates, requirements, and communications from your organization. Company Portal regularly syncs devices as long as you have a Wi-Fi connection. If you ever need to disconnect for an extended period of time, you can manually sync the device when you return to get any updates you missed. Syncing can also help resolve work-related downloads or other processes that are in progress or stalled.\n\nIf you're experiencing slow or unusual behavior while installing or using a work app, try syncing your device to see if an update or requirement is missing.\n   ![Screenshot of the Company Portal app homepage, highlighting the Settings option.](media/sync-device-windows/company-portal-windows-settings.png)\n   ![Screenshot of the Company Portal app, highlighting Sync button.](media/sync-device-windows/company-portal-windows-sync.png)\nYou can access Company Portal syncing action from the desktop. This approach is useful if you have the app pinned directly to your taskbar or Start menu, and want to quickly sync.\n2. Right-click the app's icon so its menu (also referred to as a *jump list*) appears.\n   [![Screenshot of the Windows taskbar on a device's desktop with Company Portal app icon selected, showing a menu with options Pin to taskbar, Close window, and Sync this device action.](media/sync-device-windows/sync-device-from-start-menu-1807.png)](media/sync-device-windows/sync-device-from-start-menu-1807.png#lightbox)\n   - If your screen shows the **Access work or school** option, jump to [Access work or school steps](#access-work-or-school-steps).\n   - If your screen shows the **Work access** option, jump to [Work access steps](#work-access-steps).\n   ![Screenshot that shows choose your account name next to the briefcase or Mic\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/user-help/device-actions/sync-device-windows.md",
-          "title": "Sync enrolled device for Windows",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/user-help/device-actions/sync-device-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/user-help/device-actions/sync-device-windows.md"
-        }
-      ],
-      "lines_added": 15,
-      "lines_removed": 12,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Sync your enrolled device using the Company Portal app, the Start menu, the task bar, or the Settings app.",
-          "after": "Sync your enrolled Windows device to get the latest work apps, updates, and requirements. Learn how to sync from Company Portal, the taskbar, or Settings.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-10-16T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-eea3e9529890",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "What information can my organization see when I enroll my device?",
-      "summary": "The captured documentation changed in “Things your organization might see”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "- **Support person**: This is the person or department at your organization that you're supposed to contact if you're having problems with your device. They provide technical support for device setup, enrollment, and access.\n- **IT administrator**: *IT admin* for short, this person or team of people configures the Microsoft Intune device management and enrollment settings for your organization. Some IT admins also provide technical support.\nSome information about network connections for Android devices may be available to your organization. For example, if your organization requires devices to remain within a certain building, your device would identify the network where it's connected.",
-      "after": "- **Support person**: The person or department at your organization that you contact if you have problems with your device. They provide technical support for device setup, enrollment, and access.\n- **IT administrator** (*IT admin* for short): This person or team of people configures the Microsoft Intune device management and enrollment settings for your organization. Some IT admins also provide technical support.\nYour organization might have access to some information about network connections for Android devices. For example, if your organization requires devices to remain within a certain building, your device identifies the network where it's connected.",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/user-help/enrollment/data-visibility.md",
-          "title": "What information can my organization see when I enroll my device?",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/data-visibility",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/user-help/enrollment/data-visibility.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/user-help/enrollment/data-visibility.md"
-        }
-      ],
-      "lines_added": 6,
-      "lines_removed": 5,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Describes the information on your enrolled device that's visible to your organization.",
-          "after": "Microsoft Intune enrollment shares only specific device information with your organization. Review what IT admins can and can't access on personal and work devices.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-01-27T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
           "first_captured": false
         }
       ],
