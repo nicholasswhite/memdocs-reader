@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T20:32:53.325673Z",
-  "latest_commit_at": "2026-11-30T20:32:23Z",
+  "generated_at": "2026-12-01T02:42:14.061103Z",
+  "latest_commit_at": "2026-12-01T02:41:47Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,131 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11067,
+  "total_updates": 11068,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "edeff04a57b8-27f00af24e97",
+      "observed_at": "2026-12-01T02:41:47Z",
+      "observed_date": "2026-12-01",
+      "commit_sha": "edeff04a57b8fc0c797ac5036adc5d89505b3647",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/edeff04a57b8fc0c797ac5036adc5d89505b3647",
+      "title": "Vulnerability Remediation Agent in Microsoft Intune",
+      "summary": "The captured documentation changed in “Agent identity”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Copilot",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- If you use device groups in Microsoft Defender for Endpoint, you must also provide the Vulnerability Remediation Agent's agentic user access to the device groups that contain the devices you want the agent to evaluate. For each applicable Defender device group:\n\n  1. Identify the Microsoft Entra user group assigned to the Defender device group.\n  2. Add the Vulnerability Remediation Agent's agentic user to that Microsoft Entra group.\n  3. Repeat this configuration for each Defender device group that contains devices you want the agent to access.\n\n  After the permissions are applied, run the Vulnerability Remediation Agent session and verify that vulnerability recommendations are displayed.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/copilot/agents/vulnerability-remediation-agent.md",
+          "title": "Vulnerability Remediation Agent in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/copilot/agents/vulnerability-remediation-agent",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/3ac33ed593aaa4a1bd2f245a4b799e48bc9a1100/intune/copilot/agents/vulnerability-remediation-agent.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/edeff04a57b8fc0c797ac5036adc5d89505b3647/intune/copilot/agents/vulnerability-remediation-agent.md"
+        }
+      ],
+      "lines_added": 7,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> If your agent currently uses a human user identity, you must transition to an agentic identity before support for human user identity expires. For the deadline, steps, and what changes, see [Transition existing agents to agentic identity](#transition-existing-agents-to-agentic-identity)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- The agent behavior is limited to the permissions and scope tag assigned to its agentic user. After setup, you must delegate the required permissions to the agentic user in the Entra and Defender admin centers. For the list of required permissions, see [Prerequisites](#prerequisites)."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- If an issue arises with the current agent identity that you can't resolve, you must remove the agent and set it up again. For more information, see [Remove the agent](#remove-the-agent)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "> [!IMPORTANT]"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> If your agent currently uses a human user identity, you must transition to an agentic identity before support for human user identity expires. For the deadline, steps, and what changes, see [Transition existing agents to agentic identity](#transition-existing-agents-to-agentic-identity)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- The agent behavior is limited to the permissions and scope tag assigned to its agentic user. After setup, you must delegate the required permissions to the agentic user in the Entra and Defender admin centers. For the list of required permissions, see [Prerequisites](#prerequisites)."
+              },
+              {
+                "kind": "added",
+                "text": "- If you use device groups in Microsoft Defender for Endpoint, you must also provide the Vulnerability Remediation Agent's agentic user access to the device groups that contain the devices you want the agent to evaluate. For each applicable Defender device group:"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "  1. Identify the Microsoft Entra user group assigned to the Defender device group."
+              },
+              {
+                "kind": "added",
+                "text": "  2. Add the Vulnerability Remediation Agent's agentic user to that Microsoft Entra group."
+              },
+              {
+                "kind": "added",
+                "text": "  3. Repeat this configuration for each Defender device group that contains devices you want the agent to access."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "  After the permissions are applied, run the Vulnerability Remediation Agent session and verify that vulnerability recommendations are displayed."
+              },
+              {
+                "kind": "context",
+                "text": "- If an issue arises with the current agent identity that you can't resolve, you must remove the agent and set it up again. For more information, see [Remove the agent](#remove-the-agent)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "> [!IMPORTANT]"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
     {
       "id": "3ac33ed593aa-4a1ac5dfaae8",
       "observed_at": "2026-11-30T20:32:23Z",
@@ -27853,54 +27973,6 @@
           "field": "ms.date",
           "label": "Document date",
           "before": "2025-01-27T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-b1ffb6ac7ea6",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Introduction to Android work profile",
-      "summary": "The captured documentation changed in “Find your work profile; Get more work apps”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Once you've set up a work profile, your organization can automatically install work apps on your device. You can access all work apps in the work profile. The work profile location varies by device manufacturer and Android version. This section describes where to find the work profile in the app drawer and on the home screen.\n> If you're using a custom launcher, work apps can appear in places other than the app drawer or home screen folder.\nSwipe up on the home screen or select **Apps** to access the app drawer. Work apps appear alongside your personal apps or within a **Work** tab in your app drawer.\nOpen the work version of the Google Play Store to see all of the apps your organization has made available to you.\nContinue to use the work version of the Play Store to search for and install other apps for work. If you don't see an app you need for work, you can request it from your IT support person.\nGoogle Pixel 4 (Android 11) ![Screenshot of Work profile toggle switch turned off in Google Pixel 4 device settings.](media/work-profile-android/google-pixel-4-settings-android.png)\n![Screenshot of Work profile switch turned off in Google Pixel 4 app drawer showing \"Work profile is paused.\"](media/work-profile-android/samsung-galaxy-s20-pause-app-drawer.png)",
-      "after": "After you set up a work profile, your organization can automatically install work apps on your device. You can access all work apps in the work profile. The work profile location varies by device manufacturer and Android version. This section describes where to find the work profile in the app drawer and on the home screen.\n> If you use a custom launcher, work apps can appear in places other than the app drawer or home screen folder.\nSwipe up on the home screen or select **Apps** to access the app drawer. Work apps appear alongside your personal apps or in a **Work** tab in your app drawer.\nOpen the work version of the Google Play Store to see all of the apps your organization makes available to you.\nContinue to use the work version of the Play Store to search for and install other apps for work. If you don't see an app you need for work, request it from your IT support person.\nGoogle Pixel 4 (Android 11)\n\n![Screenshot of Work profile toggle switch turned off in Google Pixel 4 device settings.](media/work-profile-android/google-pixel-4-settings-android.png)\n![Screenshot of Work profile switch turned off in Google Pixel 4 app drawer showing Work profile is paused.](media/work-profile-android/samsung-galaxy-s20-pause-app-drawer.png)",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/user-help/enrollment/work-profile-android.md",
-          "title": "Introduction to Android work profile",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/work-profile-android",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/user-help/enrollment/work-profile-android.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/user-help/enrollment/work-profile-android.md"
-        }
-      ],
-      "lines_added": 12,
-      "lines_removed": 9,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Describes how to navigate a work profile and find work apps on your Intune-enrolled device.",
-          "after": "Android work profile basics for Intune-enrolled devices. Learn to spot work apps by the briefcase badge, find your work profile, and pause it after hours.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-07-01T00:00:00Z",
           "after": "2026-10-30T00:00:00Z",
           "first_captured": false
         }
