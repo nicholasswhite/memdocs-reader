@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T02:45:16.389369Z",
-  "latest_commit_at": "2026-12-03T02:44:26Z",
+  "generated_at": "2026-12-03T14:37:45.130551Z",
+  "latest_commit_at": "2026-12-03T14:37:13Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,235 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11095,
+  "total_updates": 11100,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "95c1a00acc50-70f3849bab4a",
+      "observed_at": "2026-12-03T14:37:13Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "title": "Assign licenses to users",
+      "summary": "The captured documentation changed in “Assign an Intune license in the Microsoft 365 admin center; Use School Data Sync to assign licenses to users in Intune for Education”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Whether you manually add users or synchronize from your on-premises Active Directory, you must first assign each user license before users can enroll their devices in Intune. For a list of licenses, see [Microsoft Intune licensing](licensing.md).\n> Users assigned Intune app protection policy and not enrolling their devices into Microsoft Intune will also require an Intune license to receive the policy.\nYou can use the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?LinkId=698854) to manually add cloud-based users and assign licenses to both cloud-based user accounts and accounts synchronized from your on-premises Active Directory to Microsoft Entra ID.\n2. Choose the box for **Intune** &gt; **Save changes**. If you want to use the Enterprise Mobility + Security E5 or other license, choose that box instead. For more information about Microsoft Intune licenses, see [Microsoft Intune licensing](licensing.md).\nIf you're an educational organization, you can use School Data Sync (SDS) to assign Intune for Education licenses to synced users. Just choose the Intune for Education checkbox when you're setting up your SDS profile.\nWhen you assign an Intune for Education license, make sure that Intune A Direct license is also assigned.\nSee this [overview of School Data Sync](https://support.office.com/article/Overview-of-School-Data-Sync-and-Classroom-f3d1147b-4ade-4905-8518-508e729f2e91) to learn more about SDS.\n- Each **user** that you assign a user software license to may access and use the online services and related software (including System Center software) to manage applications and up to 15 MDM devices.\n- You can purchase licenses for any devices separately from user licenses. Device licenses don't need to be assigned to the devices. Each device that accesse\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Whether you manually add users or synchronize from your on-premises Active Directory, first assign each user a license before users can enroll their devices in Intune. For a list of licenses, see [Microsoft Intune licensing](licensing.md).\n> Users assigned an Intune app protection policy but not enrolling their devices into Microsoft Intune also require an Intune license to receive the policy.\nUse the [Microsoft 365 admin center](https://go.microsoft.com/fwlink/p/?LinkId=698854) to manually add cloud-based users and assign licenses to both cloud-based user accounts and accounts synchronized from your on-premises Active Directory to Microsoft Entra ID.\n2. Choose **Intune**, and then select **Save changes**. If you want to use the **Enterprise Mobility + Security E5** or another license, choose that option instead. For more information, see [Microsoft Intune licensing](licensing.md).\nIf you're an educational organization, you can use School Data Sync (SDS) to assign Intune for Education licenses to synced users. Choose the Intune for Education checkbox when you're setting up your SDS profile.\nWhen you assign an Intune for Education license, ensure that an Intune A Direct license is also assigned.\nFor more information, see [overview of School Data Sync](https://support.office.com/article/Overview-of-School-Data-Sync-and-Classroom-f3d1147b-4ade-4905-8518-508e729f2e91).\n- Each *user* that you assign a user software license to can access and use the online services and related software, including System Center software, to manage applications and up to 15 MDM devices.\n- You can purchase licenses for any devices separately from user licenses. Device licenses don't need to be assigned to the devices. Each device that accesses and uses the online services and related software, i\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/assign-licenses.md",
+          "title": "Assign licenses to users",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/assign-licenses",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/fundamentals/assign-licenses.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/fundamentals/assign-licenses.md"
+        }
+      ],
+      "lines_added": 34,
+      "lines_removed": 27,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Assign licenses to users so they can enroll in Intune",
+          "after": "Assign Intune licenses with the Microsoft 365 admin center or School Data Sync for Intune for Education. Discover how user and device licenses affect service access.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-01-24T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "95c1a00acc50-2cfa4299428d",
+      "observed_at": "2026-12-03T14:37:13Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "title": "Prerequisites for the Certificate Connector for Microsoft Intune",
+      "summary": "The captured documentation changed in “General prerequisites; PKCS”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> Microsoft recommends enabling BitLocker (or an equivalent disk encryption solution) on the drive where the Certificate connector is installed. To learn more, see [BitLocker Overview:](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/).\n  > The Windows Server must be configured with the Desktop Experience, and for versions 2019 or earlier, the Microsoft Edge browser must be installed manually prior to initiating the connector setup. For more information, see [Install Server with Desktop Experience](https://learn.microsoft.com/en-us/windows-server/get-started/getting-started-with-server-with-desktop-experience) in the Windows Server 2016 documentation.\n  > Strong mapping in the Microsoft Intune Certificate Connector is only supported for Windows Server version 2019 or later. For more information, see [Support tip: Implementing strong mapping in Microsoft Intune certificates](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-implementing-strong-mapping-in-microsoft-intune-certificates/4053376).\n- The **Enhanced Security Configuration** must be deactivated.\n- Certificate templates that you use for PKCS requests must be configured with permissions that allow the certificate connector service account to enroll the certificate.\n- The certificate templates must be added to the Certification Authority (CA).\n> Any instance of the connector that supports PKCS can be used to retrieve pending PKCS requests from the Intune Service queue, process Imported certificates, and handle revocation requests. It's not possible to define which connector handles each request.   \n>   \n>  Therefore, each connector that supports PKCS must have the same permissions and be able to connect with all the certification autho\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "> Microsoft recommends enabling BitLocker or an equivalent disk encryption solution on the drive where you install the Certificate connector. For more information, see [BitLocker Overview](https://learn.microsoft.com/en-us/windows/security/operating-system-security/data-protection/bitlocker/).\n  > Configure the Windows Server with the Desktop Experience. For versions 2019 or earlier, manually install the Microsoft Edge browser before you start the connector setup. For more information, see [Install Server with Desktop Experience](https://learn.microsoft.com/en-us/windows-server/get-started/getting-started-with-server-with-desktop-experience) in the Windows Server 2016 documentation.\n  > Strong mapping in the Microsoft Intune Certificate Connector only supports Windows Server version 2019 or later. For more information, see [Support tip: Implementing strong mapping in Microsoft Intune certificates](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-implementing-strong-mapping-in-microsoft-intune-certificates/4053376).\n- Deactivate the **Enhanced Security Configuration**.\n- Configure certificate templates that you use for PKCS requests with permissions that allow the certificate connector service account to enroll the certificate.\n- Add the certificate templates to the Certification Authority (CA).\n> Any instance of the connector that supports PKCS can retrieve pending PKCS requests from the Intune Service queue, process imported certificates, and handle revocation requests.\n>\n> Because you can't define which connector handles each request, each connector that supports PKCS must have the same permissions. Each connector must connect with all the certification authorities defined later in the PKCS profiles.\nTo support PKCS imported certificates, con\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/certificates/connector/prerequisites.md",
+          "title": "Prerequisites for the Certificate Connector for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/prerequisites",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/fundamentals/certificates/connector/prerequisites.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/fundamentals/certificates/connector/prerequisites.md"
+        }
+      ],
+      "lines_added": 29,
+      "lines_removed": 23,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-10-09T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "95c1a00acc50-251c940c3b22",
+      "observed_at": "2026-12-03T14:37:13Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "title": "Install the Certificate Connector for Microsoft Intune",
+      "summary": "The captured documentation changed in “Download and install the connector software; Configure the certificate connector”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "To support your use of certificates with Intune, you can install the Certificate Connector for Microsoft Intune on any Windows Server that meets the [connector prerequisites](prerequisites.md). The following sections help you install and then configure the connector. This article also explains how to modify a previously installed connector, and how to remove the connector from a server.\n3. On the *Install the certificate connector* pane, select the *certificate connector* link to download the connector software. Save the file to a location that's accessible from the server where you're going to install the connector.\n   ![Download the certificate connector software.](media/setup-connector/download-certificate-connector.png)\n4. Sign in to the Windows Server that will host the certificate connector and confirm that the [prerequisites for the certificate connector](prerequisites.md) are installed.\n5. Use an account with admin permissions to the server to run the installer (**IntuneCertificateConnector.exe**). The installer also installs the policy module for NDES. The policy module runs as an application in IIS.\n   > - Either the component that raises this event is not installed on your local computer or the installation is corrupted. You can install or repair the component on the local computer.\n   > You can safely ignore this message. This message displays because the event viewer manifest for the connector could not load while the event viewer is open. After the event viewer closes and then reopens, the correct messages display.\n   - **Configure Now** – Select this option to close the connector installation and open the *Certificate Connector for Microsoft Intune* wizard, which you use to [configure the certificate connector](#configure-the-certificate-connector) on the\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "To support your use of certificates with Intune, install the Certificate Connector for Microsoft Intune on any Windows Server that meets the [connector prerequisites](prerequisites.md). The following sections help you install and then configure the connector. This article also explains how to modify a previously installed connector, and how to remove the connector from a server.\n3. On the **Install the certificate connector** pane, select the **certificate connector** link to download the connector software. Save the file to a location that's accessible from the server where you want to install the connector.\n   [![Screenshot shows the option to download the certificate connector software.](media/setup-connector/download-certificate-connector.png)](media/setup-connector/download-certificate-connector.png#lightbox)\n4. Sign in to the Windows Server where you want to host the certificate connector and confirm that the [prerequisites for the certificate connector](prerequisites.md) are installed.\n5. Use an account with administrator permissions to the server to run the installer (**IntuneCertificateConnector.exe**). The installer also installs the policy module for NDES. The policy module runs as an application in IIS.\n   > - Either the component that raises this event isn't installed on your local computer or the installation is corrupted. You can install or repair the component on the local computer.\n   > You can safely ignore this message. This message displays because the event viewer manifest for the connector couldn't load while the event viewer is open. After the event viewer closes and then reopens, the correct messages display.\n   - **Configure Now**. Select this option to close the connector installation and open the *Certificate Connector for Microsoft Intune* wi\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/certificates/connector/setup-connector.md",
+          "title": "Install the Certificate Connector for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/setup-connector",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/fundamentals/certificates/connector/setup-connector.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/fundamentals/certificates/connector/setup-connector.md"
+        }
+      ],
+      "lines_added": 28,
+      "lines_removed": 28,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-06T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "95c1a00acc50-c0272fc29cda",
+      "observed_at": "2026-12-03T14:37:13Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "title": "Deployment guide: Manage iOS/iPadOS devices in Microsoft Intune",
+      "summary": "The captured documentation changed in “Prerequisites; Create compliance rules”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Before you begin, complete these prerequisites to enable iOS/iPadOS device management in Intune. For more detailed information about how to set up, onboard, or move to Intune, see the [Intune setup deployment guide](setup-migration.md).\nWe recommend you use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.\nFor more information on the built-in roles and what they can do, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview.md) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles.md).\nUse compliance policies to define the rules and conditions that users and devices should meet to access your protected resources. If you use Conditional Access, your Conditional Access policies can use your device compliance results to block access to resources from noncompliant devices. For a detailed explanation about compliance policies and how to get started, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview.md).\n| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth.md) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2; for example, those apps that use basic and form-based authentication. Before you block access, however, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to acces\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Before you begin, complete these prerequisites to enable iOS/iPadOS device management in Intune. For more information, see [Intune setup deployment guide](setup-migration.md).\nUse the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.\nFor more information, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview.md) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles.md).\nUse compliance policies to define the rules and conditions that users and devices should meet to access your protected resources. If you use Conditional Access, your Conditional Access policies can use your device compliance results to block access to resources from noncompliant devices. For more information, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview.md).\n| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth.md) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2. For example, those apps that use basic and form-based authentication. Before you block access, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things you forgot about or are unaware of. For example, things like meeting room calendar kiosks use basic authentication. |\nSet up authentication methods in Intune to ensur\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/platform-guide-ios-ipados.md",
+          "title": "Deployment guide: Manage iOS/iPadOS devices in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-ios-ipados",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/fundamentals/platform-guide-ios-ipados.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/fundamentals/platform-guide-ios-ipados.md"
+        }
+      ],
+      "lines_added": 16,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "A guide to managing iOS/iPadOS devices in Microsoft Intune.",
+          "after": "Manage iOS/iPadOS devices in Microsoft Intune with this deployment guide. Set up enrollment, compliance, security, and apps.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-07-22T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "95c1a00acc50-2316e68c7acd",
+      "observed_at": "2026-12-03T14:37:13Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/95c1a00acc5050f3b37c7137d87f771f617b4767",
+      "title": "Deployment guide: Manage macOS devices in Microsoft Intune",
+      "summary": "The captured documentation changed in “Prerequisites; Plan for your deployment”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "We recommend you use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.\nFor more information on the built-in roles and what they can do, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview.md) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles.md).\nFor more detailed information about how to do the initial setup, onboard, or move to Microsoft Intune, see the [Intune setup deployment guide](setup-migration.md).\nUse the [Microsoft Intune planning guide](planning-guide.md) to define your device management goals, use-case scenarios, and requirements. It will also help you plan for rollout, communication, support, testing, and validation. For example, because the Company Portal app for macOS isn't available in the App Store, we recommend having a communication plan so that end users know how to install Company Portal and enroll their devices.\nConfigure the enrollment methods and experience for company-owned and personal macOS devices. This step ensures that devices receive Intune policies and configurations after they enroll. Intune supports Bring Your Own Device (BYOD) enrollment, Apple Automated Device Enrollment, and direct enrollment for corporate devices. For information about each enrollment method and how to choose one that's right for your organization, see the [macOS device enrollment guide for Microsoft Intune](../device-enrollment/apple/guide-macos.md).\n| [Set up enrollment for user-owned (BYOD) devices](../device-enrollment/apple/methods-macos.md) | Complete the prerequisites in this article to enable enrollment for user-owned devices. You'll also\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.\nFor more information, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview.md) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles.md).\nFor more information about how to do the initial setup, onboard, or move to Microsoft Intune, see the [Intune setup deployment guide](setup-migration.md).\nUse the [Microsoft Intune planning guide](planning-guide.md) to define your device management goals, use-case scenarios, and requirements. It also helps you plan for rollout, communication, support, testing, and validation. For example, because the Company Portal app for macOS isn't available in the App Store, we recommend having a communication plan so that end users know how to install Company Portal and enroll their devices.\nConfigure the enrollment methods and experience for company-owned and personal macOS devices. This step ensures that devices receive Intune policies and configurations after they enroll. Intune supports *Bring Your Own Device* (BYOD) enrollment, Apple Automated Device Enrollment, and direct enrollment for corporate devices. For information about each enrollment method and how to choose one that's right for your organization, see the [macOS device enrollment guide for Microsoft Intune](../device-enrollment/apple/guide-macos.md).\n| [Set up enrollment for user-owned (BYOD) devices](../device-enrollment/apple/methods-macos.md) | Complete the prerequisites in this article to enable enrollment for user-owned devices. You also find enrollment resources and links to share with device users so that the\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/platform-guide-macos.md",
+          "title": "Deployment guide: Manage macOS devices in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-macos",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/fundamentals/platform-guide-macos.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/fundamentals/platform-guide-macos.md"
+        }
+      ],
+      "lines_added": 29,
+      "lines_removed": 28,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn the recommended processes to manage macOS devices in Microsoft Intune.",
+          "after": "Deploy and manage macOS devices with Microsoft Intune. Follow recommended steps for enrollment, compliance, endpoint security, and app deployment.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-07-31T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "299a30976b80-c22e93742422",
       "observed_at": "2026-12-03T02:44:26Z",
@@ -28007,220 +28231,6 @@
           "label": "Document date",
           "before": "2020-07-08T00:00:00Z",
           "after": "2026-11-03T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "ab281ff9f891-e87a75b55b11",
-      "observed_at": "2026-11-10T20:32:27Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "title": "Enroll device with Android work profile",
-      "summary": "The captured documentation changed in “Before you begin; Enroll device”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Enroll your personal Android device to get access to work emails, apps, Wi-Fi, and other resources. During enrollment, you will:\n1. Create a work profile.\n2. Activate the work profile.\n3. Update device settings.\nThis article describes how to enroll your device using the Intune Company Portal app. For more information about the work profile and its features, see [Introduction to Android work profile](work-profile-android.md).\n[Install the Intune Company Portal app from Google Play](https://play.google.com/store/apps/details?id=com.microsoft.windowsintune.companyportal). The Company Portal app is used to enroll and manage your device, install work apps, and get IT support.\nMake sure you're signed in to the primary user account on your device. Work profile enrollment isn't supported on secondary user accounts.\n2. On the **Company Access Setup** screen, review the tasks required to enroll your device. Then tap **BEGIN**.\n3. On the privacy information screen, review the list of items that your organization can and can't see on your device. Then tap **CONTINUE**.\n4. Review the Google terms for creating a work profile. Accept the terms to continue. The appearance of this screen varies based on OS version.\n7. On the **Company Access Setup** screen, confirm that you created the profile. Then tap **CONTINUE** to proceed to the next enrollment task.\n9. On the **Company Access Setup** screen, confirm that the work profile is active. Then tap **CONTINUE** to proceed to the next enrollment task.\n10. In the Company Portal app, review the list of settings your organization requires. Update the settings on your device if necessary. Tap **RESOLVE** to open the setting on your device. After you're done updating settings, tap **CONFIRM DEVICE SETTINGS**.\n![Screenshot of Company Portal's Up\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Enroll your personal Android device to get access to work emails, apps, Wi-Fi, and other resources. During enrollment, you:\n- Create a work profile.\n- Activate the work profile.\n- Update device settings.\nThis article describes how to enroll your device by using the Intune Company Portal app. For more information, see [Introduction to Android work profile](work-profile-android.md).\n[Install the Intune Company Portal app from Google Play](https://play.google.com/store/apps/details?id=com.microsoft.windowsintune.companyportal). Use the Company Portal app to enroll and manage your device, install work apps, and get IT support.\nEnsure you sign in to the primary user account on your device. The system doesn't support work profile enrollment on secondary user accounts.\n2. On the **Company Access Setup** screen, review the tasks required to enroll your device. Then select **BEGIN**.\n3. On the privacy information screen, review the list of items that your organization can and can't see on your device. Then select **CONTINUE**.\n4. Review the Google terms for creating a work profile. Accept the terms to continue. The appearance of this screen varies based on operating system version.\n7. On the **Company Access Setup** screen, confirm that you created the profile. Then select **CONTINUE** to proceed to the next enrollment task.\n9. On the **Company Access Setup** screen, confirm that the work profile is active. Then select **CONTINUE** to proceed to the next enrollment task.\n10. In the Company Portal app, review the list of settings your organization requires. Update the settings on your device if necessary. Select **RESOLVE** to open the setting on your device. After you're done updating settings, select **CONFIRM DEVICE SETTINGS**.\n    ![Screenshot of Company Portal's Update devic\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/user-help/enrollment/enroll-work-profile-android.md",
-          "title": "Enroll device with Android work profile",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-work-profile-android",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/user-help/enrollment/enroll-work-profile-android.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/user-help/enrollment/enroll-work-profile-android.md"
-        }
-      ],
-      "lines_added": 20,
-      "lines_removed": 21,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "How create a work profile and enroll device with Intune Company Portal.",
-          "after": "Create an Android work profile with Intune Company Portal and enroll your personal device. Follow this guide to access work apps and resources.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-11-13T00:00:00Z",
-          "after": "2026-11-03T00:00:00Z",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "fa66c9415621-fd53d103e6f9",
-      "observed_at": "2026-11-10T02:37:00Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "fa66c94156215c28d07783656e68f91c356da2e7",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/fa66c94156215c28d07783656e68f91c356da2e7",
-      "title": "Configure the Microsoft Managed Home Screen App for Android Enterprise",
-      "summary": "The captured documentation changed in “Using Configuration Designer”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "| Exclude these apps from the silence setting | bundleArray | See **Enter JSON Data** section of this document | Specify apps to exclude from silencing while Managed Home Screen requires authentication. These apps can start activities, show notifications, appear in recent apps, or trigger alerts like toasts, dialogs, or ringing while the device is locked. Specify the apps by entering the package name for each app that you want to exclude. **Note:** On devices running Android 11 and later, if a user opens protected content in a MAM-integrated app while Managed Home Screen requires sign-in or session PIN authentication, the app redirects the user to Managed Home Screen to authenticate. To use this behavior, exclude the MAM-integrated app from silencing and assign an [Intune app protection policy](../protection/create-policy.md) to both the app and the signed-in user. No specific app protection policy setting is required. | ❌ |",
-      "after": "| Exclude these apps from the silence setting | bundleArray | See **Enter JSON Data** section of this document | Specify apps to exclude from silencing while Managed Home Screen requires authentication. These apps can start activities, show notifications, appear in recent apps, or trigger alerts like toasts, dialogs, or ringing while the device is locked. Specify the apps by entering the package name for each app that you want to exclude. **Note:** If a user opens protected content in a MAM-integrated app while Managed Home Screen requires sign-in or session PIN authentication, the app redirects the user to Managed Home Screen to authenticate. To use this behavior, exclude the MAM-integrated app from silencing and assign an [Intune app protection policy](../protection/create-policy.md) to both the app and the signed-in user. No specific app protection policy setting is required. | ❌ |",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/configuration/configure-managed-home-screen.md",
-          "title": "Configure the Microsoft Managed Home Screen App for Android Enterprise",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/app-management/configuration/configure-managed-home-screen.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/app-management/configuration/configure-managed-home-screen.md"
-        }
-      ],
-      "lines_added": 1,
-      "lines_removed": 1
-    },
-    {
-      "id": "fa66c9415621-5455d6f518bc",
-      "observed_at": "2026-11-10T02:37:00Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "fa66c94156215c28d07783656e68f91c356da2e7",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/fa66c94156215c28d07783656e68f91c356da2e7",
-      "title": "Become a Microsoft Intune Mobile Device Management Partner",
-      "summary": "This article was newly captured in the tracker. This does not establish when Microsoft first published it or released a feature.",
-      "kind": "new",
-      "platforms": [
-        "Android",
-        "iOS/iPadOS",
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Security",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "# Become a Microsoft Intune Mobile Device Management Partner\n\nThe Third-Party Compliance MDM Partner Program is designed for mobile device management (MDM) solutions that determine and manage compliance for user-associated devices and use Microsoft Entra ID to communicate device compliance status to Microsoft services.\n\n## Supported scenarios\n\nTo be eligible as an Intune compliance partner, your MDM solution must meet the following criteria:\n\n- Manage devices using MDM protocols.\n- Evaluate device compliance for user-based scenarios.\n- Use Microsoft Entra ID for user identification.\n- Support one or more of the following platforms: Android, iOS/iPadOS, and macOS.\n\n## Apply to become an Intune compliance MDM partner\n\nPartners interested in integrating with Microsoft should begin by creating a Microsoft Entra app for their MDM product. For instructions, see [Register a Microsoft Entra app and create a service principal](https://learn.microsoft.com/en-us/entra/identity-platform/howto-create-service-principal-portal).\n\nAfter you create a Microsoft Entra app and obtain a Microsoft Entra app ID, you can apply to become a partner through the [Intune Compliance MDM Partner Application](https://forms.cloud.microsoft/r/GKYuFnrSdv).\n\nMicrosoft uses the submitted information to validate that:\n\n- The solution aligns with the intended Intune and Microsoft Entra ID Conditional Access scenario.\n- The proposed integration is appropriate for the Intune Device Compliance API.\n- The partner is prepared to provide enterprise-grade support to customers after launch.\n\nTo protect your organization and customers, do not include detailed implementation information, source code, API payloads, security internals, proprietary design details, or other information not reasonably necessary for Microso\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/device-security/compliance/become-mobile-device-management-compliance-provider.md",
-          "title": "Become a Microsoft Intune Mobile Device Management Partner",
-          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/become-mobile-device-management-compliance-provider",
-          "old_url": null,
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/device-security/compliance/become-mobile-device-management-compliance-provider.md"
-        }
-      ],
-      "lines_added": 63,
-      "lines_removed": 0
-    },
-    {
-      "id": "fa66c9415621-91096db0faaf",
-      "observed_at": "2026-11-10T02:37:00Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "fa66c94156215c28d07783656e68f91c356da2e7",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/fa66c94156215c28d07783656e68f91c356da2e7",
-      "title": "Using third-party device compliance partners with Intune",
-      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Security",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "# Support third-party device compliance partners in Intune",
-      "after": "# Using third-party device compliance partners with Intune",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-security/compliance/third-party-partners.md",
-          "title": "Using third-party device compliance partners with Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/device-security/compliance/third-party-partners.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/device-security/compliance/third-party-partners.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "title",
-          "label": "Page title",
-          "before": "Support third-party device compliance partners in Intune",
-          "after": "Using third-party device compliance partners with Intune",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "fa66c9415621-251c940c3b22",
-      "observed_at": "2026-11-10T02:37:00Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "fa66c94156215c28d07783656e68f91c356da2e7",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/fa66c94156215c28d07783656e68f91c356da2e7",
-      "title": "Install the Certificate Connector for Microsoft Intune",
-      "summary": "The captured documentation changed in “Configure the certificate connector”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Fundamentals",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "> Be sure to include the HTTP or HTTPS prefix. This is a change from the proxy configuration for previous versions of the connector.",
-      "after": "> Include the HTTP or HTTPS prefix in the proxy address. This requirement differs from previous versions of the connector.\n   >\n   > The proxy settings configured in the Certificate Connector wizard apply to the connector services. They don't configure the system-wide Windows HTTP Services (WinHTTP) proxy.\n   >\n   > If your environment also requires a WinHTTP proxy, configure it separately. Changing the system-wide WinHTTP proxy can affect other applications and services that use the default WinHTTP proxy configuration. Review any changes with your network administrator.\n\n   If your environment requires a system-wide static WinHTTP proxy, use the following procedure:\n\n   1. Open **Command Prompt as administrator**. Before making changes, display and record the existing configuration:\n\n      ```cmd\n      netsh winhttp show proxy\n      ```\n   2. Configure the proxy. The following example sets a static proxy and bypass list. Replace the server, port, and bypass entries with values approved for your environment:\n\n      ```cmd\n      netsh winhttp set proxy proxy-server=\"proxy.contoso.com:8080\" bypass-list=\"<local>;*.contoso.com\"\n      ```\n\n      The bypass list allows direct connections to short-name hosts and hosts matching `*.contoso.com`.\n   3. Verify the resulting configuration:\n\n      ```cmd\n      netsh winhttp show proxy\n      ```\n\n   To remove the configured proxy and use direct connections, run the following command only if direct connectivity is intended:\n\n   ```cmd\n   netsh winhttp reset proxy\n   ```\n\n   Resetting the proxy doesn't restore a previous proxy configuration and can interrupt connectivity where a proxy is required.\n\n   For available commands and configuration options, see [netsh winhttp](https://learn.microsoft.com/en-us/windows-server/administration/wi\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/fundamentals/certificates/connector/setup-connector.md",
-          "title": "Install the Certificate Connector for Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/certificates/connector/setup-connector",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/fundamentals/certificates/connector/setup-connector.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/fundamentals/certificates/connector/setup-connector.md"
-        }
-      ],
-      "lines_added": 38,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "ai-usage",
-          "label": "ai-usage",
-          "before": null,
-          "after": "ai-assisted",
-          "first_captured": false
-        },
-        {
-          "field": "ms.custom",
-          "label": "Custom classifications",
-          "before": null,
-          "after": "msecd-doc-authoring-1032",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-10-09T00:00:00Z",
-          "after": "2026-11-06T00:00:00Z",
           "first_captured": false
         }
       ],
