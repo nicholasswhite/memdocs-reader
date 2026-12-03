@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T20:37:27.580535Z",
-  "latest_commit_at": "2026-12-01T20:36:56Z",
+  "generated_at": "2026-12-03T02:45:16.389369Z",
+  "latest_commit_at": "2026-12-03T02:44:26Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,806 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11082,
+  "total_updates": 11095,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "299a30976b80-c22e93742422",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Overview of Windows Autopilot device association",
+      "summary": "The captured documentation changed in “Benefits; Key capabilities”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- **Device naming before enrollment** - Apply a device name using a template before the device enrolls, so the device carries the correct name from the start of its lifecycle.",
+      "after": "- **Device naming before enrollment** - Use a device name template or configure a unique name for an individual associated device.\n### Configure unique device names for associated devices\n\nYou can configure a unique name for each associated device instead of relying on a device name template.\n\nTo configure a custom name for an associated device, follow these steps:\n\n1. In the Microsoft Intune admin center, go to **Enrollment** &gt; **Device association** and select a device.\n2. For **Associated device name**, enter a custom name.\n\nThe device receives the name during Windows Autopilot device preparation in OOBE.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/device-association/overview.md",
+          "title": "Overview of Windows Autopilot device association",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/device-association/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/autopilot/device-preparation/device-association/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/autopilot/device-preparation/device-association/overview.md"
+        }
+      ],
+      "lines_added": 15,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-08-25T00:00:00Z",
+          "after": "2026-12-02T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-57ab3966b639",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Windows Autopilot device preparation: What's new",
+      "summary": "The captured documentation changed in “Configure unique device names for associated devices”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "Find recent feature updates for Windows Autopilot device preparation and links to guidance for planning and configuring device deployments.\n\n## Configure unique device names for associated devices\n\nDate added: *December 2, 2026*\n\nYou can configure a unique name for each associated device instead of relying on a device name template. In the Microsoft Intune admin center, go to **Enrollment** &gt; **Device association** and select a device. For **Associated device name**, enter a custom name. The device receives the name during Windows Autopilot device preparation in the out-of-box experience (OOBE).\n\nFor guidance, see [Configure unique device names for associated devices](device-association/overview.md#configure-unique-device-names-for-associated-devices).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/whats-new.md",
+          "title": "Windows Autopilot device preparation: What's new",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/autopilot/device-preparation/whats-new.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/autopilot/device-preparation/whats-new.md"
+        }
+      ],
+      "lines_added": 15,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "# Windows Autopilot device preparation: What's new"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "> [!TIP]"
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "# Windows Autopilot device preparation: What's new"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Find recent feature updates for Windows Autopilot device preparation and links to guidance for planning and configuring device deployments."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "> [!TIP]"
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              }
+            ]
+          },
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`."
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              },
+              {
+                "kind": "context",
+                "text": "> For more information on using RSS for notifications, see [How to use the docs](https://learn.microsoft.com/en-us/intune/use-docs#notifications) in the Intune documentation."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Block on Enterprise App Management auto-update apps in Windows Autopilot device preparation policies"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`."
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              },
+              {
+                "kind": "context",
+                "text": "> For more information on using RSS for notifications, see [How to use the docs](https://learn.microsoft.com/en-us/intune/use-docs#notifications) in the Intune documentation."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "## Configure unique device names for associated devices"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Date added: *December 2, 2026*"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "You can configure a unique name for each associated device instead of relying on a device name template. In the Microsoft Intune admin center, go to **Enrollment** &gt; **Device association** and select a device. For **Associated device name**, enter a custom name. The device receives the name during Windows Autopilot device preparation in the out-of-box experience (OOBE)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "For guidance, see [Configure unique device names for associated devices](device-association/overview.md#configure-unique-device-names-for-associated-devices)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Block on Enterprise App Management auto-update apps in Windows Autopilot device preparation policies"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-29T00:00:00Z",
+          "after": "2026-12-02T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-428c0a445bb8",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Trusted root certificate profiles for Microsoft Intune",
+      "summary": "The captured documentation changed in “Export the trusted root CA certificate; Create trusted certificate profiles”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "When using Intune to provision devices with certificates to access your corporate resources and network, use a *trusted certificate* profile to deploy the trusted root certificate to those devices. Trusted root certificates establish a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued.\nYou deploy the trusted certificate profile to the same devices and users that receive the certificate profiles for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS), and imported PKCS.\nTo use PKCS, SCEP, and PKCS imported certificates, devices must trust your root Certification Authority. To establish trust, export the Trusted Root CA certificate, and any intermediate or issuing Certification Authority certificates, as a public certificate (`.cer`). You can get these certificates from the issuing CA, or from any device that trusts your issuing CA.\nTo export the certificate, refer to the documentation for your Certification Authority. You need to export the public certificate as a DER-encoded `.cer` file. Don't export the private key, a `.pfx` file.\nBefore you create a SCEP, PKCS, or PKCS imported certificate profile, create and deploy a trusted certificate profile. Deploy the trusted certificate profile to the same groups that receive the other certificate profile types. This step makes sure that each device can recognize the legitimacy of your CA, including VPN, Wi-Fi, and email profiles.\n> This is a known issue with the presentation of the platform for Trusted certificate profiles. While the profile displays a platform of Windows 8.1 and later, it is functional for Windows 10 an Windows 11.\n> The *Trusted Certificate* profile in Intune can only be used to deliver either root or intermediate\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "When you use Intune to provision devices with certificates to access your corporate resources and network, use a *trusted certificate* profile to deploy the trusted root certificate to those devices. Trusted root certificates establish a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued.\nDeploy the trusted certificate profile to the same devices and users that receive the certificate profiles for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS), and imported PKCS.\nTo use PKCS, SCEP, and PKCS imported certificates, devices must trust your root Certification Authority (CA). To establish trust, export the Trusted Root CA certificate, and any intermediate or issuing Certification Authority certificates, as a public certificate (`.cer`). You can get these certificates from the issuing CA, or from any device that trusts your issuing CA.\nTo export the certificate, refer to the documentation for your Certification Authority. Export the public certificate as a DER-encoded `.cer` file. Don't export the private key, a `.pfx` file.\nBefore you create a SCEP, PKCS, or PKCS imported certificate profile, create and deploy a trusted certificate profile. Deploy the trusted certificate profile to the same groups that receive the other certificate profile types. This step ensures that each device can recognize the legitimacy of your CA, including VPN, Wi-Fi, and email profiles.\n> This condition is a known issue with the presentation of the platform for Trusted certificate profiles. While the profile displays a platform of Windows 8.1 and later, it is functional for Windows 10 and Windows 11.\n> The *Trusted Certificate* profile in Intune can only be used to deliver either root or intermediate c\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/certificates/trusted-root-profiles.md",
+          "title": "Trusted root certificate profiles for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/certificates/trusted-root-profiles",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/device-configuration/certificates/trusted-root-profiles.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/device-configuration/certificates/trusted-root-profiles.md"
+        }
+      ],
+      "lines_added": 25,
+      "lines_removed": 24,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Create and deploy trusted certificate profiles to deploy a trusted root certificate to managed devices in Intune. Trusted certificate profiles support use of Simple Certificate Enrollment Protocol (SCEP) and Public Key Cryptography Standards (PKCS) certificate profiles with Microsoft Intune.",
+          "after": "Create and deploy trusted certificate profiles to deploy a trusted root certificate to managed devices in Intune.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-09-23T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-34fe0f343480",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Create a device configuration profile in Microsoft Intune",
+      "summary": "The captured documentation changed in “Prerequisites; Create the profile”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "Windows",
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Device configuration profiles allow you to add and configure device settings, and then push these settings to devices in your organization. You have some options when creating policies:\n- **Baselines**: On Windows devices, these baselines include preconfigured security settings. If you want to create security policy using recommendations by Microsoft security teams, then use security baselines.\n  For more information, go to [Security baselines](../device-security/security-baselines/overview.md).\n- **Settings catalog**: On your Apple, Android, and Windows devices, you can use the settings catalog to configure device features and settings. The settings catalog has all the available settings, and in one location. For example, you can see all the settings that apply to BitLocker, and create a policy that just focuses on BitLocker. On macOS devices, use the settings catalog to configure Microsoft Edge version 77 and settings.\n  More settings are continually being added to the settings catalog. For more information, go to [Settings catalog](settings-catalog/index.md).\n- **Templates**: On your devices, you can use the built-in templates. Each template includes a logical grouping of settings that configure a feature or concept, such as VPN, email, kiosk devices, and more. If you're familiar with creating device configuration policies in Microsoft Intune, then you're already using these templates.\n  For more information, including the available templates, go to [Apply features and settings on your devices using device profiles](overview.md).\n- Shows you how to add a scope tag to \"filter\" your policies.\n- At a minimum, sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) with the **Policy and Profile manager** role. For information on th\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Device configuration profiles allow you to add and configure device settings, and then push these settings to devices in your organization. You have options when creating policies:\n- **Baselines**: On Windows devices, these baselines include preconfigured security settings. If you want to create security policy using recommendations by Microsoft security teams, use security baselines.\n  For more information, see [Security baselines](../device-security/security-baselines/overview.md).\n- **Settings catalog**: On your Apple, Android, and Windows devices, you can use the settings catalog to configure device features and settings. The settings catalog has all the available settings in one location. For example, you can see all the settings that apply to BitLocker and create a policy that just focuses on BitLocker. On macOS devices, use the settings catalog to configure Microsoft Edge version 77 and settings.\n  More settings are continually being added to the settings catalog. For more information, see [Settings catalog](settings-catalog/index.md).\n- **Templates**: On your devices, you can use the built-in templates. Each template includes a logical grouping of settings that configure a feature or concept, such as VPN, email, kiosk devices, and more. If you're familiar with creating device configuration policies in Microsoft Intune, you're already using these templates.\n  For more information, including the available templates, see [Apply features and settings on your devices using device profiles](overview.md).\n- Shows you how to add a scope tag to *filter* your policies.\n- At a minimum, sign in to the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) with the **Policy and Profile manager** role. For more information, see [Role-based access con\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/create-device-profile.md",
+          "title": "Create a device configuration profile in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/create-device-profile",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/device-configuration/create-device-profile.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/device-configuration/create-device-profile.md"
+        }
+      ],
+      "lines_added": 28,
+      "lines_removed": 27,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Add or configure a device configuration profile in Microsoft Intune. Select the platform type, configure the settings, and add a scope tag. Learn more about applicability rules, and the policy refresh cycle times.",
+          "after": "Add or configure a device configuration profile in Microsoft Intune. Learn more about applicability rules, and the policy refresh cycle times.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-09-15T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-def611c410c4",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices",
+      "summary": "The captured documentation changed in “Microsoft Enterprise SSO plug-in vs. Kerberos SSO extension”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "---",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios.md",
+          "title": "Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios.md"
+        }
+      ],
+      "lines_added": 0,
+      "lines_removed": 2
+    },
+    {
+      "id": "299a30976b80-f3a111f2146f",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Use custom settings for Windows client devices in Intune",
+      "summary": "The captured documentation changed in “OMA-URI settings; Find the policies you can configure”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "This article describes some of the different custom settings you can control on Windows client devices. As part of your mobile device management (MDM) solution, use these settings to configure settings that aren't built in to Intune.\nFor more information on custom profiles, go to [Create a profile with custom settings](configure-custom-settings.md).\nThese settings are added to a device configuration profile in Intune, and then assigned or deployed to your Windows client devices.\nWindows client custom profiles use Open Mobile Alliance Uniform Resource Identifier (OMA-URI) settings to configure different features. These settings are typically used by mobile device manufacturers to control features on the device.\nIf you're looking for a specific setting, the [Windows device restriction profile](ref-device-restrictions-windows.md) and the [Settings catalog](../settings-catalog/index.md) include many built-in settings. So, you may not need to enter custom values.\n- **Description**: Enter a description that gives an overview of the setting, and any other important details.\n- **Data type**: Select the data type you'll use for this OMA-URI setting. Your options:\nAfter you add some settings, you can select **Export**. **Export** creates a list of all the values you added in a comma-separated values (`.csv`) file.\nFor a complete list of all configuration service providers (CSPs) that Windows client supports, go to the [CSP reference](https://learn.microsoft.com/en-us/windows/client-management/mdm/configuration-service-provider-reference).\nAlso, Intune doesn't support all the settings listed in [CSP reference](https://learn.microsoft.com/en-us/windows/client-management/mdm/configuration-service-provider-reference). To find out if Intune supports the setting you want, open the arti\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "This article describes some of the different custom settings you can control on Windows client devices. As part of your mobile device management (MDM) solution, use these settings to configure settings that aren't built into Intune.\nFor more information about custom profiles, see [Create a profile with custom settings](configure-custom-settings.md).\nAdd these settings to a device configuration profile in Intune, and then assign or deploy the profile to your Windows client devices.\nWindows client custom profiles use Open Mobile Alliance Uniform Resource Identifier (OMA-URI) settings to configure different features. Mobile device manufacturers typically use these settings to control features on the device.\nIf you're looking for a specific setting, check the [Windows device restriction profile](ref-device-restrictions-windows.md) and the [Settings catalog](../settings-catalog/index.md) for many built-in settings. You might not need to enter custom values.\n- **Description**: Enter a description that gives an overview of the setting and any other important details.\n- **Data type**: Select the data type you use for this OMA-URI setting. Your options:\nAfter you add settings, select **Export**. **Export** creates a list of all the values you added in a comma-separated values (`.csv`) file.\nFor all configuration service providers (CSPs) that Windows client supports, see the [CSP reference](https://learn.microsoft.com/en-us/windows/client-management/mdm/configuration-service-provider-reference).\nAlso, Intune doesn't support all the settings listed in [CSP reference](https://learn.microsoft.com/en-us/windows/client-management/mdm/configuration-service-provider-reference). To find out if Intune supports the setting you want, open the article for that setting. Each setting page show\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-custom-settings-windows.md",
+          "title": "Use custom settings for Windows client devices in Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-custom-settings-windows",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/device-configuration/templates/configure-custom-settings-windows.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/device-configuration/templates/configure-custom-settings-windows.md"
+        }
+      ],
+      "lines_added": 20,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Add or create a custom profile to use the OMA-URI settings for devices running Windows 10/11 client in Microsoft Intune. Use a custom profile to add custom settings.",
+          "after": "Add or create a custom profile to use the OMA-URI settings for devices that run Windows 10 or Windows 11 in Microsoft Intune.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-06-25T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-c21655cd24fb",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Use the Microsoft Enterprise SSO plug-in on macOS devices",
+      "summary": "The captured documentation changed in “Prerequisites; Microsoft Enterprise SSO plug-in vs. Kerberos SSO extension”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS",
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "For iOS/iPadOS, go to [Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices](../settings-catalog/configure-enterprise-sso-plugin-ios.md).\n- **Device features template** (**this article**) - This option configures only the SSO app extension and uses your MDM provider, like Intune, to deploy the settings to devices.\n- **[Settings Catalog](../settings-catalog/configure-platform-sso-macos.md)** - This option configures Platform SSO and the SSO app extension together. You use Intune to deploy the settings to your devices.\n  Use the settings catalog settings if you want to configure both the Platform SSO and SSO app extension settings. For more information, go to [Configure platform SSO for macOS devices in Microsoft Intune](../settings-catalog/configure-platform-sso-macos.md).\nFor an overview of your SSO options on Apple devices, go to [SSO overview and options for Apple devices in Microsoft Intune](../enterprise-sso-plugin.md).\nThis article shows how to create an SSO app extension configuration policy for macOS Apple devices with Intune, Jamf Pro, and other MDM solutions.\nIf you want to configure Platform SSO and SSO app extension settings together, then go to [Configure platform SSO for macOS devices in Microsoft Intune](../settings-catalog/configure-platform-sso-macos.md).\n- The device must support the plug-in:\n- The Microsoft Company Portal app must be installed and configured on the device.\n- The device must support the plug-in:\n- The Microsoft Company Portal app must be installed on the device.\n  Users can install the Company Portal app manually. Or, admins can deploy the app using Jamf Pro. For a list of options on how to install the Company Portal app, go to [Package Management - Adding a Package to Jamf Admin](https://learn.jamf.com/bundle/jamf-pro-documen\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "For iOS/iPadOS, see [Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices](../settings-catalog/configure-enterprise-sso-plugin-ios.md).\n- **Device features template** (**this article**). This option configures only the SSO app extension and uses your MDM provider, like Intune, to deploy the settings to devices.\n- **[Settings Catalog](../settings-catalog/configure-platform-sso-macos.md)**. This option configures Platform SSO and the SSO app extension together. Use Intune to deploy the settings to your devices.\n  Use the settings catalog settings if you want to configure both the Platform SSO and SSO app extension settings. For more information, see [Configure platform SSO for macOS devices in Microsoft Intune](../settings-catalog/configure-platform-sso-macos.md).\nFor more information, see [SSO overview and options for Apple devices in Microsoft Intune](../enterprise-sso-plugin.md).\nThis article shows you how to create an SSO app extension configuration policy for macOS Apple devices with Intune, Jamf Pro, and other MDM solutions.\nIf you want to configure Platform SSO and SSO app extension settings together, see [Configure platform SSO for macOS devices in Microsoft Intune](../settings-catalog/configure-platform-sso-macos.md).\n- The device supports the plug-in:\n\n- The Microsoft Company Portal app is installed and configured on the device.\n- The device supports the plug-in:\n- The Microsoft Company Portal app is installed on the device.\n  Users can install the Company Portal app manually. Or, admins can deploy the app by using Jamf Pro. For options on how to install, see [Package Management - Adding a Package to Jamf Admin](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Package_Management.html#ariaid-title4) (opens Jamf Pro's web site).\n- The MD\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-enterprise-sso-plugin-macos.md",
+          "title": "Use the Microsoft Enterprise SSO plug-in on macOS devices",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos.md"
+        }
+      ],
+      "lines_added": 51,
+      "lines_removed": 50,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn more about the Microsoft Enterprise single sign-on (SSO) app extension plug-in. Add or create an macOS device profile using the SSO app extension in Microsoft Intune, Jamf Pro, and other MDM solution providers.",
+          "after": "Learn more about the Microsoft Enterprise single sign-on app extension plug-in. Add or create an macOS device profile using the SSO app.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-05-01T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-7e8d171e8542",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Add and use Wi-Fi settings on your devices in Microsoft Intune",
+      "summary": "The captured documentation changed in “Before you begin; Create the profile”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Wi-Fi is a wireless network that's used by many mobile devices to get network access. Microsoft Intune includes built-in Wi-Fi settings that can be deployed to users and devices in your organization. This group of settings is called a **profile**, and can be assigned to different users and groups. Once assigned, your users get access your organization's Wi-Fi network without configuring it themselves.\n1. You create a Wi-Fi profile that includes the settings that connect to the Contoso Wi-Fi wireless network.\n2. You assign the profile to a group that includes all users of iOS/iPadOS devices.\nThis article lists the steps to create a Wi-Fi profile. It also includes links that describe the different settings for each platform.\n- To create a Wi-Fi profile, you need to know the settings for your Wi-Fi network, including the SSID (service set identifier), security type, and more.\n- To configure the Wi-Fi policy, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, go to [Role-based access control (RBAC) with Microsoft Intune](../../fundamentals/role-based-access-control/overview.md).\n  For specific versions, go to [Supported operating systems and browsers in Intune](../../fundamentals/ref-supported-platforms.md).\n9. In **Scope tags** (optional), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, go to [Use RBAC and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags.md).\n\n   Select **Next**.\n10. In **Assignments**, select the user or groups that will receive your profile. For more information on assigning profiles, go to [Assign user\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Wi-Fi is a wireless network that many mobile devices use to access the network. Microsoft Intune includes built-in Wi-Fi settings that you can deploy to users and devices in your organization. This group of settings is called a *profile*. You can assign it to different users and groups. After you assign a profile, your users get access to your organization's Wi-Fi network without configuring it themselves.\n1. Create a Wi-Fi profile that includes the settings that connect to the Contoso Wi-Fi wireless network.\n2. Assign the profile to a group that includes all users of iOS/iPadOS devices.\nThis article describes the steps to create a Wi-Fi profile. It also includes links that describe the different settings for each platform.\n- To create a Wi-Fi profile, you need to know the settings for your Wi-Fi network, including the service set identifier (SSID), security type, and more.\n- To configure the Wi-Fi policy, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information about the built-in roles in Intune, see [Role-based access control (RBAC) with Microsoft Intune](../../fundamentals/role-based-access-control/overview.md).\n  For specific versions, see [Supported operating systems and browsers in Intune](../../fundamentals/ref-supported-platforms.md).\n9. In **Scope tags** (optional), assign a tag to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, see [Use RBAC and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags.md).\n10. Select **Next**.\n11. In **Assignments**, select the user or groups that receive your profile. For more information, see [Assign user and device profiles](../assign-device-profile.md).\n12\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-wifi.md",
+          "title": "Add and use Wi-Fi settings on your devices in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/device-configuration/templates/configure-wifi.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/device-configuration/templates/configure-wifi.md"
+        }
+      ],
+      "lines_added": 19,
+      "lines_removed": 20,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles for Android device administrator, Android Enterprise, Android kiosk, iOS, iPadOS, macOS, Windows 10/11, and Windows Holographic for Business. Use these profiles to create a WiFi connection to use certificates, choose an EAP type, select an authentication method, enable a proxy, and more.",
+          "after": "See the steps to create a Wi-Fi device configuration profile in Microsoft Intune. Create profiles and use these profiles.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-07-22T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-b58c339ce0a0",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Windows Enterprise multi-session remote desktops",
+      "summary": "The captured documentation changed in “Overview; Prerequisites”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Solutions",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "You can now use Microsoft Intune to manage Windows Enterprise multi-session remote desktops in the Microsoft Intune admin center just as you can manage a shared Windows client device. When managing such virtual machines (VMs), you can use device-based configuration targeted to devices or user-based configuration targeted to users.\n> Microsoft Intune support for Azure Virtual Desktop multi-session is not currently available for Citrix DaaS and VMware Horizon Cloud. Because Intune cannot offer support for Citrix DaaS, review the Citrix documentation, and be aware of Citrix support options for multi-session support. All questions, concerns or help should be directed to Citrix for multi-session support. See [Citrix support](https://docs.citrix.com/en-us/citrix-daas/install-configure/machine-identities/microsoft-intune).\nDevice configuration support in Microsoft Intune for Windows Enterprise multi-session is generally available (GA). This means [policies defined in the OS scope](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider) and apps configured to install in the system context can be applied to Azure Virtual Desktop multi-session VMs when assigned to device groups.\n> Device-based configuration cannot be assigned to users and user-based configuration cannot be assigned to devices. It's reported as **Error** or **Not applicable**.\nUser configuration support in Microsoft Intune for Windows Enterprise multi-session VMs is generally available. With this you are able to:\n- Configure user scope policies using **Settings catalog** and assign to groups of users. You can use the search bar to search all configurations with scope set to \"user\".\n- Configure user certificates and assign to users.\nThis feature supports Windows Enterp\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "You can now use Microsoft Intune to manage Windows Enterprise multi-session remote desktops in the Microsoft Intune admin center just as you can manage a shared Windows client device. When you manage such virtual machines (VMs), you can use device-based configuration targeted to devices or user-based configuration targeted to users.\n> Microsoft Intune support for Azure Virtual Desktop multi-session isn't currently available for Citrix DaaS and VMware Horizon Cloud. Because Intune can't offer support for Citrix DaaS, review the Citrix documentation. Be aware of Citrix support options for multi-session support. All questions, concerns, or help should be directed to Citrix for multi-session support. See [Citrix support](https://docs.citrix.com/en-us/citrix-daas/install-configure/machine-identities/microsoft-intune).\nDevice configuration support in Microsoft Intune for Windows Enterprise multi-session is generally available. This support means you can apply [policies defined in the operating system scope](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider) and apps configured to install in the system context to Azure Virtual Desktop multi-session virtual machines when you assign them to device groups.\n> You can't assign device-based configuration to users, and you can't assign user-based configuration to devices. The portal reports these assignments as **Error** or **Not applicable**.\nUser configuration support in Microsoft Intune for Windows Enterprise multi-session VMs is generally available. By using this support, you can:\n- Configure user scope policies by using the **Settings catalog** and assign them to groups of users. Use the search bar to search all configurations with scope set to *user*.\n- Configure user certific\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/solutions/azure-virtual-desktop-multi-session.md",
+          "title": "Windows Enterprise multi-session remote desktops",
+          "url": "https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop-multi-session",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/solutions/azure-virtual-desktop-multi-session.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/solutions/azure-virtual-desktop-multi-session.md"
+        }
+      ],
+      "lines_added": 55,
+      "lines_removed": 49,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Guidelines for using Azure Virtual Desktop multi-session with Microsoft Intune",
+          "after": "Secure Azure Virtual Desktop multi-session VMs with Intune compliance and Conditional Access policies. Learn which settings are supported and how to apply them.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-13T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-598a02132ccb",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Microsoft Entra joined vs. Hybrid Microsoft Entra joined in cloud-native endpoints",
+      "summary": "The captured documentation changed in “Microsoft Entra joined; Hybrid Microsoft Entra joined”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Solutions",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "When moving to cloud-native endpoints, you need to understand the differences between Microsoft Entra joined and hybrid Microsoft Entra joined devices:\n  For more specific information, go to [Microsoft Entra joined devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join) (opens another Microsoft website).\n  For more specific information, go to [Hybrid Microsoft Entra joined devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join) (opens another Microsoft website).\nThis article describes some of the differences between Microsoft Entra joined and hybrid Microsoft Entra joined devices. For an overview of cloud-native endpoints, and their benefits, go to [What are cloud-native endpoints](overview.md).\nWhen an endpoint, like a Windows device is Microsoft Entra joined, it establishes a trust with Microsoft Entra, and has an identity (`device-id`) in Microsoft Entra. The endpoint is managed and controlled by the organization.\nTo join Windows endpoints to Microsoft Entra, you have some options:\n- **Use [Windows Autopilot](../../../autopilot/index.yml)**. Windows Autopilot guides users through the Windows Out of Box Experience (OOBE). When users enter their work or school account, the endpoint joins Microsoft Entra.\n  All devices registered with Windows Autopilot are automatically considered organization owned devices. Windows Autopilot is one of the most adopted approaches to get organization devices joined to Microsoft Entra and managed by IT.\n- **Use a Window Provisioning Package**. For more information, go to:\n- Using Conditional Access, you can allow or restrict access to organization resources that meet, or don't meet your requirements.\n- Settings and work data roam through enterprise compliant clouds. No perso\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "When you move to cloud-native endpoints, you need to understand the differences between Microsoft Entra joined and hybrid Microsoft Entra joined devices:\n  For more information, see [Microsoft Entra joined devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-directory-join).\n  For more information, see [Microsoft Entra hybrid joined devices](https://learn.microsoft.com/en-us/entra/identity/devices/concept-hybrid-join).\nThis article describes some of the differences between Microsoft Entra joined and hybrid Microsoft Entra joined devices. For an overview of cloud-native endpoints, and their benefits, see [Learn more about cloud-native endpoints](overview.md).\nWhen an endpoint, like a Windows device, is Microsoft Entra joined, it establishes a trust relationship with Microsoft Entra. It has an identity (`device-id`) in Microsoft Entra. The organization manages and controls the endpoint.\nTo join Windows endpoints to Microsoft Entra, use one of these options:\n- **Use Windows Autopilot**. [Windows Autopilot](../../../autopilot/index.yml) guides users through the Windows Out of Box Experience (OOBE). When users enter their work or school account, the endpoint joins Microsoft Entra.\n  All devices registered with Windows Autopilot are automatically classified as corporate-owned devices. Windows Autopilot is one of the most adopted approaches to get organization devices joined to Microsoft Entra and managed by IT.\n- **Use a Window Provisioning Package**. For more information, see:\n- By using Conditional Access, you can allow or restrict access to organization resources that meet, or don't meet your requirements.\n- Settings and work data roam through enterprise compliant clouds. You can block personal Microsoft accounts, like Hotmail, and don't use them.\n- By\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/solutions/cloud-native-endpoints/entra-join-types.md",
+          "title": "Microsoft Entra joined vs. Hybrid Microsoft Entra joined in cloud-native endpoints",
+          "url": "https://learn.microsoft.com/en-us/intune/solutions/cloud-native-endpoints/entra-join-types",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/solutions/cloud-native-endpoints/entra-join-types.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/solutions/cloud-native-endpoints/entra-join-types.md"
+        }
+      ],
+      "lines_added": 47,
+      "lines_removed": 44,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "When moving to or using cloud-native endpoints, use Microsoft Entra joined endpoints. When your endpoints are joined to Microsoft Entra, you can use Windows Autopilot to provision or get devices ready for organization use. Learn more about the benefits to IT admins and end-users.",
+          "after": "When your endpoints are joined to Microsoft Entra, you can use Windows Autopilot to get devices ready for use. Learn about the benefits to admins and end-users.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-03-06T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-4189346f2a1b",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Configure applications with Microsoft Intune",
+      "summary": "The captured documentation changed in “Add apps; Assign apps”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Solutions",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "With Intune, school IT administrators have access to diverse applications to help students unlock their learning potential. This section discusses tools and resources for adding apps to Intune.\nApplications can be assigned to groups:\n- If you target apps to a **group of users**, the apps will be installed on any managed devices that the users sign in to.\n- If you target apps to a **group of devices**, the apps will be installed on those devices and available to any user who signs in.\nIntune supports the deployment several application types including desktop apps (msi, exe), Microsoft Store apps, web apps, appxbundle and MSIX.\nEnterprise App Management enables you to easily discover and deploy applications and keep them up to date from the Enterprise App Catalog. The Enterprise App Catalog is a collection of prepared Microsoft and non-Microsoft applications. These apps are Win32 apps that are [prepared as Win32 apps](../../../app-management/deployment/create-win32-package.md) and hosted by Microsoft.\n#### Win32 apps (MSI, exe)\nThe addition of desktop applications to Intune should be carried out by repackaging the apps, and defining the commands to silently install them. The process is described in the article [Add, assign, and monitor a Win32 app in Microsoft Intune](../../../app-management/deployment/add-win32.md).\n2. In **Select app type** pane, select **Microsoft Store app (new)** under the **Store app** section.\n4. Click **Select**. The **Add app** steps are displayed.\n- **Single file MSI** - Single file MSI files can be uploaded directly to Intune for Education. For more information, see [Add desktop apps in Intune for Education](https://learn.microsoft.com/en-us/intune-education/add-desktop-apps-edu).\n- **Win32 apps** - The addition of desktop applications to Intun\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "By using Intune, school IT administrators can access a wide range of applications that help students unlock their learning potential. This section covers tools and resources for adding apps to Intune.\nYou can assign applications to groups:\n- If you target apps to a *group of users*, the apps are installed on any managed devices that the users sign in to.\n- If you target apps to a *group of devices*, the apps are installed on those devices and available to any user who signs in.\nIntune supports the deployment of several application types, including desktop apps (MSI, EXE), Microsoft Store apps, web apps, APPXBundle, and MSIX.\nThe Enterprise App Catalog is a collection of prepared Microsoft and non-Microsoft applications. By using Enterprise App Management, you can discover and deploy applications and keep them up to date from the Enterprise App Catalog. These apps are Win32 apps that are [prepared as Win32 apps](../../../app-management/deployment/create-win32-package.md) and hosted by Microsoft.\n#### Win32 apps (MSI, EXE)\nAdd desktop applications to Intune by repackaging the apps and defining the commands to silently install them. For more information, see [Add, assign, and monitor a Win32 app in Microsoft Intune](../../../app-management/deployment/add-win32.md).\n2. In **Select app type** pane, under the **Store app** section, select **Microsoft Store app (new)**.\n\n4. Select **Select**. The **Add app** steps are displayed.\n- **Single file MSI**. Upload single file MSI files directly to Intune for Education. For more information, see [Add desktop apps in Intune for Education](https://learn.microsoft.com/en-us/intune-education/add-desktop-apps-edu).\n- **Win32 apps**. Add desktop applications to Intune by repackaging the apps and defining the commands to silently install th\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/solutions/education/tutorial-school-deployment/configure-apps.md",
+          "title": "Configure applications with Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/configure-apps",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/solutions/education/tutorial-school-deployment/configure-apps.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/solutions/education/tutorial-school-deployment/configure-apps.md"
+        }
+      ],
+      "lines_added": 33,
+      "lines_removed": 34,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn how to configure applications with Microsoft Intune in preparation for device deployment.",
+          "after": "In this tutorial, learn how to configure applications with Microsoft Intune in preparation for device deployment.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-05-02T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-6096e7612f47",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Set up Microsoft Entra ID",
+      "summary": "The captured documentation changed in “Create a Microsoft 365 tenant; Add users, create groups, and assign licenses”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Solutions",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Microsoft platform for education simplifies the management of Windows devices with Intune and Microsoft 365 Education. The first, fundamental step, is to configure the identity infrastructure to manage user access and permissions for your school.\nMicrosoft Entra ID, which is included with the Microsoft 365 Education subscription, provides authentication and authorization to any Microsoft cloud services. Identity objects are defined in Microsoft Entra ID for human identities, like students and teachers, as well as non-human identities, like devices, services, and applications. With Microsoft 365 licenses, users can consume services and access resources within the tenant. With Microsoft 365 Education, you can manage identities for your teachers and students, assign licenses to devices and users, and create groups for the classrooms.\nIf you don't already have a Microsoft 365 tenant, you need to create one.\nThe **Microsoft 365 admin center** is the hub for all administrative consoles for the Microsoft 365 cloud. To access the [Microsoft 365 admin center](https://admin.microsoft.com), sign in with the same account when you [created the Microsoft 365 tenant](#create-a-microsoft-365-tenant).\n> Setting up your school's basic cloud infrastructure does not require you to complete the rest of the Microsoft 365 setup. For this reason, we will skip directly to adding students and teachers as users in the Microsoft 365 tenant.\nYou can configure a custom domain so that you can create users and groups with an organization-specific email. For more information, use these links:\nWith the Microsoft 365 tenant in place, it's time to add users, create groups, and assign licenses. All students and teachers need a user account before they can sign in and access the different Microsoft 365\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "The Microsoft platform for education simplifies the management of Windows devices with Intune and Microsoft 365 Education. The first step is to configure the identity infrastructure to manage user access and permissions for your school.\nMicrosoft Entra ID, which is included with the Microsoft 365 Education subscription, provides authentication and authorization to any Microsoft cloud services.\n\nYou define identity objects in Microsoft Entra ID for human identities, like students and teachers, as well as non-human identities, like devices, services, and applications. By using Microsoft 365 licenses, users can consume services and access resources within the tenant. By using Microsoft 365 Education, you can manage identities for your teachers and students, assign licenses to devices and users, and create groups for the classrooms.\nIf you don't already have a Microsoft 365 tenant, create one.\nThe **Microsoft 365 admin center** is the hub for all administrative consoles for the Microsoft 365 cloud. To access the [Microsoft 365 admin center](https://admin.microsoft.com), sign in by using the same account when you [created the Microsoft 365 tenant](#create-a-microsoft-365-tenant).\n> Setting up your school's basic cloud infrastructure doesn't require you to complete the rest of the Microsoft 365 setup. For this reason, this article skips directly to adding students and teachers as users in the Microsoft 365 tenant.\nYou can configure a custom domain so that you can create users and groups with an organization-specific email. For more information, see:\nWith the Microsoft 365 tenant in place, add users, create groups, and assign licenses. All students and teachers need a user account before they can sign in and access the different Microsoft 365 services. You can meet this requir\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/solutions/education/tutorial-school-deployment/setup-entra-id.md",
+          "title": "Set up Microsoft Entra ID",
+          "url": "https://learn.microsoft.com/en-us/intune/solutions/education/tutorial-school-deployment/setup-entra-id",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/solutions/education/tutorial-school-deployment/setup-entra-id.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/solutions/education/tutorial-school-deployment/setup-entra-id.md"
+        }
+      ],
+      "lines_added": 64,
+      "lines_removed": 51,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn how to create and prepare your Microsoft Entra tenant for an education environment.",
+          "after": "Prepare Microsoft Entra ID for your education environment. Learn how to provision users, apply group-based licensing, and customize school branding for Autopilot.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-05-02T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "299a30976b80-876080e855aa",
+      "observed_at": "2026-12-03T02:44:26Z",
+      "observed_date": "2026-12-03",
+      "commit_sha": "299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/299a30976b80518d3dc3e408ebbf491ca5b32108",
+      "title": "Using Windows virtual machines with Intune",
+      "summary": "The captured documentation changed in “Enrollment; Configuration”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Solutions",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Intune supports managing virtual machines running Windows Enterprise with certain limitations. Intune management doesn't depend on, or interfere with Azure Virtual Desktop management of the same virtual machine.\n- We recommend that you don't use Intune to manage on-demand, session-host virtual machines, also known as non-persistent virtual desktop infrastructure (VDI). Each VM must be enrolled when it's created. Also, regularly deleting VMs creates orphaned device records in Intune until they're [cleaned up](../governance/configure-cleanup-rules.md).\n- Windows Autopilot Self-deploying and pre-provisioning deployment types aren't supported because they require a physical Trusted Platform Module (TPM).\n- Out of Box Experience (OOBE) enrollment isn't supported on non-persistent VMs that can only be accessed by using RDP (such as VMs that are hosted on Azure). This restriction means:\n- Windows Autopilot and Commercial OOBE aren't supported.\nIntune doesn't support any configuration that utilizes a Trusted Platform Module or hardware management, including:\nIntune automatically detects virtual machines and reports them as \"Virtual Machine\" in **Devices** &gt; **All devices** &gt; choose a device &gt; **Overview** &gt; **Model** field.\nDeallocated virtual machines may contribute to noncompliant device reports because they're unable to [check in with the Intune service](../device-configuration/troubleshoot-device-profiles.md#policy-refresh-intervals).\nIntune does not support using a cloned image of a computer that is already enrolled. This includes both physical and virtual devices such as Azure Virtual Desktop (AVD). When device enrollment or identity tokens are replicated between devices, Intune device enrollment or synchronization failures will occur.\n- For information on dis\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Intune supports managing virtual machines (VMs) that run Windows Enterprise with certain limitations. Intune management doesn't depend on or interfere with Azure Virtual Desktop management of the same virtual machine.\n- Don't use Intune to manage on-demand, session-host virtual machines, also known as *non-persistent virtual desktop infrastructure* (VDI). You must enroll each VM when you create it. Also, regularly deleting VMs creates orphaned device records in Intune until you [clean up](../governance/configure-cleanup-rules.md) them.\n- Windows Autopilot self-deploying and pre-provisioning deployment types aren't supported because they require a physical Trusted Platform Module (TPM).\n- Out of Box Experience (OOBE) enrollment isn't supported on non-persistent VMs that you can only access by using RDP, such as VMs that are hosted on Azure. This restriction means:\n  - Windows Autopilot and Commercial OOBE aren't supported.\nIntune doesn't support any configuration that uses a Trusted Platform Module or hardware management, including:\nIntune automatically detects virtual machines and reports them as *Virtual Machine* in the **Devices** &gt; **All devices** &gt; choose a device &gt; **Overview** &gt; **Model** field.\nDeallocated virtual machines can contribute to noncompliant device reports because they're unable to [check in with the Intune service](../device-configuration/troubleshoot-device-profiles.md#policy-refresh-intervals).\nIntune doesn't support using a cloned image of a computer that is already enrolled. This limitation applies to both physical and virtual devices, such as Azure Virtual Desktop (AVD). When you replicate device enrollment or identity tokens between devices, Intune device enrollment or synchronization fails.\n- For information about disabling token r\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/solutions/windows-virtual-machines.md",
+          "title": "Using Windows virtual machines with Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/solutions/windows-virtual-machines",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/11b7c4f1b34151c349d070d83abecc61bed2eaf9/intune/solutions/windows-virtual-machines.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/299a30976b80518d3dc3e408ebbf491ca5b32108/intune/solutions/windows-virtual-machines.md"
+        }
+      ],
+      "lines_added": 14,
+      "lines_removed": 14,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "This article describes the general guidelines for using Windows virtual machines with Microsoft Intune",
+          "after": "This article describes the general guidelines for using Windows virtual machines with Microsoft Intune.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-13T00:00:00Z",
+          "after": "2026-11-19T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "11b7c4f1b341-937f880d8c57",
       "observed_at": "2026-12-01T20:36:56Z",
@@ -27426,590 +28221,6 @@
           "label": "Document date",
           "before": "2024-10-09T00:00:00Z",
           "after": "2026-11-06T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-533b06088cf2",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Automatic registration of existing devices",
-      "summary": "The captured documentation changed in “Requirements; Windows Autopilot for existing devices”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "An existing device can automatically register if it's:\n- Running a [supported version](https://learn.microsoft.com/en-us/windows/release-information/) of Windows\nFor devices that meet these requirements, the MDM service can ask the device for the hardware hash. After it has that, it can automatically register the device with Windows Autopilot.\nFor more information on how to automatically register devices for Windows Autopilot with Microsoft Intune, see [Create a Windows Autopilot deployment profile](profiles.md#create-a-windows-autopilot-deployment-profile) and review the description of the **Convert all targeted devices to Autopilot** setting. See the following example:\n> Using the setting **Convert all targeted devices to Autopilot** in the Windows Autopilot profile doesn't automatically convert existing hybrid Microsoft Entra device in the assigned groups into a Microsoft Entra device. The setting only registers the devices in the assigned groups for the Windows Autopilot service. For more information, see [Create a Windows Autopilot deployment profile](profiles.md#create-a-windows-autopilot-deployment-profile).\nWhen the [Windows Autopilot for existing devices](existing-devices.md) scenario is used, devices don't need to be preregistered with Windows Autopilot. Instead, a configuration file (AutopilotConfigurationFile.json) containing all the Windows Autopilot profile settings is used. The device can then be registered with Windows Autopilot using the same **Convert all targeted devices to Autopilot** setting.\n- [Registration overview](registration-overview.md).",
-      "after": "An existing device can automatically register if it meets the following criteria:\n- Runs a [supported version](https://learn.microsoft.com/en-us/windows/release-information/) of Windows\nFor devices that meet these requirements, the MDM service can request the hardware hash from the device. After it has the hardware hash, it can automatically register the device with Windows Autopilot.\nFor more information about how to automatically register devices for Windows Autopilot with Microsoft Intune, see [Create a Windows Autopilot deployment profile](profiles.md#create-a-windows-autopilot-deployment-profile) and review the description of the **Convert all targeted devices to Autopilot** setting. See the following example:\n> Using the **Convert all targeted devices to Autopilot** setting in the Windows Autopilot profile doesn't automatically convert existing hybrid Microsoft Entra devices in the assigned groups into Microsoft Entra devices. The setting only registers the devices in the assigned groups for the Windows Autopilot service. For more information, see [Create a Windows Autopilot deployment profile](profiles.md#create-a-windows-autopilot-deployment-profile).\nWhen you use the [Windows Autopilot for existing devices](existing-devices.md) scenario, you don't need to preregister devices with Windows Autopilot. Instead, use a configuration file (AutopilotConfigurationFile.json) that contains the Windows Autopilot profile settings. You can then register the device with Windows Autopilot by using the **Convert all targeted devices to Autopilot** setting.\n- [Registration overview](registration-overview.md)",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/automatic-registration.md",
-          "title": "Automatic registration of existing devices",
-          "url": "https://learn.microsoft.com/en-us/autopilot/automatic-registration",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/automatic-registration.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/automatic-registration.md"
-        }
-      ],
-      "lines_added": 12,
-      "lines_removed": 9,
-      "metadata_changes": [
-        {
-          "field": "cmproducts",
-          "label": "Product classification",
-          "before": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d"
-          ],
-          "after": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
-          ],
-          "first_captured": false
-        },
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Automatically add devices to Windows Autopilot.",
-          "after": "Automatically register existing devices with Windows Autopilot through Intune or another MDM service. Learn the requirements and how to convert targeted devices.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-06-13T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        },
-        {
-          "field": "spproducts",
-          "label": "Service product classification",
-          "before": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
-          ],
-          "after": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
-          ],
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-d34abf0d2c9b",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot motherboard replacement scenario guidance",
-      "summary": "The captured documentation changed in “Deregister a device”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Whenever a device permanently leaves an organization, the device should always be deregistered from Windows Autopilot. For example, the device leaves the organization for repair or because the device is at the end of its life cycle.\nBelow we describe the steps an admin would go through to deregister a device from Intune and Windows Autopilot.\nBefore a device is deregistered from Windows Autopilot, it first has to be deleted from Intune. To delete a Windows Autopilot device from Intune:\n2. In the **Home** screen, select **Devices** in the left pane.\n4. Under **Device name**, find the device that needs to be deleted and then select the device. If necessary, use the **Search** box.\n5. In the properties screen for the device, make a note of the serial number listed under **Serial number**.\n6. After making a note of the serial number of the device, select **Delete** in the toolbar at the top of the page.\n7. A warning dialog box appears to confirm the deletion of the device from Intune. Select **Yes** to confirm deleting the device.\nOnce the device is deleted from Intune, it can then be deregistered from Windows Autopilot. This process includes required cleanup steps in Intune and Microsoft Entra ID to prevent orphaned or unrecoverable devices. To deregister a device from Windows Autopilot:\n1. Make sure the device is deleted from Intune as described in the [Delete from Intune](#delete-from-intune) section.\n3. In the **Home** screen, select **Devices** in the left hand pane.\n7. In the **Windows Autopilot devices** screen that opens, under **Serial number**, find the device that needs to be deregistered by its serial number as determined in the [Delete from Intune](#delete-from-intune) section. If necessary, use the **Search by serial number** box.\n9. Select the extended menu i\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Whenever a device permanently leaves an organization, you should deregister it from Windows Autopilot. For example, the device leaves the organization for repair or because the device is at the end of its life cycle.\nThe following steps describe how an administrator deregisters a device from Intune and Windows Autopilot.\nBefore you deregister a device from Windows Autopilot, delete it from Intune. To delete a Windows Autopilot device from Intune:\n2. In the **Home** screen, in the left pane, select **Devices**.\n4. Under **Device name**, find the device that you want to delete and then select the device. If necessary, search for it.\n5. In the properties screen for the device, note the serial number listed under **Serial number**.\n6. After making a note of the serial number, in the toolbar at the top of the page, select **Delete**.\n7. When the warning dialog appears, confirm the deletion of the device from Intune. Select **Yes** to confirm deleting the device.\nAfter you delete the device from Intune, you can deregister it from Windows Autopilot. This process includes required cleanup steps in Intune and Microsoft Entra ID to prevent orphaned or unrecoverable devices. To deregister a device from Windows Autopilot:\n1. Ensure the device is deleted from Intune as described in the [Delete from Intune](#delete-from-intune) section.\n3. In the **Home** screen, in the left pane, select **Devices**.\n7. In the **Windows Autopilot devices** screen, under **Serial number**, find the device that you want to deregister by its serial number as determined in the [Delete from Intune](#delete-from-intune) section. If necessary, use **Search by serial number**.\n9. Select the extended menu icon (`…`) on the far right end of the line that contains the device. A menu appears with the option **Un\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/autopilot-motherboard-replacement.md",
-          "title": "Windows Autopilot motherboard replacement scenario guidance",
-          "url": "https://learn.microsoft.com/en-us/autopilot/autopilot-motherboard-replacement",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/autopilot-motherboard-replacement.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/autopilot-motherboard-replacement.md"
-        }
-      ],
-      "lines_added": 32,
-      "lines_removed": 32
-    },
-    {
-      "id": "38421fd767ae-f64ed4b6360f",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot device preparation troubleshooting FAQ",
-      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Device Preparation",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "- [Windows 11](https://learn.microsoft.com/en-us/windows/release-health/supported-versions-windows-client#windows-11-supported-versions).\n      - Verify that **Microsoft Entra roles can be assigned to the group** setting in the device group is set to **No**. For more information, see [Create an assigned device group](tutorial/user-driven/entra-join-device-group.md#create-an-assigned-device-group).\n    answer: Device preparation policies in automatic mode don't honor priority as they're assigned directly within the Cloud\n      - Verify that the minimum version of Windows is being used as documented in [Software requirements](https://learn.microsoft.com/en-us/autopilot/device-preparation/requirements?tabs=software#software-requirements). This requirement includes that the minimum required update is installed before starting the device for the first time:\n        - Verify with OEMs that devices shipped from the OEM have the minimum required update installed.\n      - Windows Autopilot device preparation doesn't use the Enrollment Status Page (ESP). Since Windows Autopilot device preparation doesn't use the ESP, the ESP shouldn't display during a Windows Autopilot device preparation deployment. If the ESP displays during the deployment, then the device isn't running a Windows Autopilot device preparation deployment. Instead, the device might be:\n        If a device needs to be removed as a Windows Autopilot device, see [Deregister a device](../registration-overview.md#deregister-a-device).\n      - If using corporate identifiers in Intune, make sure that a corporate identifier is added for the device. For more information, see [Add Windows corporate identifiers](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/corporate-identifiers-add#add-windows-corporate-\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "- [Windows 11](https://learn.microsoft.com/en-us/windows/release-health/supported-versions-windows-client#windows-11-supported-versions)\n      - Verify that **Microsoft Entra roles can be assigned to the group** setting in the device group is **No**. For more information, see [Create an assigned device group](tutorial/user-driven/entra-join-device-group.md#create-an-assigned-device-group).\n    answer: Device preparation policies in automatic mode don't honor priority because they're assigned directly in the Cloud\n      - Verify that you're using the minimum version of Windows. See [Software requirements](https://learn.microsoft.com/en-us/autopilot/device-preparation/requirements?tabs=software#software-requirements). This requirement includes that the minimum required update is installed before starting the device for the first time:\n        - Verify with manufacturers that devices shipped from them have the minimum required update installed.\n      - Windows Autopilot device preparation doesn't use the Enrollment Status Page (ESP). Since Windows Autopilot device preparation doesn't use the ESP, the ESP shouldn't display during a Windows Autopilot device preparation deployment. If the ESP displays during the deployment, the device isn't running a Windows Autopilot device preparation deployment. Instead, the device might be:\n        If you need to remove a device as a Windows Autopilot device, see [Deregister a device](../registration-overview.md#deregister-a-device).\n      - If you use corporate identifiers in Intune, make sure that a corporate identifier is added for the device. For more information, see [Add Windows corporate identifiers](https://learn.microsoft.com/en-us/intune/intune-service/enrollment/corporate-identifiers-add#add-windows-corporate-identifiers).\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/device-preparation/troubleshooting-faq.yml",
-          "title": "Windows Autopilot device preparation troubleshooting FAQ",
-          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/troubleshooting-faq",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/device-preparation/troubleshooting-faq.yml",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/device-preparation/troubleshooting-faq.yml"
-        }
-      ],
-      "lines_added": 13,
-      "lines_removed": 12,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Troubleshooting of common Windows Autopilot device preparation issues",
-          "after": "Use this information to understand and troubleshoot some common Windows Autopilot device preparation issues that you might encounter.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-08-28T00:00:00Z",
-          "after": "2026-10-23T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-21ac4689ab13",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot device preparation in automatic mode for Windows 365: Create an assigned device group",
-      "summary": "The captured documentation changed in “Create an assigned device group”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Device Preparation",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "2. In the **Home** screen, select **Groups** in the left hand pane.\n3. In the **Groups | All groups** screen, make sure **All groups** is selected, and then select **New group**.\n4. In the **New Group** screen that opens:\n   2. For **Group name**, enter a name for the device group, such as **Windows Autopilot device preparation device group**.\n         > - In some tenants, the service principal might have the name of **Intune Autopilot ConfidentialClient** instead of **Intune Provisioning Client**. As long as the AppID of the service principal is **f1346770-5b25-470b-88bd-d5744ab7952c**, it's the correct service principal.\n      2. Once **Intune Provisioning Client** is selected as the owner, select **Select**.\nIf the **Intune Provisioning Client** service principal with AppId **f1346770-5b25-470b-88bd-d5744ab7952c** isn't available when selecting the owner of the device group, then follow these steps to add the service principal:\n1. On a device where Microsoft Intune or Microsoft Entra ID is normally administered, open an elevated **Windows PowerShell** command prompt.\n      If prompted to do so:\n      If prompted to do so, agree to install from the **PSGallery** untrusted repository by entering **Y** or **Yes**, or selecting the **Yes** button.\n   3. Once the **Microsoft.Graph.Authentication** and **Microsoft.Graph.Applications** modules are installed, connect to Microsoft Entra ID by entering the following command:\n   4. If not already authenticated to Microsoft Entra ID, the **Sign in to your account** window appears. Enter the credentials of a Microsoft Entra ID administrator that has permissions to add service principals.\n   5. If the **Permissions requested** window appears, select the **Consent on behalf of your organization** checkbox, and then select the **Acc\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "2. In the **Home** screen, in the left pane, select **Groups**.\n3. In **Groups | All groups**, make sure **All groups** is selected, and then select **New group**.\n4. In the **New Group** screen:\n   2. For **Group name**, enter a name for the device group, such as *Windows Autopilot device preparation device group*.\n         > - In some tenants, the service principal might have the name **Intune Autopilot ConfidentialClient** instead of **Intune Provisioning Client**. As long as the AppID of the service principal is **f1346770-5b25-470b-88bd-d5744ab7952c**, it's the correct service principal.\n      2. After you select **Intune Provisioning Client** as the owner, select **Select**.\nIf the **Intune Provisioning Client** service principal with AppId **f1346770-5b25-470b-88bd-d5744ab7952c** isn't available when selecting the owner of the device group, follow these steps to add the service principal:\n1. On a device where you normally administer Microsoft Intune or Microsoft Entra ID, open an elevated **Windows PowerShell** command prompt.\n      If prompted, do the following:\n      If prompted, agree to install from the **PSGallery** untrusted repository by entering **Y** or **Yes**, or selecting the **Yes** button.\n   3. After the **Microsoft.Graph.Authentication** and **Microsoft.Graph.Applications** modules are installed, connect to Microsoft Entra ID by entering the following command:\n   4. If you're not already authenticated to Microsoft Entra ID, the **Sign in to your account** window appears. Enter the credentials of a Microsoft Entra ID administrator that has permissions to add service principals.\n   5. If the **Permissions requested** window appears, select **Consent on behalf of your organization**, and then select **Accept**.\n   6. After you authenticate to Microso\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/device-preparation/tutorial/automatic/automatic-device-group.md",
-          "title": "Windows Autopilot device preparation in automatic mode for Windows 365: Create an assigned device group",
-          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/automatic/automatic-device-group",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/device-preparation/tutorial/automatic/automatic-device-group.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/device-preparation/tutorial/automatic/automatic-device-group.md"
-        }
-      ],
-      "lines_added": 17,
-      "lines_removed": 17
-    },
-    {
-      "id": "38421fd767ae-acddd4f9032a",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot device preparation user-driven Microsoft Entra join: Create an assigned device group",
-      "summary": "The captured documentation changed in “Create an assigned device group”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Device Preparation",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "For an overview of the Windows Autopilot device preparation user-driven Microsoft Entra join workflow, see [Windows Autopilot device preparation user-driven Microsoft Entra join overview](entra-join-workflow.md#workflow).\n- **Assigned groups** - Devices are manually added to the group and are static. Windows Autopilot device preparation only uses assigned groups.\n- **Dynamic groups** - Devices are automatically added to the group based on rules. Windows Autopilot device preparation doesn't use dynamic groups.\nWindows Autopilot device preparation uses an **assigned device group** as part of the Windows Autopilot device preparation policy. The device group specified in the Windows Autopilot device preparation policy needs to be an **assigned device group**. The the Windows Autopilot device preparation process then adds devices automatically to this assigned device group during the Windows Autopilot device preparation deployment.\n> Although the same assigned device group can be used for multiple Windows Autopilot device preparation policies, Microsoft recommends creating a separate assigned device group for each Windows Autopilot device preparation policy. For example, a different assigned device group for a user-driven scenario vs. an automatic scenario. This allows for easier management of the Windows Autopilot device preparation policies and the devices or Cloud PCs that are assigned to them.\n2. In the **Home** screen, select **Groups** in the left hand pane.\n3. In the **Groups | All groups** screen, make sure **All groups** is selected, and then select **New group**.\n4. In the **New Group** screen that opens:\n   2. For **Group name**, enter a name for the device group, such as **Windows Autopilot device preparation device group**.\n         > - In some tenants, the serv\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "For an overview, see [Windows Autopilot device preparation user-driven Microsoft Entra join overview](entra-join-workflow.md#workflow).\n- **Assigned groups**. Devices are manually added to the group and are static. Windows Autopilot device preparation only uses assigned groups.\n- **Dynamic groups**. Devices are automatically added to the group based on rules. Windows Autopilot device preparation doesn't use dynamic groups.\nWindows Autopilot device preparation uses an *assigned device group* as part of the Windows Autopilot device preparation policy. The device group specified in the Windows Autopilot device preparation policy needs to be an *assigned device group*. The the Windows Autopilot device preparation process then adds devices automatically to this assigned device group during the Windows Autopilot device preparation deployment.\n> Although the same assigned device group can be used for multiple Windows Autopilot device preparation policies, Microsoft recommends creating a separate assigned device group for each Windows Autopilot device preparation policy.\n>\n> For example, a different assigned device group for a user-driven scenario compared to an automatic scenario. This approach allows for easier management of the Windows Autopilot device preparation policies and the devices or Cloud PCs that are assigned to them.\n2. In the **Home** screen, in the left pane, select **Groups**.\n3. In **Groups | All groups**, make sure **All groups** is selected, and then select **New group**.\n4. In the **New Group** screen:\n   2. For **Group name**, enter a name for the device group, such as *Windows Autopilot device preparation device group*.\n         > - In some tenants, the service principal might have the name **Intune Autopilot ConfidentialClient** instead of **Intune Provi\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/device-preparation/tutorial/user-driven/entra-join-device-group.md",
-          "title": "Windows Autopilot device preparation user-driven Microsoft Entra join: Create an assigned device group",
-          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/user-driven/entra-join-device-group",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/device-preparation/tutorial/user-driven/entra-join-device-group.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/device-preparation/tutorial/user-driven/entra-join-device-group.md"
-        }
-      ],
-      "lines_added": 25,
-      "lines_removed": 23,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-08-07T00:00:00Z",
-          "after": "2026-10-23T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-27f1e6843a30",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot deployment for existing devices",
-      "summary": "The captured documentation changed in “Requirements; Configure the Enrollment Status Page (optional)”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Modern desktop deployment with Windows Autopilot helps easily deploy the latest version of Windows to existing devices. Apps used by the organization can be automatically installed. If Windows user data is managed with OneDrive for work or school, data is synchronized, so users can resume working right away.\n**Windows Autopilot for existing devices** allows reimaging and provisioning a Windows device for Windows Autopilot user-driven mode using a single, native Configuration Manager task sequence. The existing device can be on-premises domain-joined. The end result is a Windows device joined to either Microsoft Entra ID or Active Directory (Microsoft Entra hybrid join).\n> The JSON file for Windows Autopilot for existing devices only supports user-driven Microsoft Entra ID and user-driven hybrid Microsoft Entra Windows Autopilot profiles. Self-deploying and pre-provisioning Windows Autopilot profiles aren't supported with JSON files due to these scenarios requiring TPM attestation.\n> then the assigned Windows Autopilot profile takes precedence over the JSON file installed by the task sequence. In this scenario, if the assigned Windows Autopilot profile is either a self-deploying or pre-provisioning Windows Autopilot profile, then the self-deploying and pre-provisioning scenarios are supported.\n> Using Windows Autopilot for existing devices could be used as a method to convert existing hybrid Microsoft Entra devices into Microsoft Entra devices. Using the setting **Convert all targeted devices to Autopilot** in the Windows Autopilot profile doesn't automatically convert existing hybrid Microsoft Entra device in the assigned groups into a Microsoft Entra device. The setting only registers the devices in the assigned groups for the Windows Autopilot service.\n  > Any devices\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Modern desktop deployment with Windows Autopilot helps you easily deploy the latest version of Windows to existing devices. The process can automatically install apps used by your organization. If you manage Windows user data with OneDrive for work or school, data synchronizes so users can resume working right away.\n**Windows Autopilot for existing devices** allows you to reimage and provision a Windows device for Windows Autopilot user-driven mode by using a single, native Configuration Manager task sequence. The existing device can be on-premises domain-joined. The result is a Windows device that is either Microsoft Entra joined or Microsoft Entra hybrid joined.\n> The JSON file for Windows Autopilot for existing devices only supports user-driven Microsoft Entra ID and user-driven hybrid Microsoft Entra Windows Autopilot profiles. Self-deploying and pre-provisioning Windows Autopilot profiles aren't supported with JSON files because these scenarios require TPM attestation.\n> then the assigned Windows Autopilot profile takes precedence over the JSON file installed by the task sequence. In this scenario, if the assigned Windows Autopilot profile is either a self-deploying or pre-provisioning Windows Autopilot profile, the self-deploying and pre-provisioning scenarios are supported.\n> You can use Windows Autopilot for existing devices as a method to convert existing hybrid Microsoft Entra devices into Microsoft Entra devices. Using the setting **Convert all targeted devices to Autopilot** in the Windows Autopilot profile doesn't automatically convert existing hybrid Microsoft Entra devices in the assigned groups into Microsoft Entra devices. The setting only registers the devices in the assigned groups for the Windows Autopilot service.\n  > Any devices registered by using\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/existing-devices.md",
-          "title": "Windows Autopilot deployment for existing devices",
-          "url": "https://learn.microsoft.com/en-us/autopilot/existing-devices",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/existing-devices.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/existing-devices.md"
-        }
-      ],
-      "lines_added": 61,
-      "lines_removed": 58,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-06-13T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-815aea839c11",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Manual registration overview",
-      "summary": "The captured documentation changed in “Platforms for device registration; Manually register devices with Windows Autopilot”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Ideally, the OEM, reseller, or distributor from which the device was purchased performs the registration of a device with Windows Autopilot. However it's also possible to register devices manually. A device might need to be registered manually if:\n- The device was obtained from a non-participant device manufacturer or reseller.\nThe following diagram shows how manual registration and OEM registration might be used to deploy both new and existing devices with Windows Autopilot.\n![Screenshot that shows Windows Autopilot device registration process.](images/image2.png)\nTo [manually register a device](add-devices.md), a device's hardware hash first has to be captured. Once this process is completed, the resulting hardware hash can be uploaded to the Windows Autopilot service. Because this process requires booting the device into Windows to obtain the hardware hash, manual registration is intended primarily for testing and evaluation scenarios.\n> Customers can only register devices with a hardware hash. Other methods (PKID, tuple) are available through OEMs or CSP partners as described in the previous sections.\n- [Microsoft Intune](add-devices.md) - Intune is the preferred mechanism for all customers.\n- Partner Center - Partner Center is used by CSP partners to register devices on behalf of customers.\n- Microsoft Store for Business - Since Microsoft Store for Business is deprecated, use another method instead.\n- **<sup>4</sup>** Device profile assignment will be retired from Microsoft Store for Business in the coming months.\n- [Device identification](registration-overview.md#device-identification).\n- [Windows Autopilot device guidelines](autopilot-device-guidelines.md).\n- [Add devices to a customer account](https://learn.microsoft.com/en-us/partner-center/autopilot).\nFor a ho\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Ideally, the manufacturer, reseller, or distributor from which you purchased the device registers the device with Windows Autopilot. You can also register devices manually. You might need to manually register a device if:\n- You obtained the device from a nonparticipant device manufacturer or reseller.\nThe following diagram shows how manual registration and manufacturer registration might be used to deploy both new and existing devices with Windows Autopilot.\n![Diagram that shows Windows Autopilot device registration process.](images/image2.png)\nTo [manually register a device](add-devices.md), you need to capture a device's hardware hash. After you complete this process, you can upload the resulting hardware hash to the Windows Autopilot service. Because this process requires booting the device into Windows to obtain the hardware hash, manual registration is primarily intended for testing and evaluation scenarios.\n> Customers can only register devices with a hardware hash. Other methods (PKID, tuple) are available through manufacturers or CSP partners. See [Windows Autopilot registration overview](registration-overview.md).\n- [Microsoft Intune](add-devices.md). Intune is the preferred mechanism for all customers.\n- Partner Center. Partner Center is used by CSP partners to register devices on behalf of customers.\n- Microsoft Store for Business. Since Microsoft Store for Business is deprecated, use another method instead.\n- **<sup>4</sup>** Device profile assignment to be retired from Microsoft Store for Business.\n- [Device identification](registration-overview.md#device-identification)\n- [Windows Autopilot device guidelines](autopilot-device-guidelines.md)\n- [Add devices to a customer account](https://learn.microsoft.com/en-us/partner-center/autopilot)\nFor a guide on how\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/manual-registration.md",
-          "title": "Manual registration overview",
-          "url": "https://learn.microsoft.com/en-us/autopilot/manual-registration",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/manual-registration.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/manual-registration.md"
-        }
-      ],
-      "lines_added": 24,
-      "lines_removed": 23,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Manual registration overview.",
-          "after": "Manual registration for Windows Autopilot lets you add VMs, legacy devices, and non-partner hardware. Learn when to register manually and which platform to use.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-03-27T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-588b68a547b2",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "OEM registration",
-      "summary": "The captured documentation changed in “Device registration process”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "When devices are purchased from an OEM, the OEM can automatically register the devices with the Windows Autopilot. For the list of OEMs that support registration, see the **Participant device manufacturers and resellers** section of the [Windows Autopilot page](https://aka.ms/windowsautopilot).\n> While the hardware hashes, also known as hardware IDs, are generated as part of the OEM device manufacturing process, the hardware hashes aren't normally provided directly to customers or Cloud Solution Partners (CSPs). Instead, the OEM should register devices on the customer's behalf. In cases where CSPs register devices, OEMs might provide PKID information to those partners to support the device registration process.\nOEMs must follow [device guidelines](autopilot-device-guidelines.md) for Windows Autopilot devices.\nMicrosoft manages and maintains Windows Autopilot. This service provides the backend database that associates hardware hashes with customer tenants. When an OEM registers devices for a customer, they're writing that data to this database and not directly to the customer's tenant. No permissions to the customer's tenant are granted or required for OEMs to register devices on the customer's behalf.\nBefore an OEM can register devices for an organization, the organization's Microsoft Entra Global Administrator must approve the OEM. For more information, see [OEM authorization](registration-auth.md#oem-authorization).",
-      "after": "When devices are purchased from an OEM, the manufacturer can automatically register the devices with the Windows Autopilot. For the list of manufacturers that support registration, see the **Participant device manufacturers and resellers** section of the [Windows Autopilot page](https://aka.ms/windowsautopilot).\n> While the hardware hashes, also known as hardware IDs, are generated as part of the device manufacturing process, the hardware hashes aren't normally provided directly to customers or Cloud Solution Partners (CSPs). Instead, the manufacturer should register devices on the customer's behalf. In cases where CSPs register devices, manufacturers might provide PKID information to those partners to support the device registration process.\nManufacturers must follow [device guidelines](autopilot-device-guidelines.md) for Windows Autopilot devices.\nMicrosoft manages and maintains Windows Autopilot. This service provides the backend database that associates hardware hashes with customer tenants. When an manufacturer registers devices for a customer, they're writing that data to this database and not directly to the customer's tenant. No permissions to the customer's tenant are granted or required for manufacturers to register devices on the customer's behalf.\nBefore manufacturer can register devices for an organization, the organization's Microsoft Entra Global Administrator must approve the OEM. For more information, see [OEM authorization](registration-auth.md#oem-authorization).",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/oem-registration.md",
-          "title": "OEM registration",
-          "url": "https://learn.microsoft.com/en-us/autopilot/oem-registration",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/oem-registration.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/oem-registration.md"
-        }
-      ],
-      "lines_added": 8,
-      "lines_removed": 7,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "How OEMs add devices to Windows Autopilot.",
-          "after": "Windows Autopilot OEM registration lets manufacturers register devices on your behalf. Learn how the process works in your tenant.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-06-13T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-ee7f6092811e",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Reseller, distributor, or partner registration",
-      "summary": "The captured documentation changed in “Related content”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Customers can purchase devices from resellers, distributors, or other partners. As long as these resellers, distributors, and partners are part of the [Cloud Solution Partners (CSP) program](https://partner.microsoft.com/cloud-solution-provider), they too can register devices for the customer.\nAs with OEMs, CSP partners must be granted permission to register devices for an organization. This process is described in the [CSP authorization](registration-auth.md#csp-authorization) section of the Windows Autopilot customer consent article. In summary:\n- After the approval, CSP partners add devices using [Partner Center](https://partner.microsoft.com/pcv/dashboard/overview), either directly through the web site or via available APIs that can automate the same tasks.\nWindows Autopilot doesn't require delegated administrator permissions when establishing the relationship between the CSP partner and the organization. As part of the Global Administrator's approval process, they can choose to uncheck the **Include delegated administration permissions** checkbox.\n> While resellers, distributors, or partners could boot each new Windows device to obtain the hardware hash for purposes of providing them to customers or direct registration by the partner, this method isn't recommended. Instead, these partners should register devices using the PKID information obtained from the device packaging, such as the barcode, or obtained electronically from the OEM or upstream partner/distributor.\n> Partner Center doesn't have access to profiles created in Intune or Microsoft Store for Business. It only has access to the Windows Autopilot profiles created through Partner Center.\n- [Registration overview](registration-overview.md).",
-      "after": "Customers can purchase devices from resellers, distributors, or other partners. If these resellers, distributors, and partners are part of the [Cloud Solution Partners (CSP) program](https://partner.microsoft.com/cloud-solution-provider), they can register devices for the customer.\nAs with manufacturers, CSP partners must be granted permission to register devices for an organization. This process is described in the [CSP authorization](registration-auth.md#csp-authorization) section of the Windows Autopilot customer consent article. In summary:\n- After the approval, CSP partners add devices by using [Partner Center](https://partner.microsoft.com/pcv/dashboard/overview), either directly through the website or by using available APIs that can automate the same tasks.\nWindows Autopilot doesn't require delegated administrator permissions when it establishes the relationship between the CSP partner and the organization. As part of the Global Administrator's approval process, they can choose to unselect **Include delegated administration permissions**.\n> While resellers, distributors, or partners could boot each new Windows device to get the hardware hash so they can provide it to customers or register the device directly, we don't recommend this method. Instead, register devices by using the PKID information from the device packaging, such as the barcode, or get it electronically from the manufacturer or upstream partner or distributor.\n> Partner Center doesn't have access to profiles you create in Intune or Microsoft Store for Business. It only has access to the Windows Autopilot profiles you create through Partner Center.\n- [Registration overview](registration-overview.md)",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/partner-registration.md",
-          "title": "Reseller, distributor, or partner registration",
-          "url": "https://learn.microsoft.com/en-us/autopilot/partner-registration",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/partner-registration.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/partner-registration.md"
-        }
-      ],
-      "lines_added": 10,
-      "lines_removed": 9,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "How partners add devices to Windows Autopilot.",
-          "after": "Windows Autopilot device registration by CSP partners lets resellers and distributors add customer devices through Partner Center.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-06-13T00:00:00Z",
-          "after": "2026-10-30T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-19656a9fdb01",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot registration overview",
-      "summary": "The captured documentation changed in “Terms; Device identification”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Before a device is deployed using Windows Autopilot, the device must be registered with the Windows Autopilot deployment service.\n1. The device's unique [hardware identity](#device-identification) (known as a hardware hash) is captured and uploaded to the Windows Autopilot service.\nIdeally, the OEM, reseller, or distributor performs both of these processes from which the devices were purchased. An OEM or other device provider uses the [registration authorization](registration-auth.md) process to perform device registration on behalf of the organization.\nRegistration can also be performed within the organization by collecting the hardware identity from new or existing devices and [uploading it manually](manual-registration.md). If devices meet certain requirements, they can also be configured for [automatic registration](automatic-registration.md) with Windows Autopilot. For more information about the ways in which devices can be registered with Windows Autopilot, see the following overview articles:\nWhen a Windows Autopilot device is registered, it automatically creates a Microsoft Entra object. The Windows Autopilot deployment process needs this object to identify the device before the user signs in. If the object is deleted, the device can fail to enroll through Windows Autopilot.\nIf a profile isn't assigned to a Windows Autopilot device, it receives the default Windows Autopilot profile. If a device shouldn't go through Windows Autopilot, remove the Windows Autopilot registration.\nThe following terms are used to refer to various steps in the registration process:\n| **Term** | **Definition** |\n| **Add devices** | Adding a device is the process of registering a device with the Windows Autopilot service (if it isn't already registered) **and associating it to a tenant I\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Before you deploy a device by using Windows Autopilot, register the device with the Windows Autopilot deployment service.\n1. The device's unique [hardware identity](#device-identification), known as a *hardware hash*, is captured and uploaded to the Windows Autopilot service.\nIdeally, the manufacturer, reseller, or distributor from which you purchased the devices performs both of these processes. A manufacturer or other device provider uses the [registration authorization](registration-auth.md) process to perform device registration on behalf of the organization.\nYou can also perform registration within the organization by collecting the hardware identity from new or existing devices and [uploading it manually](manual-registration.md). If devices meet certain requirements, you can also configure them for [automatic registration](automatic-registration.md) with Windows Autopilot. For more information about the ways in which devices can be registered with Windows Autopilot, see the following overview articles:\nWhen you register a Windows Autopilot device, it automatically creates a Microsoft Entra object. The Windows Autopilot deployment process needs this object to identify the device before the user signs in. If you delete the object, the device can fail to enroll through Windows Autopilot.\nIf you don't assign a profile to a Windows Autopilot device, it receives the default Windows Autopilot profile. If a device shouldn't go through Windows Autopilot, remove the Windows Autopilot registration.\nThe following terms refer to various steps in the registration process:\n| Term | Definition |\n| **Add devices** | Adding a device is the process of registering a device with the Windows Autopilot service, if it isn't already registered, **and associating it to a tenant ID**. |\n| *\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/registration-overview.md",
-          "title": "Windows Autopilot registration overview",
-          "url": "https://learn.microsoft.com/en-us/autopilot/registration-overview",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/registration-overview.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/registration-overview.md"
-        }
-      ],
-      "lines_added": 57,
-      "lines_removed": 57,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Overview of Windows Autopilot device registration.",
-          "after": "Before you deploy a device using Windows Autopilot, learn about the requirements to register it with the service.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-03-25T00:00:00Z",
-          "after": "2026-10-23T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-de585fb1e98e",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Windows Autopilot scenarios",
-      "summary": "The captured documentation changed in “Scenario capabilities; Scenario pros and cons”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "| **Scenario** | **Purpose** | **Description** |\n| **Windows Autopilot for existing devices** | Prepare device where Windows OS needs to be reinstalled for a Windows Autopilot deployment | Utilizes Microsoft Configuration Manager to install a fresh Windows OS on an existing device before running a Windows Autopilot deployment |\n| **Windows Autopilot Reset** | Resets an existing device back to the factory default installation of Windows | Utilizes the existing installation of Windows on a device to rebuild Windows and restore it back to the factory installation of Windows |\n> The **Windows Autopilot for existing devices** scenario is a method to completely reinstall Windows on a device in preparation to run a Windows Autopilot deployment. However the Windows Autopilot for existing devices scenario itself isn't technically a Windows Autopilot deployment. After the Windows Autopilot for existing devices process completes, it automatically runs a Windows Autopilot scenario.\n> The above table lists what the Windows Autopilot for existing devices scenario can potentially support. However, a given Windows Autopilot scenario might not always be supported once the **Windows Autopilot for existing devices** scenario completes.\n| **User-driven** | • Requires no interaction from admin/OEM/reseller.   • Doesn't require [TPM attestation](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/tpm-key-attestation) so works on physical devices and VMs. | • Takes longer for user than the pre-provisioned scenario since user has to go through both device ESP and user ESP. |\n| **Pre-provisioned** | • Faster for user since IT admin/OEM/reseller handles bulk of device ESP during the technician flow. | • Requires interaction by IT admin/OEM/reseller.   • Requi\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "| Scenario | Purpose | Description |\n| **Windows Autopilot for existing devices** | Prepare device where Windows OS needs to be reinstalled for a Windows Autopilot deployment | Uses Microsoft Configuration Manager to install a fresh Windows OS on an existing device before running a Windows Autopilot deployment |\n| **Windows Autopilot Reset** | Resets an existing device back to the factory default installation of Windows | Uses the existing installation of Windows on a device to rebuild Windows and restore it back to the factory installation of Windows |\n> The **Windows Autopilot for existing devices** scenario is a method to completely reinstall Windows on a device in preparation to run a Windows Autopilot deployment. However, the Windows Autopilot for existing devices scenario itself isn't technically a Windows Autopilot deployment. After the Windows Autopilot for existing devices process completes, it automatically runs a Windows Autopilot scenario.\n> The preceding table lists what the Windows Autopilot for existing devices scenario can potentially support. A given Windows Autopilot scenario might not always be supported when the **Windows Autopilot for existing devices** scenario completes.\n| **User-driven** | • Requires no interaction from admin, OEM, or reseller.   • Doesn't require [TPM attestation](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/tpm-key-attestation) so works on physical devices and VMs. | • Takes longer for user than the pre-provisioned scenario since user has to go through both device ESP and user ESP. |\n| **Pre-provisioned** | • Faster for user since IT admin, OEM, or reseller handles bulk of device ESP during the technician flow. | • Requires interaction by IT admin, OEM, or reseller.   • Requires [TPM\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/autopilot-scenarios.md",
-          "title": "Windows Autopilot scenarios",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/autopilot-scenarios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/tutorial/autopilot-scenarios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/tutorial/autopilot-scenarios.md"
-        }
-      ],
-      "lines_added": 36,
-      "lines_removed": 31,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Describes the different Windows Autopilot scenarios.",
-          "after": "Learn about the different Windows Autopilot scenarios due to different environments, different configurations, and different needs.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-06-13T00:00:00Z",
-          "after": "2026-10-23T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-6e3dde96d8a9",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "User-driven Microsoft Entra hybrid join: Install the Intune Connector for Active Directory",
-      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "For an overview of the Windows Autopilot user-driven Microsoft Entra hybrid join workflow, see [Windows Autopilot user-driven Microsoft Entra hybrid join overview](hybrid-azure-ad-join-workflow.md#workflow).",
-      "after": "For an overview, see [Windows Autopilot user-driven Microsoft Entra hybrid join overview](hybrid-azure-ad-join-workflow.md#workflow).",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector.md",
-          "title": "User-driven Microsoft Entra hybrid join: Install the Intune Connector for Active Directory",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-05-29T00:00:00Z",
-          "after": "2026-10-23T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "38421fd767ae-07c9ac309849",
-      "observed_at": "2026-11-09T20:32:51Z",
-      "observed_date": "2026-11-09",
-      "commit_sha": "38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/38421fd767aec19ad244ac0ecb2d3c66f48272a3",
-      "title": "Frequently asked questions about MAM and app protection",
-      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "A policy is a rule that Intune enforces when the user tries to access or move \"corporate\" data. It can also define actions\n      If you apply a MAM policy to the user without setting the device management state, the user gets the MAM policy on both the personal device, also known as a bring-your-own-device (BYOD), and the Intune-managed device. You can also apply a MAM policy based on the device management state. So when you create an app protection policy, next to Target to apps on all device types, you'd select No. Then choose one of the following options:\n      - The end user must belong to a security group targeted by an app protection policy. The same app protection policy must target the specific app being used. App protection policies can be created and deployed in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431). Security groups can currently be created in the [Microsoft 365 admin center](https://admin.microsoft.com).\n      such as React Native and NativeScript. However, Microsoft doesn't provide guidance or plugins for platforms other than\n      the supported ones.\n    answer: Intune marks all data in the app as either \"corporate\" or \"personal.\" Data is considered \"corporate\" when it originates\n    answer: Multi-identity support allows apps with both \"corporate\" and consumer audiences (that is, the Office apps) to\n      be released publicly with Intune app protection capabilities for the \"corporate\" accounts.\n    answer: Because Outlook has a combined email view of both personal and \"corporate\" emails, the Outlook app prompts for\n      the Intune PIN on launch.\n    answer: Intune prompts for the user's app PIN when the user is about to access \"corporate\" data. In multi-identity apps\n      such as Word/Excel/PowerPoint, the us\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "A policy is a rule that Intune enforces when the user tries to access or move *corporate* data. It can also define actions\n      If you apply a MAM policy to the user without setting the device management state, the user gets the MAM policy on both the personal device, also known as a bring-your-own-device (BYOD), and the Intune-managed device. You can also apply a MAM policy based on the device management state. So when you create an app protection policy, next to Target to apps on all device types, select No. Then choose one of the following options:\n      - The end user must belong to a security group targeted by an app protection policy. The same app protection policy must target the specific app being used. App protection policies can be created and deployed in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431). Security groups can be created in the [Microsoft 365 admin center](https://admin.microsoft.com).\n      such as React Native and NativeScript. Microsoft doesn't provide guidance or plugins for platforms other than the supported\n      ones.\n    answer: Intune marks all data in the app as either *corporate* or *personal*. Data is considered *corporate* when it originates\n    answer: Multi-identity support allows apps with both corporate and consumer audiences (that is, the Office apps) to be\n      released publicly with Intune app protection capabilities for the corporate accounts.\n    answer: Because Outlook has a combined email view of both personal and corporate emails, the Outlook app prompts for the\n      Intune PIN on launch.\n    answer: Intune prompts for the user's app PIN when the user is about to access corporate data. In multi-identity apps\n      such as Word/Excel/PowerPoint, the user is prompted for their PIN when\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/app-management/protection/mam-faq.yml",
-          "title": "Frequently asked questions about MAM and app protection",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/protection/mam-faq",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/7535f504cef1a1425225907f65b83804426feded/intune/app-management/protection/mam-faq.yml",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/38421fd767aec19ad244ac0ecb2d3c66f48272a3/intune/app-management/protection/mam-faq.yml"
-        }
-      ],
-      "lines_added": 46,
-      "lines_removed": 47,
-      "metadata_changes": [
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-06-05T00:00:00Z",
-          "after": "2026-11-02T00:00:00Z",
           "first_captured": false
         }
       ],
