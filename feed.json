@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:40:30.475879Z",
-  "latest_commit_at": "2026-12-04T02:39:50Z",
+  "generated_at": "2026-12-04T14:33:00.007886Z",
+  "latest_commit_at": "2026-12-04T14:32:23Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,57 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11104,
+  "total_updates": 11105,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "6ffc2021b90d-ad5a313149da",
+      "observed_at": "2026-12-04T14:32:23Z",
+      "observed_date": "2026-12-04",
+      "commit_sha": "6ffc2021b90d4f85da1bdba303cc66f457270067",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6ffc2021b90d4f85da1bdba303cc66f457270067",
+      "title": "Learn how to use Intune endpoint security policies to manage Microsoft Defender for Endpoint on devices that are not enrolled with Intune",
+      "summary": "The captured documentation changed in “Monitor status”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "[!IMPORTANT]\n\n  > Per-setting reporting is available for most Endpoint Security policies. For Firewall Rules and Attack Surface Reduction (ASR) Rules policies managed through MDM, reporting is limited to policy-level status and doesn't include per-setting reporting statuses. To view per-setting status for Firewall Rules and ASR Rules policies, devices must be enrolled with [Defender for Endpoint security settings management]. (/intune/device-security/microsoft-defender/security-settings-management).",
+      "after": "> [!IMPORTANT]\n  >\n  > Per-setting reporting is available for most Endpoint Security policies. For Firewall Rules and Attack Surface Reduction (ASR) Rules policies managed through MDM, reporting is limited to policy-level status and doesn't include per-setting reporting statuses. To view per-setting status for Firewall Rules and ASR Rules policies, devices must be enrolled with [Defender for Endpoint security settings management](security-settings-management.md).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-security/microsoft-defender/security-settings-management.md",
+          "title": "Learn how to use Intune endpoint security policies to manage Microsoft Defender for Endpoint on devices that are not enrolled with Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/microsoft-defender/security-settings-management",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9/intune/device-security/microsoft-defender/security-settings-management.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6ffc2021b90d4f85da1bdba303cc66f457270067/intune/device-security/microsoft-defender/security-settings-management.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 4,
+      "metadata_changes": [
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1033",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-07-17T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "a85be3bc08b1-fd53d103e6f9",
       "observed_at": "2026-12-04T02:39:50Z",
@@ -28327,35 +28373,6 @@
           "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/third-party-partners",
           "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/device-security/compliance/third-party-partners.md",
           "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/f34a1491649390252c9da394534c6fc4861ad057/intune/device-security/compliance/third-party-partners.md"
-        }
-      ],
-      "lines_added": 1,
-      "lines_removed": 1
-    },
-    {
-      "id": "f34a14916493-29ce0e4574e2",
-      "observed_at": "2026-11-11T14:33:05Z",
-      "observed_date": "2026-11-11",
-      "commit_sha": "f34a1491649390252c9da394534c6fc4861ad057",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/f34a1491649390252c9da394534c6fc4861ad057",
-      "title": "Network endpoints for Microsoft Intune",
-      "summary": "The captured documentation changed in “Access for managed devices”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Fundamentals",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "- For some tasks, Intune requires unauthenticated proxy server access to manage.microsoft.com, \\*.azureedge.net, and graph.microsoft.com.",
-      "after": "- For some tasks, Intune requires unauthenticated proxy server access to manage.microsoft.com, and graph.microsoft.com.",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/fundamentals/endpoints.md",
-          "title": "Network endpoints for Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/endpoints",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/fundamentals/endpoints.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/f34a1491649390252c9da394534c6fc4861ad057/intune/fundamentals/endpoints.md"
         }
       ],
       "lines_added": 1,
