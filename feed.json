@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T14:37:45.130551Z",
-  "latest_commit_at": "2026-12-03T14:37:13Z",
+  "generated_at": "2026-12-04T02:40:30.475879Z",
+  "latest_commit_at": "2026-12-04T02:39:50Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,331 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11100,
+  "total_updates": 11104,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "a85be3bc08b1-fd53d103e6f9",
+      "observed_at": "2026-12-04T02:39:50Z",
+      "observed_date": "2026-12-04",
+      "commit_sha": "a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "title": "Configure the Microsoft Managed Home Screen App for Android Enterprise",
+      "summary": "The captured documentation changed in “When to configure the Microsoft Managed Home Screen app”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "App Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n>\n> Intune doesn't support Android desktop mode in kiosk configurations, including desktop-mode experiences used while a device is docked or connected to an external display. This limitation isn't specific to Managed Home Screen. For more information, see [Android kiosk mode settings](../../device-configuration/templates/ref-device-restrictions-android-enterprise.md#device-experience).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/app-management/configuration/configure-managed-home-screen.md",
+          "title": "Configure the Microsoft Managed Home Screen App for Android Enterprise",
+          "url": "https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-managed-home-screen",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/app-management/configuration/configure-managed-home-screen.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9/intune/app-management/configuration/configure-managed-home-screen.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> Support and help documentation remain available for some Android 15 and earlier devices without GMS. For more information, see [Ending support for Android device administrator on GMS devices](https://techcommunity.microsoft.com/t5/intune-customer-success/microsoft-intune-ending-support-for-android-device-administrator/ba-p/3915443)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "First, ensure that your devices are supported. Intune supports the enrollment of Android Enterprise dedicated devices and fully managed devices running OS version 8.0 and above. Similarly, Managed Home Screen supports Android devices running OS version 8.0 and above."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Typically, if settings are available to you through device configuration profiles (**Devices** &gt; **Manage devices** &gt; **Configuration**), configure the settings there. Doing so saves you time, minimizes errors, and gives you a better Intune-support experience. However, some of the Managed Home Screen settings are currently only available via the **Configuration** pane in the Intune admin center. Use this document to learn how to configure the different settings either using the configurati"
+              },
+              {
+                "kind": "gap",
+                "text": "Rest of this source line omitted."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> Support and help documentation remain available for some Android 15 and earlier devices without GMS. For more information, see [Ending support for Android device administrator on GMS devices](https://techcommunity.microsoft.com/t5/intune-customer-success/microsoft-intune-ending-support-for-android-device-administrator/ba-p/3915443)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "First, ensure that your devices are supported. Intune supports the enrollment of Android Enterprise dedicated devices and fully managed devices running OS version 8.0 and above. Similarly, Managed Home Screen supports Android devices running OS version 8.0 and above."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> Intune doesn't support Android desktop mode in kiosk configurations, including desktop-mode experiences used while a device is docked or connected to an external display. This limitation isn't specific to Managed Home Screen. For more information, see [Android kiosk mode settings](../../device-configuration/templates/ref-device-restrictions-android-enterprise.md#device-experience)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Typically, if settings are available to you through device configuration profiles (**Devices** &gt; **Manage devices** &gt; **Configuration**), configure the settings there. Doing so saves you time, minimizes errors, and gives you a better Intune-support experience. However, some of the Managed Home Screen settings are currently only available via the **Configuration** pane in the Intune admin center. Use this document to learn how to configure the different settings either using the configurati"
+              },
+              {
+                "kind": "gap",
+                "text": "Rest of this source line omitted."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": true
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": "msecd-doc-authoring-1023",
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a85be3bc08b1-a17cb8d29170",
+      "observed_at": "2026-12-04T02:39:50Z",
+      "observed_date": "2026-12-04",
+      "commit_sha": "a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "title": "Android template device settings list to restrict features using Intune",
+      "summary": "The captured documentation changed in “Device experience”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n  >\n  > Intune doesn't support Android desktop mode in single-app or multi-app kiosk configurations, including desktop-mode experiences used while a device is docked or connected to an external display. This limitation applies regardless of the target kiosk app, including Managed Home Screen.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/ref-device-restrictions-android-enterprise.md",
+          "title": "Android template device settings list to restrict features using Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-device-restrictions-android-enterprise",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/device-configuration/templates/ref-device-restrictions-android-enterprise.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9/intune/device-configuration/templates/ref-device-restrictions-android-enterprise.md"
+        }
+      ],
+      "lines_added": 4,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- **Not configured**: Intune doesn't change or update this setting. By default, users might see the device's default home screen experience."
+              },
+              {
+                "kind": "context",
+                "text": "- **Kiosk mode (dedicated and fully managed)**: Configure a kiosk-style experience on your dedicated and fully managed devices. You can configure devices to run one app, or run many apps. When a device is set with kiosk mode, only the apps you add are available. Before you configure these settings, be sure to [add](../../app-management/deployment/add-managed-google-play.md), and [assign](../../app-management/deployment/assign-groups.md) the apps you want on the devices."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "  When you use kiosk mode (single-app or multi-app), by default, the platform disables familiar user interfaces and workflows. Some of these features can be re-enabled on OS 9 and newer. For example, when a device is operating in a kiosk state, the system changes some behaviors, including:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- **Not configured**: Intune doesn't change or update this setting. By default, users might see the device's default home screen experience."
+              },
+              {
+                "kind": "context",
+                "text": "- **Kiosk mode (dedicated and fully managed)**: Configure a kiosk-style experience on your dedicated and fully managed devices. You can configure devices to run one app, or run many apps. When a device is set with kiosk mode, only the apps you add are available. Before you configure these settings, be sure to [add](../../app-management/deployment/add-managed-google-play.md), and [assign](../../app-management/deployment/assign-groups.md) the apps you want on the devices."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "  > [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": "  >"
+              },
+              {
+                "kind": "added",
+                "text": "  > Intune doesn't support Android desktop mode in single-app or multi-app kiosk configurations, including desktop-mode experiences used while a device is docked or connected to an external display. This limitation applies regardless of the target kiosk app, including Managed Home Screen."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "  When you use kiosk mode (single-app or multi-app), by default, the platform disables familiar user interfaces and workflows. Some of these features can be re-enabled on OS 9 and newer. For example, when a device is operating in a kiosk state, the system changes some behaviors, including:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "a85be3bc08b1-30778e4cfda6",
+      "observed_at": "2026-12-04T02:39:50Z",
+      "observed_date": "2026-12-04",
+      "commit_sha": "a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "title": "Audit Windows devices against CIS benchmarks with Microsoft Intune",
+      "summary": "The captured documentation changed in “Review CIS audit results; Use the Microsoft Graph API for CIS audit reports”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "For general guidance on programmatic report exports, see [Export Intune reports using Microsoft Graph APIs](../../device-management/reports/export-graph-apis.md). That article describes the export mechanism, not a CIS-specific request or permission set.",
+      "after": "### Audit status values\n\nEach device is evaluated per setting. In the `IndustryBaselinePerSettingDeviceAuditList` report, `MaxSettingStatus` is an integer. It represents the audit result for a setting on a device.\n\nThe table also shows equivalent Extensible Configuration Checklist Description Format (XCCDF) result categories. These categories don't describe a separate export format.\n\n| Status | MaxSettingStatus | Description | XCCDF mapping |\n| --- | --- | --- | --- |\n| **Unknown** | No separate value | The device hasn't reported results for this setting yet. | unknown |\n| **Not applicable** | `1` | The setting doesn't apply to this device. | notapplicable |\n| **Pass** | `2` | The device passes this CIS check. | pass |\n| **Fail** | `4` | The device fails this CIS check. | fail |\n| **Error** | `5` | An error occurred while evaluating this setting on the device. | error |\n| **Conflict** | No separate value | A conflicting policy was detected for this setting. | No direct equivalent |\n\nFor programmatic access, use the CIS-specific examples in [Use the Microsoft Graph API for CIS audit reports](#use-the-microsoft-graph-api-for-cis-audit-reports).\n\n## Use the Microsoft Graph API for CIS audit reports\n\nUse Microsoft Graph to discover your CIS audit profile, retrieve summary and device results, or export results for that profile. Create and assign the profile in the admin center before retrieving its audit results.\n\nThe examples use the `/beta` endpoint and the shared `IndustryBaseline` report names. Filter requests by the **PolicyId** of your CIS profile. You don't need a Security Technical Implementation Guide (STIG) profile to retrieve CIS results.\n\nAuthenticate to Microsoft Graph for the tenant that contains the profile. Include an `Authorization: Bearer {token}` header wi\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/security-baselines/cis-audit-baseline.md",
+          "title": "Audit Windows devices against CIS benchmarks with Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/cis-audit-baseline",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/device-security/security-baselines/cis-audit-baseline.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9/intune/device-security/security-baselines/cis-audit-baseline.md"
+        }
+      ],
+      "lines_added": 161,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-12T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a85be3bc08b1-de76c1aaa898",
+      "observed_at": "2026-12-04T02:39:50Z",
+      "observed_date": "2026-12-04",
+      "commit_sha": "a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9",
+      "title": "Use STIG audit baselines to assess Windows device compliance in Microsoft Intune",
+      "summary": "The captured documentation changed in “Review STIG audit results; Use the Graph API for STIG audit reports”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Each device is evaluated per setting and assigned one of the following status values:\n| Status | Description | XCCDF mapping |\n| --- | --- | --- |\n| **Unknown** | The device hasn't reported results for this setting yet. | unknown |\n| **Not applicable** | The setting doesn't apply to this device. | notapplicable |\n| **Pass** | The device passes this STIG check. | pass |\n| **Fail** | The device fails this STIG check. | fail |\n| **Error** | An error occurred while evaluating this setting on the device. | error |\n| **Conflict** | A conflicting policy was detected for this setting. | conflict |\nThe **XCCDF mapping** column shows how each Intune status maps to the NIST XCCDF result categories used in formal DISA reporting to auditors.\nGET /beta/deviceManagement/templates?$filter=templateFamily eq 'baseline'\nThe response includes the following fields for the STIG baseline template:\n  GET /beta/deviceManagement/configurationPolicies?$filter=templateReference/templateId eq '{templateId}'\n| **MaxSettingStatus** | An integer that represents the audit status of the setting on the device. See [Audit status values](#audit-status-values) for the full mapping. |",
+      "after": "Each device is evaluated per setting. In the `IndustryBaselinePerSettingDeviceAuditList` report, `MaxSettingStatus` is an integer. It represents the audit result for a setting on a device.\n| Status | MaxSettingStatus | Description | XCCDF mapping |\n| --- | --- | --- | --- |\n| **Unknown** | No separate value | The device hasn't reported results for this setting yet. | unknown |\n| **Not applicable** | `1` | The setting doesn't apply to this device. | notapplicable |\n| **Pass** | `2` | The device passes this STIG check. | pass |\n| **Fail** | `4` | The device fails this STIG check. | fail |\n| **Error** | `5` | An error occurred while evaluating this setting on the device. | error |\n| **Conflict** | No separate value | A conflicting policy was detected for this setting. | No direct equivalent |\nThe **XCCDF mapping** column shows equivalent XCCDF result categories. Conflict isn't an XCCDF result category.\n\nDon't interpret an unknown or missing result as Pass, or treat an error as a failed benchmark check.\nGET https://graph.microsoft.com/beta/deviceManagement/configurationPolicyTemplates?$filter=templateFamily eq 'baseline'\nThe response lists baseline templates, not only STIG templates. Select the STIG template and version that your profile uses. Follow `@odata.nextLink` if the response contains another page. The selected template includes the following fields:\n  GET https://graph.microsoft.com/beta/deviceManagement/configurationPolicies?$filter=templateReference/templateId eq '{templateId}'\n\n  Use the version-specific template `id`, not `baseId`. If the response contains `@odata.nextLink`, follow it to retrieve the remaining profiles.\n| **MaxSettingStatus** | An integer that represents the audit status of the setting on the device. See [Audit status values](#audit-status-valu\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/security-baselines/stig-audit-baseline.md",
+          "title": "Use STIG audit baselines to assess Windows device compliance in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/stig-audit-baseline",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/95c1a00acc5050f3b37c7137d87f771f617b4767/intune/device-security/security-baselines/stig-audit-baseline.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a85be3bc08b19fe6221973f9c40ef0c6a8708ea9/intune/device-security/security-baselines/stig-audit-baseline.md"
+        }
+      ],
+      "lines_added": 19,
+      "lines_removed": 15,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-04T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "95c1a00acc50-70f3849bab4a",
       "observed_at": "2026-12-03T14:37:13Z",
@@ -28040,201 +28360,6 @@
       ],
       "lines_added": 1,
       "lines_removed": 1
-    },
-    {
-      "id": "ab281ff9f891-7799c1491398",
-      "observed_at": "2026-11-10T20:32:27Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "title": "Work or school apps for iOS",
-      "summary": "The captured documentation changed in “How do I get work or school apps?; What can my org manage in an app?”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "Intune-managed apps (*managed* apps for short) are apps that've been configured for you to securely use at work or school. They're specially configured to meet your organization's security requirements and protect internal data. For example, if you're signed in to one of these apps with your work or school account, your org can restrict certain features, such as copy and paste. Or they could restrict you from saving work files to your device's local storage. These types of restrictions prevent proprietary information from being shared outside of the app or org.\n1. You connect to your organization's network in a managed browser app, such as Microsoft Edge.\n2. You click a link to open a peer's presentation file.\n3. An appropriate managed app, such as Microsoft PowerPoint, opens the file.\nYour organization may purchase iOS app licenses in bulk to accommodate the number of students or employees they have. If prompted to, review and accept the Apple Volume Purchase Program agreement to install the app.\nThe following list describes the settings your IT support person can control within an app. These settings affect how you view, access, and otherwise use work or school data on your device:\nBy default, your device doesn't trust line-of-business (LOB) apps acquired outside of the App Store, which may prevent your organization's own company apps from being installed. You'll know this is happening if you open an installed LOB app and receive an *untrusted enterprise developer* message.\n- Contact your IT support person for more information about work or school apps. Check the Company Portal app or [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980) for your organization's support and helpdesk information.\n- For information about using work or school apps on a\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "Intune-managed apps (*managed* apps for short) are apps configured for you to securely use at work or school. They're specially configured to meet your organization's security requirements and protect internal data. For example, if you sign in to one of these apps with your work or school account, your org can restrict certain features, such as copy and paste. Or they could restrict you from saving work files to your device's local storage. These types of restrictions prevent proprietary information from being shared outside of the app or org.\n- You connect to your organization's network in a managed browser app, such as Microsoft Edge.\n- You click a link to open a peer's presentation file.\n- An appropriate managed app, such as Microsoft PowerPoint, opens the file.\nYour organization might purchase iOS app licenses in bulk to accommodate the number of students or employees they have. If prompted to, review and accept the Apple Volume Purchase Program agreement to install the app.\nThe following list describes the settings your IT support person can control in an app. These settings affect how you view, access, and otherwise use work or school data on your device:\nBy default, your device doesn't trust line-of-business (LOB) apps acquired outside of the App Store, which might prevent your organization's own company apps from being installed. You know this is happening if you open an installed LOB app and receive an *untrusted enterprise developer* message.\nContact your IT support person for more information about work or school apps. Check the Company Portal app or [Company Portal website](https://go.microsoft.com/fwlink/?linkid=2010980) for your organization's support and helpdesk information.\n\nFor information about using work or school apps on an Android device, see [Get\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/user-help/apps/managed-apps-ios.md",
-          "title": "Work or school apps for iOS",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/apps/managed-apps-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/user-help/apps/managed-apps-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/user-help/apps/managed-apps-ios.md"
-        }
-      ],
-      "lines_added": 13,
-      "lines_removed": 11,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn how to access work or school apps on your iOS device.",
-          "after": "Get work or school apps on your iPhone or iPad. Find out how to install managed apps, identify protected apps, and request new ones through Company Portal.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2024-05-15T00:00:00Z",
-          "after": "2026-11-03T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "ab281ff9f891-5109f11b1b34",
-      "observed_at": "2026-11-10T20:32:27Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "title": "Get the Intune Company Portal app",
-      "summary": "The captured documentation changed in “Install app; Sign in to app”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "If the app stores listed above are unavailable, or you're using a device that doesn't support Google Mobile Services, you can [download Microsoft Intune Company Portal for Android](https://www.microsoft.com/download/details.aspx?id=49140) on your device and side-load the app. When installed this way, the app doesn't receive updates or software fixes automatically. Be sure to regularly update and patch the app yourself.\nGoogle Play Store is not available in People's Republic of China. You can install the Company Portal app from select Chinese app marketplaces instead. For more information, see [Install Company Portal app in People's Republic of China](install-android-china.md).\nInstall Company Portal for macOS from [Enroll my Mac](https://go.microsoft.com/fwlink/?linkid=853070). Selecting this link will immediately download the Company Portal installer package on your device.\nThere are three ways to sign in to Company Portal:\n1. Open the app and tap **Sign In**.\n2. Enter the email address associated with your school or work account and then tap **Next**.\n3. Enter your password and tap **Sign In**.\nYou'll only see this sign-in option if your organization allows certificate-based authentication and you have a certificate available to use.\n2. Enter the email address associated with your work or school account and then tap **Next**.\n3. Tap **Sign in with a certificate**.\n4. Tap **Continue** to use the certificate.\n1. Open Company Portal on the device you'll be using to access your work resources.\n3. Write down the one-time, sign-in code that appears on screen (or just keep this screen handy for the next couple steps).\n   ![Instructions are provided to go to the https://microsoft.com/devicelogin page, with a unique passcode, from your work computer, then to use the code to si\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "If the app stores listed earlier are unavailable, or you're using a device that doesn't support Google Mobile Services, you can [download Microsoft Intune Company Portal for Android](https://www.microsoft.com/download/details.aspx?id=49140) on your device and side-load the app. When you install the app this way, it doesn't receive updates or software fixes automatically. Be sure to regularly update and patch the app yourself.\nGoogle Play Store isn't available in People's Republic of China. You can install the Company Portal app from select Chinese app marketplaces instead. For more information, see [Install Company Portal app in People's Republic of China](install-android-china.md).\nInstall Company Portal for macOS from [Enroll my Mac](https://go.microsoft.com/fwlink/?linkid=853070). Selecting this link immediately downloads the Company Portal installer package on your device.\nYou can sign in to Company Portal in three ways:\n1. Open the app and select **Sign In**.\n2. Enter the email address associated with your school or work account and then select **Next**.\n3. Enter your password and select **Sign In**.\nYou see this sign-in option only if your organization allows certificate-based authentication and you have a certificate available to use.\n2. Enter the email address associated with your work or school account and then select **Next**.\n3. Select **Sign in with a certificate**.\n4. Select **Continue** to use the certificate.\n1. Open Company Portal on the device to use to access your work resources.\n3. Write down the one-time sign-in code that appears on screen, or keep this screen handy for the next couple steps.\n   ![Screenshot shows instructions to go to the devicelogin page, with a unique passcode.](media/index/cp_ios_aad_signin_after_1804_006.PNG)\n5. Enter the code w\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/user-help/company-portal/index.md",
-          "title": "Get the Intune Company Portal app",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/company-portal/",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/user-help/company-portal/index.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/user-help/company-portal/index.md"
-        }
-      ],
-      "lines_added": 24,
-      "lines_removed": 23,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn where to get the Company Portal app and how to sign in.",
-          "after": "Intune Company Portal is available for Android, iOS, macOS, and Windows. Learn where to install the app and how to sign in to access your work resources.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-01-27T00:00:00Z",
-          "after": "2026-11-03T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "ab281ff9f891-ee632b22e80f",
-      "observed_at": "2026-11-10T20:32:27Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "title": "Company Portal device setting requirements for Android",
-      "summary": "The captured documentation changed in “Device limit reached; Operating system isn't supported”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "This article describes the Android device setting requirements that Intune Company Portal can enforce on behalf of your workplace or school. Requirements are determined by your organization, and help keep your device secure while you're using it for work or school purposes. You only need to update settings flagged by Company Portal.\nTo prevent unauthorized access to internal data, your school or workplace might limit the number of devices you can register. If you reach the device limit, we recommend removing one of your devices or contacting your support person to increase the device limit. Your options:\nThe operating system (OS) version on your device isn't supported. It's possible the latest version doesn't work with your organization's apps, tools, and other internal infrastructure. To resolve this issue, contact your IT support person and find out what the OS requirements are for your device.\n*Rooting* a device involves changing its software. These changes make the device more prone to unauthorized access and malicious attacks, which is why rooted devices are often blocked from accessing company emails or files. Your organization might block your device from accessing work or school resources if:\n- You install an app on your device that the root detection software thinks is a security risk. For example, if you're prompted to unroot your device immediately after you install an app, uninstall the app and then check to see if you regain access.\n- Your device manufacturer installed software on your device that the root detection software thinks is a security risk. Contact your IT support person for help. For contact information, sign in to the Company Portal website or Company Portal app.\n- You rooted the device. Reverse the root (commonly done with PC software or apps)\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "This article describes the Android device setting requirements that Intune Company Portal can enforce on behalf of your workplace or school. Your organization determines these requirements. They help keep your device secure while you use it for work or school purposes. You only need to update settings flagged by Company Portal.\nTo prevent unauthorized access to internal data, your school or workplace might limit the number of devices you can register. If you reach the device limit, remove one of your devices or contact your support person to increase the device limit. Your options:\nThe operating system (OS) version on your device isn't supported. The latest version might not work with your organization's apps, tools, and other internal infrastructure. To resolve this issue, contact your IT support person and find out what the OS requirements are for your device.\n*Rooting* a device involves changing its software. These changes make the device more prone to unauthorized access and malicious attacks. For this reason, rooted devices are often blocked from accessing company emails or files. Your organization might block your device from accessing work or school resources if:\n- You install an app on your device that the root detection software identifies as a security risk. For example, if you're prompted to unroot your device immediately after you install an app, uninstall the app and then check to see if you regain access.\n- Your device manufacturer installed software on your device that the root detection software identifies as a security risk. Contact your IT support person for help. For contact information, sign in to the Company Portal website or Company Portal app.\n- You rooted the device. Reverse the root (commonly done with PC software or apps) and restore the device\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/user-help/compliance/update-settings-android.md",
-          "title": "Company Portal device setting requirements for Android",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/compliance/update-settings-android",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/user-help/compliance/update-settings-android.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/user-help/compliance/update-settings-android.md"
-        }
-      ],
-      "lines_added": 14,
-      "lines_removed": 13,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Learn more about Intune Company Portal device setting requirements for Android.",
-          "after": "Learn how to resolve Intune Company Portal device setting issues on Android, from screen lock and OS updates to rooted device alerts, and regain work access.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-02-06T00:00:00Z",
-          "after": "2026-11-03T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "ab281ff9f891-93aa0adfb8df",
-      "observed_at": "2026-11-10T20:32:27Z",
-      "observed_date": "2026-11-10",
-      "commit_sha": "ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb",
-      "title": "Set up iOS or iPadOS device with Company Portal and Entrust",
-      "summary": "The captured documentation changed in “What are derived credentials?; Prerequisites”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Android",
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "User Help",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "During enrollment, you'll also install a derived credential on your device. Your organization might require you to use the derived credential as an authentication method when accessing resources, or for signing and encrypting emails.\nIn this article, you will:\n### What are derived credentials?\nTo complete enrollment, you must have:\n- Your school or work-provided smart card\n- Your mobile device\n   ![Example image of Company Portal app with onscreen message and code.](media/enroll-intercede-ios/copy-code-intercede.png)\n   ![Example screenshot of the Company Portal website \"Enter code\" prompt.](media/enroll-disa-purebred-android/enter-code-intercede.png)\n7. After enrollment is complete, Company Portal will notify you to set up your smart card. Tap the notification. If you don't get a notification, check your email.\n   ![Example screenshot of the Company Portal push notification on device home screen.](media/enroll-intercede-ios/action-required-in-app-intercede.png)\n8. On the **Setup mobile smart card access** screen: a. Tap the link to your organization's setup instructions. If your organization doesn't provide additional instructions, you'll be sent to this article. b. Tap **Begin**.\n   ![Example screenshot of the Company Portal Set up mobile smart card access screen.](media/enroll-intercede-ios/smart-card-info-intercede.png)\n11. When you're prompted to select a certificate, pick your smart card credentials. Then select **OK**.\n13. You'll be asked to choose from a list of actions. Select the one that lets you enroll for a derived mobile smart credential. The link or button might say **I'd like to enroll for a derived mobile smart card credential.**\n14. Select that you've successfully downloaded and installed the smart credential-enabled application. Then continue to the n\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "During enrollment, you also install a derived credential on your device. Your organization might require you to use the derived credential as an authentication method when accessing resources, or for signing and encrypting emails.\nIn this article, you:\n## What are derived credentials?\nTo complete enrollment, you need:\n- A school or work smart card\n- A mobile device\n   ![Screenshot shows the Company Portal app with onscreen message and code.](media/enroll-intercede-ios/copy-code-intercede.png)\n   ![Screenshot shows the Company Portal website Enter code prompt.](media/enroll-disa-purebred-android/enter-code-intercede.png)\n7. After enrollment is complete, Company Portal notifies you to set up your smart card. Tap the notification. If you don't get a notification, check your email.\n   ![Screenshot shows the Company Portal push notification on device home screen.](media/enroll-intercede-ios/action-required-in-app-intercede.png)\n8. On the **Setup mobile smart card access** screen:\n   1. Tap the link to your organization's setup instructions. If your organization doesn't provide additional instructions, you're sent to this article.\n   2. Tap **Begin**.\n\n   ![Screenshot shows the Company Portal Set up mobile smart card access screen.](media/enroll-intercede-ios/smart-card-info-intercede.png)\n11. When prompted to select a certificate, pick your smart card credentials. Then select **OK**.\n13. You're asked to choose from a list of actions. Select the one that lets you enroll for a derived mobile smart credential. The link or button might say **I'd like to enroll for a derived mobile smart card credential.**\n14. Select that you successfully downloaded and installed the smart credential-enabled application. Then continue to the next screen.\n15. Enter information about your derived s\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/user-help/enrollment/enroll-entrust-datacard-ios.md",
-          "title": "Set up iOS or iPadOS device with Company Portal and Entrust",
-          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-entrust-datacard-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fa66c94156215c28d07783656e68f91c356da2e7/intune/user-help/enrollment/enroll-entrust-datacard-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/ab281ff9f8912e42b0a7f5da68d500e8dee1e4bb/intune/user-help/enrollment/enroll-entrust-datacard-ios.md"
-        }
-      ],
-      "lines_added": 30,
-      "lines_removed": 22,
-      "metadata_changes": [
-        {
-          "field": "description",
-          "label": "Page description",
-          "before": "Enroll an iOS or iPadOS device and set up derived credential authentication with Entrust.",
-          "after": "Set up an Entrust derived credential on your iPhone or iPad with Intune Company Portal. Learn how to use your smart card to access work resources on mobile.",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2020-07-08T00:00:00Z",
-          "after": "2026-11-03T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
     }
   ]
 }
