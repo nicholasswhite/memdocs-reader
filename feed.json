@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:33:57.507118Z",
-  "latest_commit_at": "2026-12-04T20:33:06Z",
+  "generated_at": "2026-12-05T02:36:44.116198Z",
+  "latest_commit_at": "2026-12-05T02:36:07Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,272 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11112,
+  "total_updates": 11116,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "b0734a64f824-e17dc8a26c44",
+      "observed_at": "2026-12-05T02:36:07Z",
+      "observed_date": "2026-12-05",
+      "commit_sha": "b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "title": "Update rollup for Microsoft Configuration Manager version 2509",
+      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
+      "kind": "metadata",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": true,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2509/36949461.md",
+          "title": "Update rollup for Microsoft Configuration Manager version 2509",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2509/36949461",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fc7be5d2158ca6b46950bac061936385e3c0dfe2/intune/configmgr/hotfix/2509/36949461.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b0734a64f824800e6b8370141c61b4ca1edb73b2/intune/configmgr/hotfix/2509/36949461.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "b0734a64f824-e9baa98430ca",
+      "observed_at": "2026-12-05T02:36:07Z",
+      "observed_date": "2026-12-05",
+      "commit_sha": "b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "title": "Second update rollup for Microsoft Configuration Manager version 2509",
+      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
+      "kind": "metadata",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": true,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2509/37864969.md",
+          "title": "Second update rollup for Microsoft Configuration Manager version 2509",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2509/37864969",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fc7be5d2158ca6b46950bac061936385e3c0dfe2/intune/configmgr/hotfix/2509/37864969.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b0734a64f824800e6b8370141c61b4ca1edb73b2/intune/configmgr/hotfix/2509/37864969.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/19ec6774-09b8-473e-a17e-b17b518bbad7",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ade36b61-c646-4bd8-87ee-f3a843461962"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "b0734a64f824-9cc84a5cb048",
+      "observed_at": "2026-12-05T02:36:07Z",
+      "observed_date": "2026-12-05",
+      "commit_sha": "b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "title": "Change a device's primary user in Microsoft Intune",
+      "summary": "The captured documentation changed in “Change the primary user”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!NOTE]\n>\n> Changes to a device's primary user might not immediately appear across all Intune experiences. The updated primary user might appear on the device details page before being reflected in the **All devices** list or Microsoft Graph results. If you notice inconsistent information, allow time for the changes to propagate and check again.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-management/inventory-and-status/find-primary-user.md",
+          "title": "Change a device's primary user in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-management/inventory-and-status/find-primary-user",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fc7be5d2158ca6b46950bac061936385e3c0dfe2/intune/device-management/inventory-and-status/find-primary-user.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b0734a64f824800e6b8370141c61b4ca1edb73b2/intune/device-management/inventory-and-status/find-primary-user.md"
+        }
+      ],
+      "lines_added": 4,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "After the primary user is updated, it will also be updated in Intune and Microsoft Entra device blades."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "### What you need to know"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- Supported on Windows devices only. Enrollment is required to assign a new primary user on iOS/iPadOS and Android devices."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "After the primary user is updated, it will also be updated in Intune and Microsoft Entra device blades."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!NOTE]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> Changes to a device's primary user might not immediately appear across all Intune experiences. The updated primary user might appear on the device details page before being reflected in the **All devices** list or Microsoft Graph results. If you notice inconsistent information, allow time for the changes to propagate and check again."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "### What you need to know"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- Supported on Windows devices only. Enrollment is required to assign a new primary user on iOS/iPadOS and Android devices."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "b0734a64f824-9c75156ad904",
+      "observed_at": "2026-12-05T02:36:07Z",
+      "observed_date": "2026-12-05",
+      "commit_sha": "b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/b0734a64f824800e6b8370141c61b4ca1edb73b2",
+      "title": "Using Azure Virtual Desktop with Intune",
+      "summary": "The captured documentation changed in “Limitations”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Solutions",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Deleting VMs from Azure leaves orphaned device records in Intune. They'll be automatically [cleaned up](../governance/configure-cleanup-rules.md) according to the cleanup rules configured for the tenant.",
+      "after": "When you delete VMs from Azure, the Microsoft Intune admin center retains orphaned device records. Intune tries to permanently delete device records for devices that have been inactive for 60 days or more. This process is separate from admin-configured device cleanup rules. Device record deletion isn't guaranteed at 60 days and can take longer.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/solutions/azure-virtual-desktop.md",
+          "title": "Using Azure Virtual Desktop with Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/solutions/azure-virtual-desktop",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/fc7be5d2158ca6b46950bac061936385e3c0dfe2/intune/solutions/azure-virtual-desktop.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b0734a64f824800e6b8370141c61b4ca1edb73b2/intune/solutions/azure-virtual-desktop.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
     {
       "id": "fc7be5d2158c-ece5b91068cf",
       "observed_at": "2026-12-04T20:33:06Z",
@@ -28167,107 +28428,6 @@
       "metadata_baseline": false
     },
     {
-      "id": "926de72a7b87-299bd3817f96",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Set up enrollment for macOS devices in Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/methods-macos.md",
-          "title": "Set up enrollment for macOS devices in Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/methods-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/methods-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/methods-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "beflamm",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0184a3a86e59",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Overview of Apple Automated Device Enrollment for Apple mobile",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/overview-automated-enrollment-apple.md",
-          "title": "Overview of Apple Automated Device Enrollment for Apple mobile",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/overview-automated-enrollment-apple",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/overview-automated-enrollment-apple.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/overview-automated-enrollment-apple.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
       "id": "93b34c561688-72af3707608b",
       "observed_at": "2026-11-12T20:34:11Z",
       "observed_date": "2026-11-12",
@@ -28295,102 +28455,6 @@
       ],
       "lines_added": 1,
       "lines_removed": 1
-    },
-    {
-      "id": "e12fbbe1255a-91c73d969e23",
-      "observed_at": "2026-11-12T02:36:53Z",
-      "observed_date": "2026-11-12",
-      "commit_sha": "e12fbbe1255ac71101ad11f7f7de8f403c0be9b6",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/e12fbbe1255ac71101ad11f7f7de8f403c0be9b6",
-      "title": "Release notes for Configuration Manager",
-      "summary": "The captured documentation changed in “Set up and upgrade; Client authentication and registration”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Configuration Manager",
-      "area": "Core",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "## Client management\n### Clients aren't able download content from CMG when branch cache is enabled\n*Applies to: version 2403*\nAfter Branch Cache is enabled on primary sites, clients are unable to download apps and packages from the cloud management gateway (CMG). They typically manage to download only 20-30% of the content before the process gets stuck. In some cases, after downloading certain blocks of packages from the CMG, clients look for Branch Cache to retrieve the remaining content. However, none of the clients are able to download the complete content from the CMG, which prevents others from using Branch Cache to access it. The **CTM.log** on the client includes entries similar to the following:\n```log\n(CTM.log - CTMJob({63B4C4CE-2DC4-4062-93C7-E5019B3B6CE1}): CCTMJob::Start - State=DownloadingContentFromPeers)\nCTM.log _- CTMJob({D21758B0-D895-474E-9695-1023A25A1770}): CCTMJob::_PerformDownloadWithOutBranchCache - Download failure using branchcache, fallback to regular download\nTo work around this issue, disable branch cache.\n> [!NOTE]\n>\n> Clients are able to download content from the on-premises distribution point when Branch Cache is enabled.\n## Endpoint Protection\n### Security configurations removed from Intune\n*Applies to: version 2309 with KB25858444 and later*\nMicrosoft Defender security configurations are no longer managed with Microsoft Intune after updating to Configuration Manager version 2403, or installing the [Update Rollup for 2309](../../../../hotfix/2309/25858444.md).\nThe symptom is seen as a drop in the Microsoft Security Score values when viewed in Intune. This issue happens because security policy configuration data is incorrectly removed from clients after Configuration Manager clients are upgraded.\n\nAn updated version of the Microsoft Secur\n[Excerpt shortened — open the full change for the rest.]",
-      "after": "## Set up and upgrade\n### ODBC driver version 18.7.1.1 can block site configuration before updating to 2609\n*Applies to: upgrades to version 2609*\nMicrosoft ODBC Driver for SQL Server version [18.7.1.1](https://learn.microsoft.com/en-us/sql/connect/odbc/windows/release-notes-odbc-sql-server-windows#187) has a known issue with Configuration Manager version 2603 and earlier that can block site configuration.\nTo avoid this issue, don't install ODBC driver version 18.7.1.1 before updating Configuration Manager. Use ODBC driver version [18.6.2.1](https://learn.microsoft.com/en-us/sql/connect/odbc/windows/release-notes-odbc-sql-server-windows#186), the validated version shipped with Configuration Manager 2609, for the update. Complete the Configuration Manager update to version 2609 before you install ODBC driver version 18.7.1.1.\n\nFor more information, see [ODBC driver for SQL Server](list-of-prerequisite-checks.md#odbc-driver-for-sql-server).\n\n### Configuration Manager performance counters are missing on Windows Server 2025\n\n*Applies to: primary site servers and management points running Windows Server 2025*\n\nOn Windows Server 2025, Configuration Manager performance counter registration can fail, leaving the counters unavailable in Performance Monitor. This issue can occur after a clean installation of Windows Server 2025 or an in-place upgrade from Windows Server 2022.\n\n**Perfsetup.log** records errors similar to the following:\n\n```text\nError: InstallSMSObjectAndCounterKeySettingsIntoRegistry() could not get the \"HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Services\\SMS_SOFTWARE_INVENTORY_PROCESSOR\\Performance\" registry key; error = 6 (0x6).\nPerfsetup can also exit with code `1000`. The affected component name in the registry path can vary.\nTo resolve this issue, install th\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/core/servers/deploy/install/release-notes.md",
-          "title": "Release notes for Configuration Manager",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/193e789ca8d7a1410dca73a95804e0afc148b9ee/intune/configmgr/core/servers/deploy/install/release-notes.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/e12fbbe1255ac71101ad11f7f7de8f403c0be9b6/intune/configmgr/core/servers/deploy/install/release-notes.md"
-        }
-      ],
-      "lines_added": 70,
-      "lines_removed": 137,
-      "metadata_changes": [
-        {
-          "field": "cmproducts",
-          "label": "Product classification",
-          "before": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
-          ],
-          "after": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/57eae307-c3a1-4cac-b645-1a899934bac8"
-          ],
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2026-09-22T00:00:00Z",
-          "after": "2026-11-11T00:00:00Z",
-          "first_captured": false
-        },
-        {
-          "field": "spproducts",
-          "label": "Service product classification",
-          "before": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c"
-          ],
-          "after": [
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/ee561821-1ac7-45a8-9409-6ba5eb7a5b97"
-          ],
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "e12fbbe1255a-1827b92788e7",
-      "observed_at": "2026-11-12T02:36:53Z",
-      "observed_date": "2026-11-12",
-      "commit_sha": "e12fbbe1255ac71101ad11f7f7de8f403c0be9b6",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/e12fbbe1255ac71101ad11f7f7de8f403c0be9b6",
-      "title": "Update for Microsoft Endpoint Configuration Manager version 2111",
-      "summary": "The captured documentation changed in “Issues that are fixed”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Configuration Manager",
-      "area": "Hotfix",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "- The following issue described in the 2111 release notes is resolved.\n  [Unable to open console because extension installation loops](../../core/servers/deploy/install/release-notes.md#unable-to-open-console-because-extension-installation-loops)",
-      "after": "- **Unable to open the console because extension installation loops**\n  In certain circumstances, you're unable to open the console due to an extension installation loop. This issue occurs when two or more versions of a single extension are marked as [required for installation](../../core/servers/manage/admin-console-extensions.md#require-installation-of-a-console-extension). This issue can occur for extensions imported through the wizard, from a PowerShell script, or through Community hub. To prevent the issue, use the **Make optional** setting before importing a new version of the extension.\n\n  When this issue occurs, it initially appears as a normal console extension installation. After the extension finishes installing, you select **Close** to restart the Configuration Manager console. When the console restarts, you're prompted to install the console extension again. The extension installation continues to loop, and the Configuration Manager console doesn't fully open.\n\n  To prevent and work around this issue in previous versions of Configuration Manager, run the following SQL script on your CAS database and all your primary site databases:\n\n  ```sql\n  ALTER VIEW vSMS_ConsoleExtensionMetadata\n  AS\n      WITH m AS(\n         SELECT *,\n             RN = ROW_NUMBER()OVER(PARTITION BY ID ORDER BY Version DESC)\n         FROM ConsoleExtensionMetadata\n      )\n      SELECT\n          m.ID,\n          m.Name,\n          m.Description,\n          m.Author,\n          m.Version,\n          m.IsEnabled,\n          m.IsApproved,\n          m.CreatedTime,\n          m.CreatedBy,\n          m.UpdateTime,\n          m.IsTombstoned,\n          m.IsRequired,\n          m.IsSigned,\n          m.IsUnsignedAllowed,\n          CASE m.IsRequired\n              WHEN 0 THEN ''\n              ELSE\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/configmgr/hotfix/2111/12709700.md",
-          "title": "Update for Microsoft Endpoint Configuration Manager version 2111",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2111/12709700",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/193e789ca8d7a1410dca73a95804e0afc148b9ee/intune/configmgr/hotfix/2111/12709700.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/e12fbbe1255ac71101ad11f7f7de8f403c0be9b6/intune/configmgr/hotfix/2111/12709700.md"
-        }
-      ],
-      "lines_added": 45,
-      "lines_removed": 3
     }
   ]
 }
