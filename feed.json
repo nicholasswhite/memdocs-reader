@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T02:36:44.116198Z",
-  "latest_commit_at": "2026-12-05T02:36:07Z",
+  "generated_at": "2026-12-07T20:32:47.550518Z",
+  "latest_commit_at": "2026-12-07T20:32:08Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,72 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11116,
+  "total_updates": 11118,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "aedb333a0e29-d653d9a357ae",
+      "observed_at": "2026-12-07T20:32:08Z",
+      "observed_date": "2026-12-07",
+      "commit_sha": "aedb333a0e2974c8a9ed1fd1155232f7d254220e",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/aedb333a0e2974c8a9ed1fd1155232f7d254220e",
+      "title": "Overview of Microsoft Cloud PKI for Microsoft Intune",
+      "summary": "The captured documentation changed in “Known issues and limitations”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Cloud Pki",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- A [data residency option](../privacy/data-handling/data-storage-processing.md#data-residency-option) is currently not available to customers using Cloud PKI.",
+      "after": "- Additional considerations apply for existing Cloud PKI customers who want to take part in the [data residency option](../privacy/data-handling/data-storage-processing.md#data-residency-option). These considerations don't apply to customers whose tenant is already in a local geography.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/cloud-pki/index.md",
+          "title": "Overview of Microsoft Cloud PKI for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/cloud-pki/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b0734a64f824800e6b8370141c61b4ca1edb73b2/intune/cloud-pki/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/aedb333a0e2974c8a9ed1fd1155232f7d254220e/intune/cloud-pki/index.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
+    {
+      "id": "aedb333a0e29-1b095ce07f09",
+      "observed_at": "2026-12-07T20:32:08Z",
+      "observed_date": "2026-12-07",
+      "commit_sha": "aedb333a0e2974c8a9ed1fd1155232f7d254220e",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/aedb333a0e2974c8a9ed1fd1155232f7d254220e",
+      "title": "What's new in Microsoft Intune",
+      "summary": "The captured documentation changed in “Week of November 16, 2026 (Service release 2611)”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "#### Configure evaluation frequency for custom compliance scripts on Windows and macOS\nMicrosoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.\n- macOS",
+      "after": "#### Configure evaluation frequency for custom compliance scripts on Windows\nMicrosoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/index.md",
+          "title": "What's new in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b0734a64f824800e6b8370141c61b4ca1edb73b2/intune/whats-new/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/aedb333a0e2974c8a9ed1fd1155232f7d254220e/intune/whats-new/index.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 3
+    },
     {
       "id": "b0734a64f824-e17dc8a26c44",
       "observed_at": "2026-12-05T02:36:07Z",
@@ -28371,90 +28432,6 @@
         }
       ],
       "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-3f3ad8a614e9",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Manage macOS ADE devices and tokens",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/manage-devices-tokens-macos.md",
-          "title": "Manage macOS ADE devices and tokens",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/manage-devices-tokens-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/manage-devices-tokens-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/manage-devices-tokens-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "beflamm",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "93b34c561688-72af3707608b",
-      "observed_at": "2026-11-12T20:34:11Z",
-      "observed_date": "2026-11-12",
-      "commit_sha": "93b34c561688a0a071d473992fc161aefdbdc39b",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/93b34c561688a0a071d473992fc161aefdbdc39b",
-      "title": "Device scopes",
-      "summary": "The captured documentation changed in “Before you begin”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Advanced Analytics",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "> >  Only the user who created the custom device scopes or a Global Administrator can delete the custom device scopes.",
-      "after": "> >  Only the user who created the custom device scopes or a user with Global Administrator or Intune Administrator Entra roles can delete the custom device scopes.",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/advanced-analytics/device-scopes.md",
-          "title": "Device scopes",
-          "url": "https://learn.microsoft.com/en-us/intune/advanced-analytics/device-scopes",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/b1ac3710260f39743c4afc3ce4c47ef0f934cc15/intune/advanced-analytics/device-scopes.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/advanced-analytics/device-scopes.md"
-        }
-      ],
-      "lines_added": 1,
-      "lines_removed": 1
     }
   ]
 }
