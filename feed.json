@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:37:05.088893Z",
-  "latest_commit_at": "2026-12-08T02:36:27Z",
+  "generated_at": "2026-12-08T14:34:11.298345Z",
+  "latest_commit_at": "2026-12-08T14:33:21Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,240 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11119,
+  "total_updates": 11124,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "291597db5e71-897e0317e359",
+      "observed_at": "2026-12-08T14:33:21Z",
+      "observed_date": "2026-12-08",
+      "commit_sha": "291597db5e71725b1c3b5e850574febbd62b43d0",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/291597db5e71725b1c3b5e850574febbd62b43d0",
+      "title": "Set up just-in-time registration in Microsoft Intune",
+      "summary": "The captured documentation changed in “Best practices for SSO configuration; Set up JIT registration”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Set up *just-in-time (JIT) registration* in Microsoft Intune to enable device users to initiate and complete device enrollment from a work or school app. The Intune Company Portal isn't required when using JIT registration. Instead, JIT registration utilizes the Apple single sign-on (SSO) extension to complete Microsoft Entra registration and compliance checks. Registration and compliance checks can be fully integrated in a designated Microsoft or non-Microsoft app that's configured with the Apple single sign-on (SSO) app extension. The extension reduces authentication prompts during the device user's session and establishes SSO across the whole device.\nJIT compliance remediation, the feature that initiates compliance checks, is enabled automatically on devices utilizing JIT registration and targeted with compliance policies. Compliance remediation happens in an embedded flow within the app users are registering. They can see their compliance status and take actionable steps to remediate the issues as they complete JIT registration. If their device is noncompliant, for example, the Company Portal website opens in the app and shows them the reason for noncompliance.\n- The user's first sign-in after they reach the home screen has to happen in a work or school app that's configured with the SSO extension. Otherwise, Microsoft Entra registration and compliance checks can't be completed. We recommend that you point employees to the Microsoft Teams app. The app is integrated with the latest identity libraries and provides the most streamlined experience from the user's home screen.\n- The SSO extension automatically applies to all Microsoft apps, so to avoid authentication problems, don't add the bundle IDs for your Microsoft apps to your policy. You only need to add non-Micro\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Set up *just-in-time (JIT) registration* in Microsoft Intune to enable device users to initiate and complete device enrollment from a work or school app. You don't need the Intune Company Portal when you use JIT registration. Instead, JIT registration uses the Apple single sign-on (SSO) extension to complete Microsoft Entra registration and compliance checks.\nYou can fully integrate registration and compliance checks in a designated Microsoft or non-Microsoft app that you configure with the Apple single sign-on (SSO) app extension. The extension reduces authentication prompts during the device user's session and establishes SSO across the whole device.\n\nJIT compliance remediation, the feature that initiates compliance checks, is enabled automatically on devices that use JIT registration and are targeted with compliance policies. Compliance remediation happens in an embedded flow within the app users are registering. They can see their compliance status and take actionable steps to remediate the issues as they complete JIT registration. If their device is noncompliant, for example, the Company Portal website opens in the app and shows them the reason for noncompliance.\n- The user must sign in for the first time after they reach the home screen in a work or school app that you configure with the SSO extension. Otherwise, the user can't complete Microsoft Entra registration and compliance checks. We recommend that you point employees to the Microsoft Teams app. The app is integrated with the latest identity libraries and provides the most streamlined experience from the user's home screen.\n- The SSO extension automatically applies to all Microsoft apps. To avoid authentication problems, don't add the bundle IDs for your Microsoft apps to your policy. Add only non-Microsoft\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/setup-just-in-time-registration.md",
+          "title": "Set up just-in-time registration in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-just-in-time-registration",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f8d5d353d976374e57b63df834aa51c31d76151/intune/device-enrollment/apple/setup-just-in-time-registration.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-enrollment/apple/setup-just-in-time-registration.md"
+        }
+      ],
+      "lines_added": 16,
+      "lines_removed": 13,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Set up JIT registration in Intune for devices enrolling via a supported Apple device enrollment or user enrollment method.",
+          "after": "Set up JIT registration in Intune for devices enrolling by using a supported Apple device enrollment or user enrollment method.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-07-22T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "291597db5e71-1b2917744b08",
+      "observed_at": "2026-12-08T14:33:21Z",
+      "observed_date": "2026-12-08",
+      "commit_sha": "291597db5e71725b1c3b5e850574febbd62b43d0",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/291597db5e71725b1c3b5e850574febbd62b43d0",
+      "title": "Set up web based device enrollment for iOS",
+      "summary": "The captured documentation changed in “Prerequisites; Step 1: Set up just in time registration”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Set up web-based device enrollment in Microsoft Intune for iOS/iPadOS personal devices. This is one of two *Apple device enrollment* methods supported in Microsoft Intune, with the other being [device enrollment with the Company Portal app](personal-device-options-ios.md#app-or-web-based-enrollment). Both methods give you access to a limited but appropriate set of device management settings and actions for bring-your-own-device (BYOD) scenarios, so you can protect work data without affecting the device user's personal data or apps.\nWeb-based device enrollment provides a faster and more user-friendly enrollment experience. The Company Portal app isn't required because employees and students do everything in Safari and in their device settings. Additionally, web-based device enrollment works with JIT registration. When it's enabled, Intune uses JIT registration with the Microsoft Authenticator app for registration of the device and single sign-on (SSO) to reduce the number of times users have to sign in during enrollment and when accessing work apps.\nThis article describes how to set up web based device enrollment in Microsoft Intune. You will:\n> If you assign a web-based enrollment profile to device users running iOS/iPadOS 14.9 or earlier, Microsoft Intune will automatically enroll them via app-based device enrollment. App-based device enrollment requires the Company Portal app for iOS/iPadOS.\nCreate a device configuration, single sign-on app extension policy to enable just-in-time (JIT) registration. For steps, see [Set up JIT registration in Intune](setup-just-in-time-registration.md). Return to this article when you're done so you can continue to the next step.\nCreate an enrollment profile for devices enrolling via web-based device enrollment. The enrollment profile\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Set up web-based device enrollment in Microsoft Intune for iOS/iPadOS personal devices. This method is one of two *Apple device enrollment* methods supported in Microsoft Intune. The other method is [device enrollment with the Company Portal app](personal-device-options-ios.md#app-or-web-based-enrollment). Both methods give you access to a limited but appropriate set of device management settings and actions for *bring-your-own-device* (BYOD) scenarios. By using these methods, you can protect work data without affecting the device user's personal data or apps.\nWeb-based device enrollment provides a faster and more user-friendly enrollment experience. The Company Portal app isn't required because employees and students do everything in Safari and in their device settings. Web-based device enrollment also works with JIT registration. When you enable it, Intune uses *just-in-time* (JIT) registration with the Microsoft Authenticator app for registration of the device and single sign-on (SSO) to reduce the number of times users sign in during enrollment and when accessing work apps.\nThis article describes how to set up web based device enrollment in Microsoft Intune.\n> If you assign a web-based enrollment profile to device users running iOS/iPadOS 14.9 or earlier, Microsoft Intune automatically enrolls them by using app-based device enrollment. App-based device enrollment requires the Company Portal app for iOS/iPadOS.\nCreate a device configuration, single sign-on app extension policy to enable just-in-time registration. For steps, see [Set up JIT registration in Intune](setup-just-in-time-registration.md). Return to this article when you're done so you can continue to the next step.\nCreate an enrollment profile for devices enrolling by using web-based device enrollment. The\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/setup-web-based-ios.md",
+          "title": "Set up web based device enrollment for iOS",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-web-based-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f8d5d353d976374e57b63df834aa51c31d76151/intune/device-enrollment/apple/setup-web-based-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-enrollment/apple/setup-web-based-ios.md"
+        }
+      ],
+      "lines_added": 19,
+      "lines_removed": 16,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Set up web-based device enrollment to manage user-owned iOS/iPadOS devices in Microsoft Intune.",
+          "after": "Web-based device enrollment simplifies BYOD for iOS/iPadOS in Microsoft Intune. Configure JIT registration, create an enrollment profile, and onboard users.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-09-23T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "291597db5e71-81db3e62f37b",
+      "observed_at": "2026-12-08T14:33:21Z",
+      "observed_date": "2026-12-08",
+      "commit_sha": "291597db5e71725b1c3b5e850574febbd62b43d0",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/291597db5e71725b1c3b5e850574febbd62b43d0",
+      "title": "Set up Shared iPad",
+      "summary": "The captured documentation changed in “Configure Shared iPad; Configure settings for Shared iPads”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Provisioning a device as a Shared iPad sets it up so that it can be shared among more than one employee or student. iPads enrolled in Intune using automated device enrollment, and without user affinity, can be provisioned as shared iPads.\nShared iPad creates a pre-defined number of *user partitions* on the device. User partitions ensure that each user's apps, data, and preferences are stored separately on the iPad. If you allow it, these partitions can be backed up to iCloud for seamless transition across other shared iPads in your organization.\nWhen you federate your organization's Microsoft Entra instance in Apple Business or School Manager, a device user can sign in on a Shared iPad using their Microsoft Entra username and password. This automatically creates a Managed Apple ID for the user that matches their Microsoft Entra username when they sign in on a Shared iPad for the first time. In addition, at first sign-in on a Shared iPad, the user sets up an alphanumeric passcode for their user partition and the apps assigned to the device are installed to the user partition. The next time the user accesses a Shared iPad, they only need to provide their Managed Apple ID (same as their Microsoft Entra username) and the alphanumeric passcode.\n> Shared iPad is supported on supervised iPads running iPadOS 13.3 and later. A device wipe will be required if an enrollment policy enabled with Shared iPad is sent to a device that doesn't support Shared iPad. Shared iPad isn't supported on iPhones, or iPads running iOS/iPadOS version 13.3 and earlier.\n4. Select **Save** when you're done configuring the rest of your profile.\nWhen creating the device configuration profile for Shared iPads, keep in mind that:\n- User-assigned policies apply to a shared iPad when the user signs in using\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Provisioning a device as a Shared iPad sets it up so that it can be shared among more than one employee or student. You can provision iPads enrolled in Intune by using automated device enrollment, and without user affinity, as shared iPads.\nShared iPad creates a predefined number of *user partitions* on the device. User partitions ensure that each user's apps, data, and preferences are stored separately on the iPad. If you allow it, these partitions can be backed up to iCloud for seamless transition across other shared iPads in your organization.\nWhen you federate your organization's Microsoft Entra instance in Apple Business or School Manager, a device user can sign in on a Shared iPad by using their Microsoft Entra username and password. This action automatically creates a Managed Apple ID for the user that matches their Microsoft Entra username when they sign in on a Shared iPad for the first time. In addition, at first sign-in on a Shared iPad, the user sets up an alphanumeric passcode for their user partition and the apps assigned to the device are installed to the user partition. The next time the user accesses a Shared iPad, they only need to provide their Managed Apple ID, which is same as their Microsoft Entra username, and the alphanumeric passcode.\n> Shared iPad is supported on supervised iPads running iPadOS 13.3 and later. A device wipe is required if an enrollment policy enabled with Shared iPad is sent to a device that doesn't support Shared iPad. Shared iPad isn't supported on iPhones, or iPads running iOS/iPadOS version 13.3 and earlier.\n\n\n4. When you finish configuring the rest of your profile, select **Save**.\n\n\n\nWhen you create the device configuration profile for Shared iPads, keep in mind that:\n- User-assigned policies apply to a shared iPad when t\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/shared-ipad.md",
+          "title": "Set up Shared iPad",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-ipad",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f8d5d353d976374e57b63df834aa51c31d76151/intune/device-enrollment/apple/shared-ipad.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-enrollment/apple/shared-ipad.md"
+        }
+      ],
+      "lines_added": 32,
+      "lines_removed": 26,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn about Shared iPad devices.",
+          "after": "Shared iPad setup in Microsoft Intune gives multiple users separate partitions on one device. Learn how to configure enrollment, settings, and apps.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-01-23T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "291597db5e71-905e52f82788",
+      "observed_at": "2026-12-08T14:33:21Z",
+      "observed_date": "2026-12-08",
+      "commit_sha": "291597db5e71725b1c3b5e850574febbd62b43d0",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/291597db5e71725b1c3b5e850574febbd62b43d0",
+      "title": "Require multifactor authentication for Intune device enrollments",
+      "summary": "The captured documentation changed in “Configure Intune to require multifactor authentication at device enrollment”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "You can use Intune together with Microsoft Entra Conditional Access policies to require multifactor authentication (MFA) during device enrollment. If you require MFA, employees and students wanting to enroll devices must first authenticate with a second device and two forms of credentials. MFA requires them to authenticate using two or more of these verification methods:\nIf a device isn't compliant, the device user is prompted to make the device compliant before enrolling in Microsoft Intune.\n7. Select the next category, **Target resources**. In this step, you select the resources that the policy applies to. In this case, we want the policy to apply to events where users or groups try to access the Microsoft Intune Enrollment app.\n   4. Under **Select**, choose **None**. A list of resources open.\n   For Apple automated device enrollments using Setup Assistant with modern authentication, you have two options to choose from. The following table describes the difference between the *Microsoft Intune* option and *Microsoft Intune Enrollment* option.\n   | Cloud app | MFA prompt location | Automated Device Enrollment notes |\n   | --- | --- | --- |\n   | **Microsoft Intune** | Setup Assistant, Company Portal app | With this option, MFA is required during enrollment and each time the user signs into the Company Portal app or website. The MFA prompts appear on the Company Portal sign-in page. |\n   | **Microsoft Intune Enrollment** | Setup Assistant | With this option, MFA is required during device enrollment and appears as a one-time MFA prompt on the Company Portal sign-in page. |\n   > [!NOTE]\n   >\n   > The Microsoft Intune Enrollment cloud app isn't created automatically for new tenants. To add the app for new tenants, a Microsoft Entra administrator must create a service princ\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Use Intune with Microsoft Entra Conditional Access policies to require multifactor authentication (MFA) during device enrollment. If you require MFA, employees and students who want to enroll devices must authenticate by using a second device and two forms of credentials. MFA requires them to use two or more of these verification methods:\nAfter enrollment and compliance evaluation, if a device isn't compliant, direct the device user to resolve compliance issues before accessing resources protected by a Conditional Access policy that requires device compliance.\n7. Select the next category, **Target resources**. In this step, you select the resources that the policy applies to. In this case, you want the policy to apply to events where users or groups try to access the Microsoft Intune Enrollment app.\n   4. Under **Select**, choose **None**. A list of resources opens.\n      For Apple automated device enrollments by using Setup Assistant with modern authentication, you have two options to choose from. The following table describes the difference between the *Microsoft Intune* option and *Microsoft Intune Enrollment* option.\n      | Cloud app | MFA prompt location | Automated Device Enrollment notes |\n      | --- | --- | --- |\n      | **Microsoft Intune** | Setup Assistant, Company Portal app | By using this option, MFA is required during enrollment and each time the user signs into the Company Portal app or website. The MFA prompts appear on the Company Portal sign-in page. |\n      | **Microsoft Intune Enrollment** | Setup Assistant | By using this option, MFA is required during device enrollment and appears as a one-time MFA prompt on the Company Portal sign-in page. |\n      > [!NOTE]\n      >\n      > The Microsoft Intune Enrollment cloud app isn't created automatically fo\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/configure-multifactor-authentication.md",
+          "title": "Require multifactor authentication for Intune device enrollments",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/configure-multifactor-authentication",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f8d5d353d976374e57b63df834aa51c31d76151/intune/device-enrollment/configure-multifactor-authentication.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-enrollment/configure-multifactor-authentication.md"
+        }
+      ],
+      "lines_added": 18,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "How to require multifactor authentication in Microsoft Entra ID for Intune device enrollment.",
+          "after": "Intune device enrollment MFA helps verify user identity before devices join your network. Set up a Conditional Access policy in the Intune admin center.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-12-11T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "291597db5e71-4d41543451fc",
+      "observed_at": "2026-12-08T14:33:21Z",
+      "observed_date": "2026-12-08",
+      "commit_sha": "291597db5e71725b1c3b5e850574febbd62b43d0",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/291597db5e71725b1c3b5e850574febbd62b43d0",
+      "title": "Understand Intune and Microsoft Entra device limit restrictions",
+      "summary": "The captured documentation changed in “Intune device limit restrictions; Microsoft Entra device limit”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "There are two ways to limit the number of devices an employee or student can use for work or school. You can:\nIntune device limit restrictions don't apply to devices enrolled via:\n- Automatic enrollment initiated by user through desktop (for example, when they [connect a work or school account in the Windows Settings app](https://support.microsoft.com/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32))\nDevices enrolled via these methods are enrolled automatically or by an Intune admin, not by an employee or student, and are considered shared devices. Instead, you can apply the Microsoft Entra limit, where supported.\nThe limit applies to devices that are Microsoft Entra joined or Microsoft Entra registered, with some exceptions. It isn't applicable to Microsoft Entra hybrid joined devices, and devices enrolled via:\nFor more information about configuring these setting in Microsoft Entra ID, see [Configure device settings](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal).\n**Outcome:** You can enroll up to 3 devices, because the Microsoft Entra ID limits users to a maximum of 3 devices. If you try to enroll more than three devices in Intune, enrollment fails because the fourth device is blocked from registering in Microsoft Entra ID.\n**Outcome:** You can successfully register and enroll two devices. Intune enrollment will be blocked for any additional devices. The Microsoft Entra limit only applies to Apple automated device enrollment when devices are configured with user affinity.\n## Next steps\n- [Create a device limit restriction in Azure.](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal#configure-device-settings)\n- [Learn more about registration and\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "You can limit the number of devices an employee or student uses for work or school in two ways. You can:\nIntune device limit restrictions don't apply to devices enrolled by using:\n- Automatic enrollment initiated by user through desktop, for example, when they [connect a work or school account in the Windows Settings app](https://support.microsoft.com/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32)\nDevices enrolled by using these methods are enrolled automatically or by an Intune admin, not by an employee or student, and are considered shared devices. Instead, you can apply the Microsoft Entra limit, where supported.\nThe limit applies to devices that are Microsoft Entra joined or Microsoft Entra registered, with some exceptions. It doesn't apply to Microsoft Entra hybrid joined devices, and devices enrolled by using:\nFor more information about configuring these settings in Microsoft Entra ID, see [Configure device settings](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal).\n**Outcome:** You can enroll up to three devices, because Microsoft Entra ID limits users to a maximum of three devices. If you try to enroll more than three devices in Intune, enrollment fails because the fourth device is blocked from registering in Microsoft Entra ID.\n**Outcome:** You can successfully register and enroll two devices. Intune enrollment is blocked for any additional devices. The Microsoft Entra limit only applies to Apple automated device enrollment when devices are configured with user affinity.\n## Related content\n- [Create a device limit restriction in Azure](https://learn.microsoft.com/en-us/azure/active-directory/devices/device-management-azure-portal#configure-device-settings)\n- [Learn more about registr\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/limits-intune-entra.md",
+          "title": "Understand Intune and Microsoft Entra device limit restrictions",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/limits-intune-entra",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f8d5d353d976374e57b63df834aa51c31d76151/intune/device-enrollment/limits-intune-entra.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-enrollment/limits-intune-entra.md"
+        }
+      ],
+      "lines_added": 12,
+      "lines_removed": 12,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-10-14T00:00:00Z",
+          "after": "2026-11-20T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "1f8d5d353d97-4d847991b28b",
       "observed_at": "2026-12-08T02:36:27Z",
@@ -28216,267 +28445,6 @@
           "field": "ms.reviewer",
           "label": "ms.reviewer",
           "before": "wicale",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-03e0e6724921",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Device staging overview",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/android/device-staging.md",
-          "title": "Device staging overview",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/android/device-staging",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/android/device-staging.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/android/device-staging.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "grwilson",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-c2b4df7fe6e1",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Backup and restore scenarios for iOS/iPadOS",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/backup-restore-ios.md",
-          "title": "Backup and restore scenarios for iOS/iPadOS",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/backup-restore-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/backup-restore-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/backup-restore-ios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-08df6aa122d9",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Turn on iOS/iPadOS supervised mode",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/enable-supervised-mode.md",
-          "title": "Turn on iOS/iPadOS supervised mode",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/enable-supervised-mode",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/enable-supervised-mode.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/enable-supervised-mode.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0ab2bfacade4",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Enrollment guide: Enroll Apple mobile devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/guide-ios-ipados.md",
-          "title": "Enrollment guide: Enroll Apple mobile devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-ios-ipados",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/guide-ios-ipados.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/guide-ios-ipados.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "auherrin, dregan, annovich",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0b512c04efc7",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Enrollment guide: Enroll macOS devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/guide-macos.md",
-          "title": "Enrollment guide: Enroll macOS devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/guide-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/guide-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/guide-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "auherrin, dregan, annovich",
           "after": null,
           "first_captured": false
         }
