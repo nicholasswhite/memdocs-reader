@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:32:47.550518Z",
-  "latest_commit_at": "2026-12-07T20:32:08Z",
+  "generated_at": "2026-12-08T02:37:05.088893Z",
+  "latest_commit_at": "2026-12-08T02:36:27Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,107 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11118,
+  "total_updates": 11119,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "1f8d5d353d97-4d847991b28b",
+      "observed_at": "2026-12-08T02:36:27Z",
+      "observed_date": "2026-12-08",
+      "commit_sha": "1f8d5d353d976374e57b63df834aa51c31d76151",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/1f8d5d353d976374e57b63df834aa51c31d76151",
+      "title": "Microsoft Intune account moves overview",
+      "summary": "The captured documentation changed in “After the move”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "| Microsoft Cloud PKI | Your CA's private key is locked inside secure hardware in the geography the certificate was created, and it's built so nobody, not even Microsoft, can take it out. To change geography, customers need to set up a new CA there and reissue certificates. Already issued certificates will remain in the original geography and continue to work. |",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/fundamentals/account-moves.md",
+          "title": "Microsoft Intune account moves overview",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/account-moves",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/aedb333a0e2974c8a9ed1fd1155232f7d254220e/intune/fundamentals/account-moves.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f8d5d353d976374e57b63df834aa51c31d76151/intune/fundamentals/account-moves.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "| All devices list and troubleshooting data | It can take up to 72 hours after downtime ends for enrolled devices to appear in the All devices list. Troubleshooting data can also take up to 72 hours to fully repopulate. |"
+              },
+              {
+                "kind": "context",
+                "text": "| Windows Autopilot for hybrid Microsoft Entra joined devices | After the maintenance window is complete, reinstall the Intune Connector for Active Directory if you use Windows Autopilot enrollment for hybrid Microsoft Entra joined devices. |"
+              },
+              {
+                "kind": "context",
+                "text": "| Windows feature updates | If a Windows feature update deployment runs during the migration window, incoming reporting and monitoring data can be lost during that time. Avoid active Windows feature update deployments during an account move. |"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Impact summary"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "| All devices list and troubleshooting data | It can take up to 72 hours after downtime ends for enrolled devices to appear in the All devices list. Troubleshooting data can also take up to 72 hours to fully repopulate. |"
+              },
+              {
+                "kind": "context",
+                "text": "| Windows Autopilot for hybrid Microsoft Entra joined devices | After the maintenance window is complete, reinstall the Intune Connector for Active Directory if you use Windows Autopilot enrollment for hybrid Microsoft Entra joined devices. |"
+              },
+              {
+                "kind": "context",
+                "text": "| Windows feature updates | If a Windows feature update deployment runs during the migration window, incoming reporting and monitoring data can be lost during that time. Avoid active Windows feature update deployments during an account move. |"
+              },
+              {
+                "kind": "added",
+                "text": "| Microsoft Cloud PKI | Your CA's private key is locked inside secure hardware in the geography the certificate was created, and it's built so nobody, not even Microsoft, can take it out. To change geography, customers need to set up a new CA there and reissue certificates. Already issued certificates will remain in the original geography and continue to work. |"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Impact summary"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
     {
       "id": "aedb333a0e29-d653d9a357ae",
       "observed_at": "2026-12-07T20:32:08Z",
@@ -28382,52 +28478,6 @@
           "label": "ms.reviewer",
           "before": "auherrin, dregan, annovich",
           "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-4015e7baba0a",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Manage Apple mobile devices and tokens for automated device enrollment",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Enrollment",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-enrollment/apple/manage-devices-tokens-apple.md",
-          "title": "Manage Apple mobile devices and tokens for automated device enrollment",
-          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/manage-devices-tokens-apple",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-enrollment/apple/manage-devices-tokens-apple.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-enrollment/apple/manage-devices-tokens-apple.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
           "first_captured": false
         }
       ],
