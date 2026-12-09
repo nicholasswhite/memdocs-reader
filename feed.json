@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T02:36:54.962834Z",
-  "latest_commit_at": "2026-12-09T02:36:17Z",
+  "generated_at": "2026-12-09T20:35:15.893020Z",
+  "latest_commit_at": "2026-12-09T20:34:25Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,147 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11146,
+  "total_updates": 11147,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "1f741ec67d37-afc489386ba4",
+      "observed_at": "2026-12-09T20:34:25Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "1f741ec67d37f8dd86bd2272e49d83ab86461935",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/1f741ec67d37f8dd86bd2272e49d83ab86461935",
+      "title": "Authentication methods for automated device enrollment in Intune",
+      "summary": "The captured documentation changed in “Retirement of Setup Assistant (legacy)”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n>\n> For new enrollments using migrated iOS/iPadOS profiles, Intune deploys Company Portal as a required app, even if **Install Company Portal** was set to **No** in the legacy profile. Devices that are already enrolled aren't affected.\n>\n> To install Company Portal without requiring users to sign in with an Apple ID, configure **Install Company Portal with VPP** to **Yes**. Otherwise, users must enter their Apple ID during Setup Assistant or when Intune attempts to install Company Portal. For more information, see [Automatically install Company Portal app](#automatically-install-company-portal-app).\n>\n> With just-in-time (JIT) registration, Company Portal isn't required for Microsoft Entra registration or compliance checks, but it's still deployed as a required app.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/ref-automated-authentication-methods.md",
+          "title": "Authentication methods for automated device enrollment in Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/ref-automated-authentication-methods",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-enrollment/apple/ref-automated-authentication-methods.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/1f741ec67d37f8dd86bd2272e49d83ab86461935/intune/device-enrollment/apple/ref-automated-authentication-methods.md"
+        }
+      ],
+      "lines_added": 9,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "- The Setup Assistant (legacy) option is no longer available when creating or editing ADE enrollment profiles."
+              },
+              {
+                "kind": "context",
+                "text": "- Devices that are already enrolled aren't affected and remain enrolled."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Review your iOS/iPadOS and macOS ADE enrollment profiles in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and test the **Setup Assistant with modern authentication** enrollment experience in your environment. No manual profile update is required for the automatic migration."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "For platform-specific setup instructions, see [Set up automated device enrollment for iOS/iPadOS](setup-automated-ios.md) and [Set up automated device enrollment for macOS](setup-automated-macos.md)."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "- The Setup Assistant (legacy) option is no longer available when creating or editing ADE enrollment profiles."
+              },
+              {
+                "kind": "context",
+                "text": "- Devices that are already enrolled aren't affected and remain enrolled."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> For new enrollments using migrated iOS/iPadOS profiles, Intune deploys Company Portal as a required app, even if **Install Company Portal** was set to **No** in the legacy profile. Devices that are already enrolled aren't affected."
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> To install Company Portal without requiring users to sign in with an Apple ID, configure **Install Company Portal with VPP** to **Yes**. Otherwise, users must enter their Apple ID during Setup Assistant or when Intune attempts to install Company Portal. For more information, see [Automatically install Company Portal app](#automatically-install-company-portal-app)."
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> With just-in-time (JIT) registration, Company Portal isn't required for Microsoft Entra registration or compliance checks, but it's still deployed as a required app."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Review your iOS/iPadOS and macOS ADE enrollment profiles in the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and test the **Setup Assistant with modern authentication** enrollment experience in your environment. No manual profile update is required for the automatic migration."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "For platform-specific setup instructions, see [Set up automated device enrollment for iOS/iPadOS](setup-automated-ios.md) and [Set up automated device enrollment for macOS](setup-automated-macos.md)."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-02T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "d8d9134d0eb5-e61457b7e941",
       "observed_at": "2026-12-09T02:36:17Z",
@@ -28620,52 +28756,6 @@
             "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/3661fb96-d414-4a4e-b7ad-9370637790dd",
             "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c"
           ],
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-3ad9295198a8",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Deploy resource access profiles in Configuration Manager",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Configuration Manager",
-      "area": "Protect",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/configmgr/protect/deploy-use/deploy-wifi-vpn-email-cert-profiles.md",
-          "title": "Deploy resource access profiles in Configuration Manager",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/deploy-wifi-vpn-email-cert-profiles",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/configmgr/protect/deploy-use/deploy-wifi-vpn-email-cert-profiles.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/configmgr/protect/deploy-use/deploy-wifi-vpn-email-cert-profiles.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
           "first_captured": false
         }
       ],
