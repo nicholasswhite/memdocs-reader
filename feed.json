@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T14:34:11.298345Z",
-  "latest_commit_at": "2026-12-08T14:33:21Z",
+  "generated_at": "2026-12-09T02:36:54.962834Z",
+  "latest_commit_at": "2026-12-09T02:36:17Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,1448 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11124,
+  "total_updates": 11146,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "d8d9134d0eb5-e61457b7e941",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Configure the desktop onboarding experience in Company Portal",
+      "summary": "This article was newly captured in the tracker. This does not establish when Microsoft first published it or released a feature.",
+      "kind": "new",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "# Configure the desktop onboarding experience in Company Portal\n\nThe desktop onboarding experience in Company Portal helps users complete setup after Windows Autopilot device preparation. After the user reaches the desktop, the Windows Company Portal app automatically opens to show required app installation progress and device compliance status. Users can begin working while the remaining setup continues.\n\nThe experience is available with both [user-driven](tutorial/user-driven/entra-join-workflow.md) and [automatic](tutorial/automatic/automatic-workflow.md) device preparation policies. To compare deployment modes, see [Windows Autopilot device preparation scenarios](tutorial/scenarios.md).\n\nUse the desktop onboarding experience in Company Portal to keep only essential apps in the out-of-box experience (OOBE) and give users visibility into the required apps that install after they reach the desktop.\n\n## Benefits\n\nThe desktop onboarding experience in Company Portal provides the following benefits:\n\n- **Get users working sooner.** Keep only essential apps and scripts in OOBE so users can reach the desktop and start working while the remaining setup continues in the background.\n- **Give users clear setup status.** Company Portal opens automatically after the initial sign-in to show required app installation progress and device compliance status.\n- **Help reduce setup-related support requests.** Visible installation progress and a completion message help users understand what is still being configured and when onboarding has finished.\n\n## How the desktop onboarding experience in Company Portal works\n\nThe desktop onboarding experience in Company Portal extends the Windows Autopilot device preparation experience. It doesn't replace the device preparation process or the app as\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/desktop-onboarding.md",
+          "title": "Configure the desktop onboarding experience in Company Portal",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/desktop-onboarding",
+          "old_url": null,
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/desktop-onboarding.md"
+        }
+      ],
+      "lines_added": 164,
+      "lines_removed": 0
+    },
+    {
+      "id": "d8d9134d0eb5-1c0bb275ba38",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Overview of Windows Autopilot device preparation",
+      "summary": "The captured documentation changed in “Process overview; Capabilities”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "For tutorials with detailed instructions on configuring Windows Autopilot device preparation, see [Windows Autopilot device preparation scenarios](tutorial/scenarios.md).",
+      "after": "- **Show remaining setup progress after desktop access** - Use the desktop onboarding experience in Company Portal to show required app installation progress and device compliance status.\n- Enable the desktop onboarding experience in Company Portal for user-driven and automatic deployments. For more information, see [Continue setup after desktop access](#continue-setup-with-the-desktop-onboarding-experience-in-company-portal).\n\n### Continue setup with the desktop onboarding experience in Company Portal\n\nThe desktop onboarding experience in Company Portal extends device preparation beyond OOBE for both [user-driven](tutorial/user-driven/entra-join-workflow.md) and [automatic](tutorial/automatic/automatic-workflow.md) policies. Keep Company Portal and other essential apps selected in the device preparation policy so that they install before the user reaches the desktop. Additional required apps can install afterward.\n\nWhen the desktop onboarding experience in Company Portal is enabled, the app automatically opens after the user's initial sign-in to show required app installation progress and device compliance status. The experience is non-blocking, so users can begin working while the remaining setup continues.\n\nThe experience indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.\n\nTo enable the experience, set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** in the device preparation policy's **Desktop onboarding settings**. Company Portal must be assigned as **Required** to the policy's device group, configured to install in the **System** context, and selected in the policy's **Apps** section.\n\nFor\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/overview.md",
+          "title": "Overview of Windows Autopilot device preparation",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/overview.md"
+        }
+      ],
+      "lines_added": 15,
+      "lines_removed": 1
+    },
+    {
+      "id": "d8d9134d0eb5-2c0f6d9207eb",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Windows Autopilot device preparation reporting and monitoring",
+      "summary": "The captured documentation changed in “Accessing reports and near real-time monitoring”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- **Status details** - Provides more information about the deployment status, including whether the Desktop onboarding page was displayed in Company Portal.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/reporting-monitoring.md",
+          "title": "Windows Autopilot device preparation reporting and monitoring",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/reporting-monitoring",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/reporting-monitoring.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/reporting-monitoring.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device name** - The name given to the device during the deployment. Selecting this item goes to the device details in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device ID** - The device ID of the device in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Microsoft Entra device ID** - The device ID of the device in Microsoft Entra ID."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Serial number** - The hardware serial number of the device."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device name** - The name given to the device during the deployment. Selecting this item goes to the device details in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**."
+              },
+              {
+                "kind": "added",
+                "text": "      - **Status details** - Provides more information about the deployment status, including whether the Desktop onboarding page was displayed in Company Portal."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device ID** - The device ID of the device in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Microsoft Entra device ID** - The device ID of the device in Microsoft Entra ID."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Serial number** - The hardware serial number of the device."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "d8d9134d0eb5-f64ed4b6360f",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Windows Autopilot device preparation troubleshooting FAQ",
+      "summary": "The captured article wording changed. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- question: Company Portal doesn't open after the initial sign-in.\n    answer: Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md).\n      Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the\n      policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements).\n  - question: Company Portal doesn't open automatically after a restart.\n    answer: This behavior is expected. Company Portal automatically launches only after the initial sign-in. Open Company\n      Portal manually to return to the onboarding page. Until onboarding completes, the onboarding page appears when Company\n      Portal is opened.\n  - question: A required app isn't shown in the desktop onboarding experience in Company Portal.\n    answer: Check that the app's type is [supported](desktop-onboarding.md#limitations), its assignment is **Required**, and\n      it was part of the initial onboarding app set. Line-of-business (LOB) apps aren't currently shown. Apps assigned as\n      **Available**, or assignments changed after the initial set was captured, aren't added to that set.\n  - question: The desktop onboarding experience in Company Portal doesn't reach its completion state.\n    answer: Check the device compliance status and whether any tracked required apps are still installing. Provisioning is\n      complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed**\n      or **Failed**. For more information, see [Onboarding completion](desktop-onboarding.md#onboarding-completion).\n  - question: An app installation fails during the desktop onboarding experience i\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/troubleshooting-faq.yml",
+          "title": "Windows Autopilot device preparation troubleshooting FAQ",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/troubleshooting-faq",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/troubleshooting-faq.yml",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/troubleshooting-faq.yml"
+        }
+      ],
+      "lines_added": 21,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "sections:"
+              },
+              {
+                "kind": "context",
+                "text": "- name: Windows Autopilot device preparation troubleshooting FAQ"
+              },
+              {
+                "kind": "context",
+                "text": "  questions:"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "  - question: Export device information fails with \"Export of device link information timed out. Please try again.\""
+              },
+              {
+                "kind": "context",
+                "text": "    answer: |-"
+              },
+              {
+                "kind": "context",
+                "text": "      When exporting device information for [Windows Autopilot device association](tutorial/user-driven/entra-join-device-association.md#export-device-information-from-oobe) during the out-of-box experience (OOBE), the export might fail with the following message:"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "sections:"
+              },
+              {
+                "kind": "context",
+                "text": "- name: Windows Autopilot device preparation troubleshooting FAQ"
+              },
+              {
+                "kind": "context",
+                "text": "  questions:"
+              },
+              {
+                "kind": "added",
+                "text": "  - question: Company Portal doesn't open after the initial sign-in."
+              },
+              {
+                "kind": "added",
+                "text": "    answer: Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md)."
+              },
+              {
+                "kind": "added",
+                "text": "      Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the"
+              },
+              {
+                "kind": "added",
+                "text": "      policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements)."
+              },
+              {
+                "kind": "added",
+                "text": "  - question: Company Portal doesn't open automatically after a restart."
+              },
+              {
+                "kind": "added",
+                "text": "    answer: This behavior is expected. Company Portal automatically launches only after the initial sign-in. Open Company"
+              },
+              {
+                "kind": "added",
+                "text": "      Portal manually to return to the onboarding page. Until onboarding completes, the onboarding page appears when Company"
+              },
+              {
+                "kind": "added",
+                "text": "      Portal is opened."
+              },
+              {
+                "kind": "added",
+                "text": "  - question: A required app isn't shown in the desktop onboarding experience in Company Portal."
+              },
+              {
+                "kind": "added",
+                "text": "    answer: Check that the app's type is [supported](desktop-onboarding.md#limitations), its assignment is **Required**, and"
+              },
+              {
+                "kind": "added",
+                "text": "      it was part of the initial onboarding app set. Line-of-business (LOB) apps aren't currently shown. Apps assigned as"
+              },
+              {
+                "kind": "added",
+                "text": "      **Available**, or assignments changed after the initial set was captured, aren't added to that set."
+              },
+              {
+                "kind": "added",
+                "text": "  - question: The desktop onboarding experience in Company Portal doesn't reach its completion state."
+              },
+              {
+                "kind": "added",
+                "text": "    answer: Check the device compliance status and whether any tracked required apps are still installing. Provisioning is"
+              },
+              {
+                "kind": "added",
+                "text": "      complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed**"
+              },
+              {
+                "kind": "added",
+                "text": "      or **Failed**. For more information, see [Onboarding completion](desktop-onboarding.md#onboarding-completion)."
+              },
+              {
+                "kind": "added",
+                "text": "  - question: An app installation fails during the desktop onboarding experience in Company Portal."
+              },
+              {
+                "kind": "added",
+                "text": "    answer: |-"
+              },
+              {
+                "kind": "added",
+                "text": "      Review the app's installation status and error information in Intune. Collect Company Portal logs if needed. Don't treat the onboarding completion message as confirmation that the app installed. A failed app is also considered to have reached a final installation state."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "      To collect Company Portal logs, open **Help &amp; support** in Company Portal and select **Upload logs**. Provide the diagnostic information through the support channel established for your organization."
+              },
+              {
+                "kind": "context",
+                "text": "  - question: Export device information fails with \"Export of device link information timed out. Please try again.\""
+              },
+              {
+                "kind": "context",
+                "text": "    answer: |-"
+              },
+              {
+                "kind": "context",
+                "text": "      When exporting device information for [Windows Autopilot device association](tutorial/user-driven/entra-join-device-association.md#export-device-information-from-oobe) during the out-of-box experience (OOBE), the export might fail with the following message:"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "d8d9134d0eb5-ff7e3b8a7873",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Windows Autopilot device preparation in automatic mode for Windows 365: Create a Windows Autopilot device preparation policy",
+      "summary": "The captured documentation changed in “Create an automatic mode for Windows 365 Windows Autopilot device preparation policy”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Windows Autopilot policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE).\n    > [!IMPORTANT]\n    >\n    > The PowerShell scripts selected in this setting should be assigned to the device security group previously specified in the **Device group** page. The PowerShell script should also be configured to run in the **System** context since the PowerShell scripts run during OOBE when no user is signed in. The PowerShell script can be set to run in the **System** context by setting the option **Run this script using the logged on credentials** to **No** in the properties of the PowerShell script.\n    1. Once all of the desired **Apps** and **Scripts** are selected, select **Next**.",
+      "after": "The Windows Autopilot device preparation policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE). Automatic policies can also enable the desktop onboarding experience in Company Portal after the user reaches the desktop.\n\n    Before enabling desktop onboarding, make sure Company Portal is version **11.2.2099.0** or later, configured to install in the **System** context, assigned as **Required** to the policy's device group, and selected under **Apps** &gt; **Allowed Applications** so that it installs before the user reaches the desktop.\n       > [!IMPORTANT]\n       >\n       > The PowerShell scripts selected in this setting should be assigned to the device security group previously specified in the **Device group** page. The PowerShell script should also be configured to run in the **System** context since the PowerShell scripts run during OOBE when no user is signed in. The PowerShell script can be set to run in the **System** context by setting the option **Run this script using the logged on credentials** to **No** in the properties of the PowerShell script.\n    3. Expand **Desktop onboarding settings** and set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** to enable the desktop onboarding experience in Company Portal.\n       After the user first signs in, Company Portal automatically opens to show required app installation progress and device compliance status. It indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.\n\n       The experience is available with both automatic and [user-driven device preparation policies](../user-d\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/tutorial/automatic/automatic-autopilot-policy.md",
+          "title": "Windows Autopilot device preparation in automatic mode for Windows 365: Create a Windows Autopilot device preparation policy",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/automatic/automatic-autopilot-policy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/tutorial/automatic/automatic-autopilot-policy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/tutorial/automatic/automatic-autopilot-policy.md"
+        }
+      ],
+      "lines_added": 14,
+      "lines_removed": 6,
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-03T00:00:00Z",
+          "after": "2026-12-08T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-c288ab8c1ba5",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Windows Autopilot device preparation in automatic mode for Windows 365: Monitor the Windows Autopilot device preparation in automatic mode for Windows 365 deployment",
+      "summary": "The captured documentation changed in “Monitor the deployment”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- **Status details** - Provides more information about the deployment status, including whether the Desktop onboarding page was displayed in Company Portal.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/tutorial/automatic/automatic-monitor.md",
+          "title": "Windows Autopilot device preparation in automatic mode for Windows 365: Monitor the Windows Autopilot device preparation in automatic mode for Windows 365 deployment",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/automatic/automatic-monitor",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/tutorial/automatic/automatic-monitor.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/tutorial/automatic/automatic-monitor.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device name** - The name given to the device during the deployment. Selecting this item goes to the device details in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device ID** - The device ID of the device in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Microsoft Entra device ID** - The device ID of the device in Microsoft Entra ID."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Serial number** - The hardware serial number of the device."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device name** - The name given to the device during the deployment. Selecting this item goes to the device details in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Deployment status** - Displays the current status of the deployment on the device. During deployment, the status shows **In progress**. Once deployment is complete, it shows the final outcome of the deployment as either **Success** or **Failed**."
+              },
+              {
+                "kind": "added",
+                "text": "      - **Status details** - Provides more information about the deployment status, including whether the Desktop onboarding page was displayed in Company Portal."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Device ID** - The device ID of the device in Intune."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Microsoft Entra device ID** - The device ID of the device in Microsoft Entra ID."
+              },
+              {
+                "kind": "context",
+                "text": "      - **Serial number** - The hardware serial number of the device."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "d8d9134d0eb5-27836d0fb017",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Windows Autopilot device preparation user-driven Microsoft Entra join: Create a Windows Autopilot device preparation policy",
+      "summary": "The captured documentation changed in “Create user-driven Microsoft Entra join Windows Autopilot device preparation policy; Desktop onboarding settings”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Windows Autopilot policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE).",
+      "after": "The Windows Autopilot device preparation policy specifies how the device is configured during Windows Setup and what is shown during the out-of-box experience (OOBE). For user-driven deployments, it can also enable the desktop onboarding experience in Company Portal after the user reaches the desktop.\n## Desktop onboarding settings\n\n> [!IMPORTANT]\n>\n> The desktop onboarding experience in Company Portal requires app version **11.2.2099.0** or later. Configure the Windows Company Portal app to install in the **System** context, assign it as **Required** to the device group specified in this policy, and select it under **Apps** &gt; **Allowed Applications** so that it installs before the user reaches the desktop. Device association isn't required.\n\nTo enable desktop onboarding for this policy, complete these steps.\n\n1. In the policy's **Configuration settings** page, expand **Desktop onboarding settings**.\n2. Set **Automatically launch the Company Portal app and display status for remaining configuration** to **Yes** to enable the desktop onboarding experience in Company Portal.\n\n   After device preparation completes and the user first signs in, Company Portal automatically opens to show required app installation progress and device compliance status. Users can begin working while the remaining setup continues.\n\n   The experience indicates that provisioning is complete when the device is compliant and all tracked required apps have reached a final installation state of **Installed** or **Failed**.\n\nThe experience is also available with [automatic device preparation policies](../automatic/automatic-autopilot-policy.md). For the complete requirements, configuration steps, and user experience, see [the desktop onboarding experience in Company Portal](../../desktop-onboarding.\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy.md",
+          "title": "Windows Autopilot device preparation user-driven Microsoft Entra join: Create a Windows Autopilot device preparation policy",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/tutorial/user-driven/entra-join-autopilot-policy.md"
+        }
+      ],
+      "lines_added": 21,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-08-25T00:00:00Z",
+          "after": "2026-12-07T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-57ab3966b639",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Windows Autopilot device preparation: What's new",
+      "summary": "The captured documentation changed in “Desktop onboarding in Company Portal for Windows Autopilot device preparation”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "## Desktop onboarding in Company Portal for Windows Autopilot device preparation\n\nDate added: *December 8, 2026*\n\nWindows Autopilot device preparation supports a desktop onboarding experience in Company Portal that lets users start working while remaining setup continues. Admins can keep only essential apps and scripts in the out-of-box experience (OOBE) and let other required apps install after users reach the desktop.\n\nWhen enabled, Company Portal opens automatically after the initial sign-in to show required app installation progress and device compliance status. Users can follow setup progress while they work.\n\nThe experience supports both user-driven and automatic device preparation policies.\n\nFor more information, see [Configure the desktop onboarding experience in Company Portal](desktop-onboarding.md).\n\nApplies to:\n\n- Windows 11",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/whats-new.md",
+          "title": "Windows Autopilot device preparation: What's new",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/whats-new",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/autopilot/device-preparation/whats-new.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/autopilot/device-preparation/whats-new.md"
+        }
+      ],
+      "lines_added": 17,
+      "lines_removed": 3,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`."
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              },
+              {
+                "kind": "context",
+                "text": "> For more information on using RSS for notifications, see [How to use the docs](https://learn.microsoft.com/en-us/intune/use-docs#notifications) in the Intune documentation."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Configure unique device names for associated devices"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> This example includes the `&locale=en-us` variable. The `locale` variable is required, but it can be changed to another supported locale. For example, `&locale=es-es`."
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              },
+              {
+                "kind": "context",
+                "text": "> For more information on using RSS for notifications, see [How to use the docs](https://learn.microsoft.com/en-us/intune/use-docs#notifications) in the Intune documentation."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "## Desktop onboarding in Company Portal for Windows Autopilot device preparation"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Date added: *December 8, 2026*"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Windows Autopilot device preparation supports a desktop onboarding experience in Company Portal that lets users start working while remaining setup continues. Admins can keep only essential apps and scripts in the out-of-box experience (OOBE) and let other required apps install after users reach the desktop."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "When enabled, Company Portal opens automatically after the initial sign-in to show required app installation progress and device compliance status. Users can follow setup progress while they work."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "The experience supports both user-driven and automatic device preparation policies."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "For more information, see [Configure the desktop onboarding experience in Company Portal](desktop-onboarding.md)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Applies to:"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "- Windows 11"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Configure unique device names for associated devices"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4b132a0c-342a-42eb-91ff-8159e1ed413d",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/72cb4d1c-66f7-4281-99d5-e04a64d084fc"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-12-02T00:00:00Z",
+          "after": "2026-12-08T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/d9ebaec0-4879-449e-9781-0afdce99fe0a",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/f2b71146-ce8e-46a8-9965-8aa8b3aa8235"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-3d073cdad8d9",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Device actions",
+      "summary": "The captured documentation changed in “Bulk device actions”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "Device Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "| [Activate eSIM](update-cellular-data-plan.md#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |",
+      "after": "| [Update cellular data plan](update-cellular-data-plan.md#activate-esims-on-multiple-android-enterprise-devices) | Activates eSIMs on supported corporate-owned Android Enterprise devices. |",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-management/actions/index.md",
+          "title": "Device actions",
+          "url": "https://learn.microsoft.com/en-us/intune/device-management/actions/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-management/actions/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-management/actions/index.md"
+        }
+      ],
+      "lines_added": 3,
+      "lines_removed": 3,
+      "metadata_changes": [
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": "msecd-doc-authoring-1023",
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-09-16T00:00:00Z",
+          "after": "2026-12-08T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-9ae28632cbec",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Manage eSIM cellular plans with Microsoft Intune device actions",
+      "summary": "The captured documentation changed in “Prerequisites; Activate an eSIM on one Android Enterprise device”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The *update cellular data plan* action lets you remotely activate an eSIM cellular plan on supported iOS/iPadOS devices, making it easier to manage connectivity for users without physical SIM cards. You can also activate eSIMs on one or more supported Android Enterprise devices and remove an eSIM from a single supported Android Enterprise device.\nThe devices must support eSIM. Get the activation code or activation server URL from your carrier before you activate an eSIM. For bulk activation, we recommend using Google's literal `$url$` format for the carrier activation server URL.\n3. At the top of the device overview pane, select **Activate eSIM**.\n4. Enter the carrier-provided activation code, and confirm the action.\nUse a bulk device action to activate eSIMs on up to 100 supported devices with the same carrier activation server URL.\n2. On the **Basics** page, select **Android** for the operating system and **Activate eSIM** for the device action.\n3. In **Enter carrier activation server URL**, enter the URL provided by your carrier. We recommend using Google's literal `$url$` format. Select **Next**.\nWhen you activate an eSIM on a supported corporate-owned Android Enterprise device, the eSIM is downloaded and activated automatically. A bulk activation uses the same carrier activation server URL for all selected devices. When you remove an eSIM, the device removes the eSIM identified by the ICCID that you entered.",
+      "after": "The **Update cellular data plan** action lets you remotely activate an eSIM cellular plan on supported iOS/iPadOS and Android Enterprise devices. You can activate eSIMs on one or more supported Android Enterprise devices and use **Remove eSIM** to remove an eSIM from a single supported Android Enterprise device.\nThe devices must support eSIM. Get the activation code from your carrier before you activate an eSIM.\n\nThe Android `activationCode` must follow the GSMA SGP.22 format, not an `https://` URL. Use one of the following formats:\n\n- **With a Matching ID (standard):** `LPA:1$<SM-DP+_address>$<Matching_ID>`. For example, `LPA:1$smdp.example.com$<Matching_ID>`.\n- **Without a Matching ID:** `LPA:1$<SM-DP+_address>$`. For example, `LPA:1$smdp.example.com$`.\n\nDon't include `https://` in the SM-DP+ address. Keep the `LPA:1$` prefix and `$` delimiters, including the trailing `$` when there's no Matching ID. Use this format for both single-device and bulk activation.\n3. At the top of the device overview pane, select **Update cellular data plan**.\n4. Enter the carrier-provided activation code in GSMA SGP.22 format as described in [Prerequisites](#prerequisites), and confirm the action.\nUse the **Update cellular data plan** bulk device action to activate eSIMs on up to 100 supported devices with the same carrier-provided activation code.\n2. On the **Basics** page, select **Android** for the operating system and **Update cellular data plan** for the device action.\n3. In **Enter carrier activation server URL**, enter the carrier-provided activation code in GSMA SGP.22 format as described in [Prerequisites](#prerequisites), not an `https://` URL. Select **Next**.\nWhen you activate an eSIM on a supported corporate-owned Android Enterprise device, the eSIM is downloaded and activate\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-management/actions/update-cellular-data-plan.md",
+          "title": "Manage eSIM cellular plans with Microsoft Intune device actions",
+          "url": "https://learn.microsoft.com/en-us/intune/device-management/actions/update-cellular-data-plan",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-management/actions/update-cellular-data-plan.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-management/actions/update-cellular-data-plan.md"
+        }
+      ],
+      "lines_added": 17,
+      "lines_removed": 10,
+      "metadata_changes": [
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": "msecd-doc-authoring-1023",
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-09-16T00:00:00Z",
+          "after": "2026-12-08T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-e42d8381649a",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Integrate Jamf Pro with Microsoft Intune to report device compliance to Microsoft Entra ID",
+      "summary": "The captured documentation changed in “Account permissions; Common questions about Jamf Pro integration with Microsoft Entra ID”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The process to establish integration between Jamf Pro and Microsoft Intune is evolving. The reporting of the compliance status of Jamf managed devices is now able to allow the Jamf Pro environment to determine the status of compliance with Jamf managed policies and report the state of device compliance to Microsoft Entra ID through a connector in Intune. Once the compliance status for devices managed by Jamf are reported to Microsoft Entra ID, those devices are able to meet the Zero-Trust principles that Microsoft Entra Conditional Access policies establish.\n> Beginning on January 31, 2025, the platform that Jamf Pro's Conditional Access feature is built on will no longer be supported.\n> If you use Jamf Pro's Conditional Access integration for macOS devices, follow Jamf's documented guidelines to migrate your devices to Device Compliance integration at [***Migrating from macOS Conditional Access to macOS Device Compliance – Jamf Pro Documentation***](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Conditional_Access.html#ariaid-title6).\n> If you need help, contact [***Jamf Customer Success***](https://jamf.service-now.com/csm). For more information, see the blog post at [**https://aka.ms/Intune/Jamf-Device-Compliance**](https://aka.ms/Intune/Jamf-Device-Compliance).\n**This article can help you with the following tasks**:\n  - Intune Administrator - This role can perform all steps in this article.\n  - Groups Administrator - This role can create the required device groups.\n  - Conditional Access Administrator - This role can create and update the Microsoft Entra Conditional Access policies that enable user-device registration.\n  - Application Administrator - This role can create apps that communicate with JAMF about the device compliance state.\n  For more\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "The process to establish integration between Jamf Pro and Microsoft Intune is evolving. The reporting of the compliance status of Jamf managed devices is now able to allow the Jamf Pro environment to determine the status of compliance with Jamf managed policies and report the state of device compliance to Microsoft Entra ID through a connector in Intune.\n\nWhen the compliance status for devices managed by Jamf are reported to Microsoft Entra ID, those devices are able to meet the Zero-Trust principles that Microsoft Entra Conditional Access policies establish.\n> As of January 31, 2025, the platform that Jamf Pro's Conditional Access feature is built on is no longer supported.\n> If you use Jamf Pro's Conditional Access integration for macOS devices, follow Jamf's documented guidelines to migrate your devices to Device Compliance integration at [Migrating from macOS Conditional Access to macOS Device Compliance – Jamf Pro Documentation](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Conditional_Access.html#ariaid-title6).\n> If you need help, contact [Jamf Customer Success](https://jamf.service-now.com/csm). For more information, see the blog post at [**https://aka.ms/Intune/Jamf-Device-Compliance**](https://aka.ms/Intune/Jamf-Device-Compliance).\nThis article can help you with the following tasks:\n  - Intune Administrator. This role can perform all steps in this article.\n  - Groups Administrator. This role can create the required device groups.\n  - Conditional Access Administrator. This role can create and update the Microsoft Entra Conditional Access policies that enable user-device registration.\n  - Application Administrator. This role can create apps that communicate with JAMF about the device compliance state.\n  For more information, see [Microsoft En\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/compliance/jamf-entra-id.md",
+          "title": "Integrate Jamf Pro with Microsoft Intune to report device compliance to Microsoft Entra ID",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/jamf-entra-id",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-security/compliance/jamf-entra-id.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-security/compliance/jamf-entra-id.md"
+        }
+      ],
+      "lines_added": 112,
+      "lines_removed": 101,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Integrate Jamf Pro with Microsoft Intune to report device compliance to Microsoft Entra ID.",
+          "after": "Report Jamf Pro device compliance to Microsoft Entra ID using the Intune partner compliance connector. Get step-by-step setup guidance and troubleshooting tips.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2023-09-12T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-466a7384de62",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Use app-based Conditional Access policies with Intune",
+      "summary": "The captured documentation changed in “Supported apps; How app-based Conditional Access works”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Microsoft Intune app protection policies work with Microsoft Entra Conditional Access to help protect your organizational data on devices your employees use. These policies work on devices that enroll with Intune and on employee owned devices that don't enroll. Combined, they're referred to as app-based Conditional Access.\nA list of apps that support app-based Conditional Access can be found in [Conditional Access: Conditions](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps) in the Microsoft Entra documentation.\nApp-based Conditional Access works by requiring a broker app to register the device with Microsoft Entra ID. The broker app can be Microsoft Authenticator on iOS, or Company Portal on Android. During authentication, Microsoft Entra ID checks whether the app is on the policy-approved list before granting access. The following diagram illustrates this process:\n![App-based Conditional Access process illustrated in a flow-chart](media/app-based-policies/ca-intune-common-ways-3.png)\nFor a detailed technical overview, see [Client apps](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps) in the Microsoft Entra documentation.\nConditional Access is a Microsoft Entra technology. The Conditional Access node you access from the Microsoft Intune admin center is the same node you access from Microsoft Entra ID, so you don't need to switch between them to configure policies.\nBefore you create Conditional Access policies, you need to have [Intune app protection policies](../../app-management/protection/create-policy.md) applied to your apps.\n> This section walks through the steps to add a simple app-based Conditional Access policy. You can use\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Microsoft Intune app protection policies work with Microsoft Entra Conditional Access to help protect your organizational data on devices your employees use. These policies work on devices that enroll with Intune and on employee owned devices that don't enroll. Combined, they're referred to as *app-based Conditional Access*.\nA list of apps that support app-based Conditional Access can be found in [Conditional Access: Conditions](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps).\nApp-based Conditional Access works by requiring a broker app to register the device with Microsoft Entra ID. The broker app can be Microsoft Authenticator on iOS, or Company Portal on Android. During authentication, Microsoft Entra ID checks whether the app is on the policy-approved list before it grants access. The following diagram illustrates this process:\n![Diagram shows the App-based Conditional Access process illustrated in a flow-chart.](media/app-based-policies/ca-intune-common-ways-3.png)\nFor more information, see [Client apps](https://learn.microsoft.com/en-us/entra/identity/conditional-access/concept-conditional-access-conditions#client-apps).\nConditional Access is a Microsoft Entra technology. The Conditional Access node you access from the Microsoft Intune admin center is the same node you access from Microsoft Entra ID. You don't need to switch between them to configure policies.\nBefore you create Conditional Access policies, you need to apply [Intune app protection policies](../../app-management/protection/create-policy.md) to your apps.\n> This section shows how to add a simple app-based Conditional Access policy. You can use the same steps for other cloud apps. For more information, see [Plan Conditional Access\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/conditional-access-integration/app-based-policies.md",
+          "title": "Use app-based Conditional Access policies with Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/app-based-policies",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-security/conditional-access-integration/app-based-policies.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-security/conditional-access-integration/app-based-policies.md"
+        }
+      ],
+      "lines_added": 10,
+      "lines_removed": 10,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2023-09-18T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-104194ac4b39",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Learn about Conditional Access and Intune",
+      "summary": "The captured documentation changed in “Next step”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Use Conditional Access with Microsoft Intune compliance policies to control the devices and apps that can connect to your email and company resources. When integrated, you can gate access to keep your corporate data secure, while giving users an experience that allows them to do their best work from any device, and from any location.\n[Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview) is a Microsoft Entra capability that is included with a Microsoft Entra ID P1 or P2 license. Through Microsoft Entra ID, Conditional Access brings signals together to make decisions, and enforce organizational policies. Intune enhances this capability by adding mobile device compliance and mobile app management data as signals for Conditional Access decisions. For a full list of supported signals, see [What is Conditional Access?](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview) in the Microsoft Entra documentation.\n![Conceptual Conditional Access process flow.](media/scenarios/ca-diagram-1.png)\n## Next steps",
+      "after": "[Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview) is a Microsoft Entra capability that is included with a Microsoft Entra ID P1 or P2 license.\nUse *Conditional Access* with Microsoft Intune compliance policies to control the devices and apps that can connect to your email and company resources. When integrated, you can gate access to keep your corporate data secure, while giving users an experience that allows them to do their best work from any device, and from any location.\n\nThrough Microsoft Entra ID, Conditional Access brings signals together to make decisions and enforce organizational policies. Intune enhances this capability by adding mobile device compliance and mobile app management data as signals for Conditional Access decisions. For a full list of supported signals, see [What is Conditional Access?](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)\n![Diagram shows the  Conditional Access process flow.](media/scenarios/ca-diagram-1.png)\n## Next step",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-security/conditional-access-integration/overview.md",
+          "title": "Learn about Conditional Access and Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-security/conditional-access-integration/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-security/conditional-access-integration/overview.md"
+        }
+      ],
+      "lines_added": 9,
+      "lines_removed": 6,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Combine Conditional Access with Intune compliance policies to define the requirements that users and devices must meet before gaining access to your organization's resources.",
+          "after": "Combine Conditional Access with Intune compliance policies to define the requirements that users and devices must meet before gaining access to resources.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-04-25T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-8600fa7f9365",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Manually Integrate Jamf Pro with Intune for compliance",
+      "summary": "The captured documentation changed in “Prerequisites; Connect Intune to Jamf Pro”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> If you use Jamf Pro's Conditional Access integration for macOS devices, follow Jamf's documented guidelines to migrate your devices to Device Compliance integration at [***Migrating from macOS Conditional Access to macOS Device Compliance – Jamf Pro Documentation***](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Conditional_Access.html#ariaid-title6).\nAfter you configure integration, you'll then [configure Jamf and Intune to enforce compliance with Conditional Access](assign-jamf-policies.md) on devices managed by Jamf.\n- Global Administrator role in Microsoft Entra ID.\n- the Apple 17.0.0.0/8 block over TCP ports 5223 and 443 from all client networks.\n- ports 2195 and 2196 from Jamf Pro servers.\n- [Network endpoints for Microsoft Intune](../../fundamentals/endpoints.md).\n- [Network Ports Used by Jamf Pro](https://www.jamf.com/jamf-nation/articles/34/network-ports-used-by-jamf-pro) on jamf.com.\n- [TCP and UDP ports used by Apple software products](https://support.apple.com/HT202944) on support.apple.com\n   - In the **Name** section, enter a meaningful application name, for example **Jamf Conditional Access**.\n   - For the **Supported account types** section, select **Accounts in any organizational directory**.\n4. On the app **Overview** page, copy the **Application (client) ID** value and record it for later use. You'll need this value in later procedures.\n5. Select **Certificates &amp; secrets** under **Manage**. Select the **New client secret** button. Enter a value in **Description**, select any option for **Expires** and choose **Add**.\n   > Before you leave this page, copy the value for the client secret and record it for later use. You will need this value in later procedures. This value isn't available again, without recreating the app regist\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "> If you use Jamf Pro's Conditional Access integration for macOS devices, follow Jamf's documented guidelines to migrate your devices to Device Compliance integration at [Migrating from macOS Conditional Access to macOS Device Compliance – Jamf Pro Documentation](https://learn.jamf.com/bundle/jamf-pro-documentation-current/page/Conditional_Access.html#ariaid-title6).\nAfter you configure integration, [configure Jamf and Intune to enforce compliance with Conditional Access](assign-jamf-policies.md) on devices managed by Jamf.\n- Global Administrator role in Microsoft Entra ID\n- The Apple 17.0.0.0/8 block over TCP ports 5223 and 443 from all client networks.\n- Ports 2195 and 2196 from Jamf Pro servers.\n- [Network endpoints for Microsoft Intune](../../fundamentals/endpoints.md)\n- [Network Ports Used by Jamf Pro](https://www.jamf.com/jamf-nation/articles/34/network-ports-used-by-jamf-pro)\n- [TCP and UDP ports used by Apple software products](https://support.apple.com/HT202944)\n   - For **Name**, enter a meaningful application name, for example *Jamf Conditional Access*.\n   - For **Supported account types**, select **Accounts in any organizational directory**.\n4. On the app **Overview** page, copy the **Application (client) ID** value and record it for use in later procedures.\n5. Under **Manage**, select **Certificates &amp; secrets**.\n6. Select **New client secret**. Enter a value in **Description**, select any option for **Expires** and choose **Add**.\n   > Before you leave this page, copy the value for the client secret and record it for later use. You need this value in later procedures. This value isn't available again without recreating the app registration.\n7. Select **API permissions** under **Manage**.\n8. On the API permissions page, remove all permissions from this a\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/conditional-access-integration/setup-jamf-manually.md",
+          "title": "Manually Integrate Jamf Pro with Intune for compliance",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/conditional-access-integration/setup-jamf-manually",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-security/conditional-access-integration/setup-jamf-manually.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-security/conditional-access-integration/setup-jamf-manually.md"
+        }
+      ],
+      "lines_added": 43,
+      "lines_removed": 41,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Manually configure Jamf Pro integration with Intune when you can't use the Jamf Cloud Connector.",
+          "after": "Manually integrate Jamf Pro with Intune to enforce macOS device compliance. Learn how to register an Entra app, set permissions, and connect both consoles.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2023-09-20T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-e152ae9855c6",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Manage security baseline profiles in Microsoft Intune",
+      "summary": "The captured documentation changed in “Overview of security baselines; Prerequisites”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "To help protect your users and Windows devices, you can configure and deploy distinct instances of Microsoft Intune security baseline profiles to different groups of Windows devices and users. There are different baselines for different products, and each is a group of preconfigured settings that represent the recommended security posture from that products security team. You can deploy a default (unmodified) baseline or customize your profiles to configure devices with the settings that your organization requires.\nFor a list of available security baselines, see [Security baselines overview](overview.md#available-security-baselines).\nThis article covers baselines that configure and enforce settings. Audit-only baselines have separate prerequisites and procedures. See [Center for Internet Security (CIS) auditing (preview)](cis-audit-baseline.md) or [Security Technical Implementation Guide (STIG) auditing](stig-audit-baseline.md) to assess configurations without changing them.\nWhen you create a security baseline profile in Intune, you're creating a template that consists of multiple *device configuration* settings.\nWhen multiple versions for a security baseline exist, only the most recent version can be used to create a new instance of that baseline. You can continue to use instances of older baselines that you previously created and edit the groups they're assigned to. However, outdated versions don't support changes to their setting configurations. Instead, create new baselines that use the most recent baseline version, or update your older baselines to that newest version if you need to introduce new configurations for settings.\n- [Create a new profile instance](#create-a-profile-for-a-security-baseline) – Configure the settings you want to use and assign the baseline\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "To help protect your users and Windows devices, you can configure and deploy different instances of Microsoft Intune security baseline profiles to different groups of Windows devices and users. There are different baselines for different products. Each is a group of preconfigured settings that represent the recommended security posture from that products security team.\nYou can deploy a default (unmodified) baseline or customize your profiles to configure devices with the settings that your organization requires. For available security baselines, see [Security baselines overview](overview.md#available-security-baselines).\nThis article covers baselines that configure and enforce settings. Audit-only baselines have separate prerequisites and procedures. See [Center for Internet Security (CIS) auditing (preview)](cis-audit-baseline.md) or [Security Technical Implementation Guide (STIG) auditing](stig-audit-baseline.md).\nWhen you create a security baseline profile in Intune, you create a template that consists of multiple *device configuration* settings.\nWhen multiple versions for a security baseline exist, only the most recent version can be used to create a new instance of that baseline. You can continue to use instances of older baselines that you previously created and edit the groups they're assigned to. Outdated versions don't support changes to their setting configurations. Instead, create new baselines that use the most recent baseline version, or update your older baselines to that newest version if you need to introduce new configurations for settings.\n- [Create a new profile instance](#create-a-profile-for-a-security-baseline). Configure the settings you want to use and assign the baseline to groups.\n- [Update an older version baseline to the most current baseline\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/security-baselines/configure-baselines.md",
+          "title": "Manage security baseline profiles in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/security-baselines/configure-baselines",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/device-security/security-baselines/configure-baselines.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/device-security/security-baselines/configure-baselines.md"
+        }
+      ],
+      "lines_added": 62,
+      "lines_removed": 59,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-12T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-e755086c8817",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Use Policy Sets to Group Collections of Management Objects",
+      "summary": "The captured documentation changed in “Policy sets known issues”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- Policy sets don't support Multi Admin Approval (MAA). Creating or updating a policy set that includes an app or policy protected by an MAA access policy is blocked, and an error is displayed. If you use MAA, move apps and policies managed through policy sets to supported assignments outside policy sets.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/fundamentals/policy-sets.md",
+          "title": "Use Policy Sets to Group Collections of Management Objects",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/policy-sets",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/fundamentals/policy-sets.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/fundamentals/policy-sets.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "Policy sets, new to 1910, have the following known issues."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- When creating a policy set, if a scoped admin tries to create a policy set without any scope tags selected, upon reaching the **Review + Create** page, validation will fail and an error will be displayed on the status bar. The admin must switch to a different page in the process, then return to the **Review + Create** page. This will enable the **Create** option."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- The following app types are currently supported by policy sets:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "  - iOS/iPadOS store app"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "Policy sets, new to 1910, have the following known issues."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- When creating a policy set, if a scoped admin tries to create a policy set without any scope tags selected, upon reaching the **Review + Create** page, validation will fail and an error will be displayed on the status bar. The admin must switch to a different page in the process, then return to the **Review + Create** page. This will enable the **Create** option."
+              },
+              {
+                "kind": "added",
+                "text": "- Policy sets don't support Multi Admin Approval (MAA). Creating or updating a policy set that includes an app or policy protected by an MAA access policy is blocked, and an error is displayed. If you use MAA, move apps and policies managed through policy sets to supported assignments outside policy sets."
+              },
+              {
+                "kind": "context",
+                "text": "- The following app types are currently supported by policy sets:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "  - iOS/iPadOS store app"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "d8d9134d0eb5-3076c8a42c86",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Enroll your organization-provided macOS device in management",
+      "summary": "The captured documentation changed in “What is Apple's Automated Device Enrollment?; Get your device managed”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS",
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Devices that are provided by your work or school are often preconfigured before you receive them. Your organization will send these preconfigured settings to your device after you turn it on and sign in for the first time. After your device completes setup, you'll receive access to your work or school resources.\nTo begin management setup, power on your device and sign in with your work or school credentials. The rest of this article describes the steps and screens you'll see as you walk through Setup Assistant.\nYour organization might have purchased their devices through an Apple program called *Automated Device Enrollment* (formerly referred to as their device enrollment program or *DEP*). Automated Device Enrollment lets organizations buy large amounts of iOS, iPadOS or macOS devices. Organizations can then configure and manage those devices within their preferred mobile device management provider, such as Intune. If you're an administrator and want more information about Apple ADE, see [Automatically enroll macOS devices with Apple's Automated Device Enrollment with ABM/ASM](../../device-enrollment/apple/setup-automated-macos.md).\nComplete the following steps to enroll your macOS device in management. If you're using your own device, rather than an org-provided device, follow the steps for [personal and bring-your-own devices](enroll-company-portal-macos.md).\n3. Choose a keyboard layout. The list shows one or more options based off your selected country/region. To see all layout options, regardless of your selected country/region, select **Show All**. When you're done, select **Continue.**\n   ![Screenshot of macOS device Setup Assistant Select Your Wi-Fi Network screen, showing a list of available networks to choose from. Also shows an Other Network Options button, B\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Your work or school often preconfigures a device before they provide it to you. Your organization sends these preconfigured settings to your device after you turn it on and sign in for the first time. After your device completes setup, you receive access to your work or school resources.\nTo begin management setup, power on your device and sign in with your work or school credentials. The rest of this article describes the steps and screens you see as you go through Setup Assistant.\nYour organization might have purchased their devices through an Apple program called *Automated Device Enrollment*. This was formerly referred to as their *device enrollment program* (DEP).\n\nAutomated Device Enrollment lets organizations buy large amounts of iOS, iPadOS or macOS devices. Organizations can then configure and manage those devices in their preferred mobile device management provider, such as Intune. If you're an administrator and want more information about Apple ADE, see [Automatically enroll macOS devices with Apple's Automated Device Enrollment with ABM/ASM](../../device-enrollment/apple/setup-automated-macos.md).\nComplete the following steps to enroll your macOS device in management. To use your own device, rather than an org-provided device, follow the steps for [personal and bring-your-own devices](enroll-company-portal-macos.md).\n3. Choose a keyboard layout. The list shows options based on your selected country/region. To see all layout options, select **Show All**. When you're done, select **Continue.**\n   ![Screenshot of macOS device Setup Assistant Select Your Wi-Fi Network screen, showing a list of available networks to choose from and also an Other Network Options button, Back button, and Continue button.](media/enroll-corporate-macos/macos-dep-wifi-1808.png)\n5. Afte\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/user-help/enrollment/enroll-corporate-macos.md",
+          "title": "Enroll your organization-provided macOS device in management",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-corporate-macos",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/user-help/enrollment/enroll-corporate-macos.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/user-help/enrollment/enroll-corporate-macos.md"
+        }
+      ],
+      "lines_added": 16,
+      "lines_removed": 14,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2018-08-29T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-fe56b94fffba",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "About Windows device enrollment with Intune Company Portal",
+      "summary": "The captured documentation changed in “What happens on all devices after enrollment; IT support permissions”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "Windows",
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "By enrolling your device in Intune, you get secure access to work or school apps on your mobile device, and access to apps in Intune Company Portal. The Company Portal app also monitors your device settings to make sure they meet your organization's requirements, and syncs things (like apps, policies, and updates) from your organization to your device.\nThis article describes what to expect once you've enrolled your device for work.\n- You can access your org's network, email, and work files on the device.\n- If your organization requires it, anti-malware and virus software is installed on the device.\n- Intune requires access to the hard drive so that it can verify that the device meets device and security requirements. This is the same kind of access that Intune needs on a mobile device (for example, on an Android or iOS device). IT support can't view or make changes to anything on your hard drive.\n- See the software installed on the device, including software you've personally installed.\n- Set requirements on your device, like requiring you to have a device password or PIN. As another example, your org could limit how many times you can enter an incorrect password, and lock you out of the device after too many failed attempts.",
+      "after": "By enrolling your device in Intune, you get secure access to work or school apps on your mobile device, and access to apps in Intune Company Portal. The Company Portal app also monitors your device settings to make sure they meet your organization's requirements, and syncs things, such as apps, policies, and updates, from your organization to your device.\nThis article describes what to expect after you enroll your device for work.\n- You can access your organization's network, email, and work files on the device.\n- If your organization requires it, anti-malware and antivirus software is installed on the device.\n- Intune requires access to the hard drive so that it can verify that the device meets device and security requirements. This requirement is the same kind of access that Intune needs on a mobile device, such as an Android or iOS device. IT support can't view or make changes to anything on your hard drive.\n- See the software installed on the device, including software you personally installed.\n- Set requirements on your device, like requiring you to have a device password or PIN. Your org could limit how many times a user can enter an incorrect password, and lock the device after too many failed attempts.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/enrollment/overview-windows.md",
+          "title": "About Windows device enrollment with Intune Company Portal",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/overview-windows",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/user-help/enrollment/overview-windows.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/user-help/enrollment/overview-windows.md"
+        }
+      ],
+      "lines_added": 10,
+      "lines_removed": 9,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Describes what happens after you enroll your device in Intune, for Windows.",
+          "after": "Windows device enrollment in Intune gives you secure access to work apps, email, and files. Learn what changes on your PC and what IT support can manage.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-09-03T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-094f7978e1a1",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Turn off Microsoft data collection on Android device",
+      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "2. Select the menu button &gt; **Settings**.",
+      "after": "2. Select the menu button, then select **Settings**.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/privacy/disable-usage-data-collection-android.md",
+          "title": "Turn off Microsoft data collection on Android device",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/privacy/disable-usage-data-collection-android",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/user-help/privacy/disable-usage-data-collection-android.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/user-help/privacy/disable-usage-data-collection-android.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-11-08T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-a57f513b7376",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Resolve Company Portal device registration errors on Macs",
+      "summary": "The captured documentation changed in “Account not onboarded; Device is already enrolled”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "This article is for employees and students setting up a Mac for work or school access using Intune Company Portal, and describes how to resolve device registration issues on Macs managed by Jamf Pro. The Intune Company Portal app flags Jamf Pro-managed devices for the following device registration issues:\nFor a device to successfully enroll and register for work, you must use Jamf Self Service to open the Intune Company Portal. If you open the Company Portal app any other way, the device enrolls and registers without its connection to Jamf, which results in the *Account not onboarded* message.\nThe following actions may result in multiple instances of your device showing up in the Intune Company Portal and failed enrollment:",
+      "after": "This article is for employees and students setting up a Mac for work or school access using Intune Company Portal. It describes how to resolve device registration issues on Macs managed by Jamf Pro. The Intune Company Portal app flags Jamf Pro-managed devices for the following device registration issues:\nFor a device to successfully enroll and register for work, use Jamf Self Service to open the Intune Company Portal. If you open the Company Portal app any other way, the device enrolls and registers without its connection to Jamf, which results in the *Account not onboarded* message.\nThe following actions can result in multiple instances of your device showing up in the Intune Company Portal and failed enrollment:",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/troubleshooting/troubleshoot-jamf-registration-macos.md",
+          "title": "Resolve Company Portal device registration errors on Macs",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/troubleshooting/troubleshoot-jamf-registration-macos",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/user-help/troubleshooting/troubleshoot-jamf-registration-macos.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/user-help/troubleshooting/troubleshoot-jamf-registration-macos.md"
+        }
+      ],
+      "lines_added": 6,
+      "lines_removed": 5,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Resolve Intune Company Portal device registration issues on Macs managed by Jamf Pro.",
+          "after": "Fix Company Portal device registration errors on Macs managed by Jamf Pro. Learn how to resolve Account not onboarded and Device is already enrolled issues.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-09-03T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-2ef438534f9f",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "Remove device from Company Portal for iOS app",
+      "summary": "The captured documentation changed in “Remove a device; Remove data collected by the Company Portal app”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- You might be blocked from connecting to your org's network via Wi-Fi or virtual private network (VPN).\n- Changes to device settings (for example, disabling the camera or requiring a certain password length) are no longer required.\n3. Next to **Rename**, select the ellipses menu. Then tap **Remove device** &gt; **Remove**.\n   ![Screenshot of the Company Portal app Devices screen, showing options after user has clicked Remove. Shows \"Remove Device\" button, \"Factory Reset\" button, and \"Cancel\" button.](media/remove-enrollment-ios/cp_ios_unenroll_after_1804_001.PNG)\n   ![Screenshot of the Company Portal app Devices screen, showing options after user has clicked Remove Device button. Shows red highlighted \"Remove\" button, and blue highlighted \"Learn More\" button and \"Cancel\" button.](media/remove-enrollment-ios/cp_ios_unenroll_after_1804_002.PNG)\n- **Apple analytics**: Standard app crash activity data that Apple collects. This information can only be removed by resetting your device back to factory settings. This will erase all personal information on your device. To do this, open **Settings** &gt; **General**. Tap the **Transfer or Reset** option, and then tap **Erase All Content and Settings**.\n- **Keychain**: Your device stores your passwords and other information used for sign-ins in your Keychain. Microsoft apps share your sign-in information across any Microsoft-developed apps that you have on your device, including Microsoft Outlook and Microsoft Authenticator. Like Apple analytics, this information can only be removed by resetting your device back to factory settings. This will erase all personal information on your device. To do this, open **Settings** &gt; **General**. Tap the **Transfer or Reset** option, and then tap **Erase All Content and Settings**.",
+      "after": "- You might be blocked from connecting to your organization's network by using Wi-Fi or virtual private network (VPN).\n- Changes to device settings, such as disabling the camera or requiring a certain password length, are no longer required.\n3. Next to **Rename**, select the ellipses menu. Then select **Remove device** &gt; **Remove**.\n   ![Screenshot of the Company Portal app Devices screen, showing options after user selected Remove, showing Remove Device button, Factory Reset button, and Cancel button.](media/remove-enrollment-ios/cp_ios_unenroll_after_1804_001.PNG)\n   ![Screenshot of the Company Portal app Devices screen, showing options after user selected Remove Device, showing red highlighted Remove button, and blue highlighted Learn More and Cancel buttons.](media/remove-enrollment-ios/cp_ios_unenroll_after_1804_002.PNG)\n- **Apple analytics**: Standard app crash activity data that Apple collects. This information can only be removed by resetting your device back to factory settings. This action erases all personal information on your device. To do this, open **Settings** &gt; **General**. Select the **Transfer or Reset** option, and then select **Erase All Content and Settings**.\n- **Keychain**: Your device stores your passwords and other information used for sign-ins in your Keychain. Microsoft apps share your sign-in information across any Microsoft-developed apps that you have on your device, including Microsoft Outlook and Microsoft Authenticator. Like Apple analytics, this information can only be removed by resetting your device back to factory settings. This action erases all personal information on your device. To do this, open **Settings** &gt; **General**. Tap the **Transfer or Reset** option, and then select **Erase All Content and Settings**.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/unenrollment/unenroll-ios.md",
+          "title": "Remove device from Company Portal for iOS app",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/unenrollment/unenroll-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/user-help/unenrollment/unenroll-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/user-help/unenrollment/unenroll-ios.md"
+        }
+      ],
+      "lines_added": 10,
+      "lines_removed": 9,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Describes how to remove an iOS device from Intune and how to delete stored data.",
+          "after": "Remove an iOS device from Intune with the Company Portal app. Learn what happens after unenrollment and how to delete data stored on your iPhone or iPad.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-18T00:00:00Z",
+          "after": "2026-12-01T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "d8d9134d0eb5-1b095ce07f09",
+      "observed_at": "2026-12-09T02:36:17Z",
+      "observed_date": "2026-12-09",
+      "commit_sha": "d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/d8d9134d0eb5be7ca1d7749b78512740fd5ff056",
+      "title": "What's new in Microsoft Intune",
+      "summary": "The captured documentation changed in “Week of August 25, 2026 (Service release 2608)”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Activate eSIM** and enter the carrier activation code. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.",
+      "after": "Microsoft Intune now supports single-device eSIM activation for corporate-owned Android Enterprise devices running Android 15 and later. Turn on **Preview new device view**, select the device, then select **Update cellular data plan** and enter the carrier activation code in GSMA SGP.22 format. Intune sends the request without first blocking it based on reported eSIM slot capacity and surfaces errors returned by Google. Personally owned work profile devices aren't supported.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/index.md",
+          "title": "What's new in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/291597db5e71725b1c3b5e850574febbd62b43d0/intune/whats-new/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d8d9134d0eb5be7ca1d7749b78512740fd5ff056/intune/whats-new/index.md"
+        }
+      ],
+      "lines_added": 3,
+      "lines_removed": 3,
+      "metadata_changes": [
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": "msecd-doc-authoring-1030",
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-30T00:00:00Z",
+          "after": "2026-12-08T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "291597db5e71-897e0317e359",
       "observed_at": "2026-12-08T14:33:21Z",
@@ -27229,1223 +28666,6 @@
           "label": "Microsoft owner",
           "before": "acabello",
           "after": "wicale",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-40df0613cdb2",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Windows Defender Application Control management with Configuration Manager",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Configuration Manager",
-      "area": "Protect",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager.md",
-          "title": "Windows Defender Application Control management with Configuration Manager",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0f1d60d44b04",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Manage approved apps for Windows devices with App Control for Business policy and Managed Installers for Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/endpoint-security/manage-app-control.md",
-          "title": "Manage approved apps for Windows devices with App Control for Business policy and Managed Installers for Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/endpoint-security/manage-app-control",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/endpoint-security/manage-app-control.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/endpoint-security/manage-app-control.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "nicolezhao",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-b674534132ae",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Single sign-on (SSO) overview and options for Apple devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/enterprise-sso-plugin.md",
-          "title": "Single sign-on (SSO) overview and options for Apple devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/enterprise-sso-plugin",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/enterprise-sso-plugin.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/enterprise-sso-plugin.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "beflamm, arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-def611c410c4",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios.md",
-          "title": "Use the Microsoft Enterprise SSO plug-in on iOS/iPadOS devices",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/settings-catalog/configure-enterprise-sso-plugin-ios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "miepping, tbc, alessanc",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-d22396e10439",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Configure Platform Single Sign-On (PSSO) during Automated Device Enrollment for macOS devices",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/settings-catalog/configure-platform-sso-during-enrollment.md",
-          "title": "Configure Platform Single Sign-On (PSSO) during Automated Device Enrollment for macOS devices",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-during-enrollment",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/settings-catalog/configure-platform-sso-during-enrollment.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/settings-catalog/configure-platform-sso-during-enrollment.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "iye, arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-d2ed4f740a0e",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Configure Platform SSO for macOS devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/settings-catalog/configure-platform-sso-macos.md",
-          "title": "Configure Platform SSO for macOS devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/settings-catalog/configure-platform-sso-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/settings-catalog/configure-platform-sso-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab, veenasoman",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-d9a7503bc623",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Common Platform SSO scenarios for macOS devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos.md",
-          "title": "Common Platform SSO scenarios for macOS devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/settings-catalog/configure-platform-sso-scenarios-macos.md"
-        }
-      ],
-      "lines_added": 4,
-      "lines_removed": 5,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "cmproducts",
-          "label": "Product classification",
-          "before": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e",
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
-          ],
-          "after": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/1433a524-c01f-4b87-beab-670c040dea4f",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
-          ],
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab, veenasoman",
-          "after": null,
-          "first_captured": false
-        },
-        {
-          "field": "spproducts",
-          "label": "Service product classification",
-          "before": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270",
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
-          ],
-          "after": [
-            "https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12",
-            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/312f1f05-a431-4193-8a4d-e6245d5966de"
-          ],
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0e2d60380430",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use BIOS configuration profiles on Windows devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-bios-windows.md",
-          "title": "Use BIOS configuration profiles on Windows devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-bios-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-bios-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-bios-windows.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-a6727fdf0fe1",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use Device Firmware Configuration Interface (DFCI) profiles on Windows devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-dfci-windows.md",
-          "title": "Use Device Firmware Configuration Interface (DFCI) profiles on Windows devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-dfci-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-dfci-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-dfci-windows.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-644314252266",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use the Take a Test app on Windows devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-education-settings.md",
-          "title": "Use the Take a Test app on Windows devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-education-settings",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-education-settings.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-education-settings.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "heenamac",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6f7949573fc6",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add email settings to devices using Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-email.md",
-          "title": "Add email settings to devices using Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-email",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-email.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-email.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "sheetg",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-c21655cd24fb",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use the Microsoft Enterprise SSO plug-in on macOS devices",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-enterprise-sso-plugin-macos.md",
-          "title": "Use the Microsoft Enterprise SSO plug-in on macOS devices",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-enterprise-sso-plugin-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "miepping, tbc, alessanc",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-9fa7dbc35d3c",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Create a per-app VPN profile for Android DA devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-per-app-vpn-android.md",
-          "title": "Create a per-app VPN profile for Android DA devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-android",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-per-app-vpn-android.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-per-app-vpn-android.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "abalwan",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-4fb39b15f89a",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Create VPN profiles to connect to VPN servers in Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-vpn.md",
-          "title": "Create VPN profiles to connect to VPN servers in Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-vpn",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-vpn.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-vpn.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "wicale",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-8ee707ff014f",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use WDAC and Windows PowerShell to allow or blocks apps on HoloLens 2 devices with Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-wdac-hololens.md",
-          "title": "Use WDAC and Windows PowerShell to allow or blocks apps on HoloLens 2 devices with Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wdac-hololens",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-wdac-hololens.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-wdac-hololens.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "mikedano",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-7e8d171e8542",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add and use Wi-Fi settings on your devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-wifi.md",
-          "title": "Add and use Wi-Fi settings on your devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wifi",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-wifi.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-wifi.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "abalwan",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-2dd229339d4b",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add and use wired networks settings on your devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/configure-wired-networks.md",
-          "title": "Add and use wired networks settings on your devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-wired-networks",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/configure-wired-networks.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/configure-wired-networks.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "wicale",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-718f32ac76b0",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use a custom device profile to create a Wi-Fi profile with a preshared key using Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/create-wifi-preshared-key.md",
-          "title": "Use a custom device profile to create a Wi-Fi profile with a preshared key using Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/create-wifi-preshared-key",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/create-wifi-preshared-key.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/create-wifi-preshared-key.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "abalwan",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-4395d2e2cac3",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Import Wi-Fi settings for Windows devices in Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/import-wifi-settings-windows.md",
-          "title": "Import Wi-Fi settings for Windows devices in Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/import-wifi-settings-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/import-wifi-settings-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/import-wifi-settings-windows.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "abalwan",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-a843fc91403a",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Step 11 - Create an email device profile for iOS/iPadOS in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/quickstart-email-profile.md",
-          "title": "Step 11 - Create an email device profile for iOS/iPadOS in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/quickstart-email-profile",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/quickstart-email-profile.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/quickstart-email-profile.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "beflamm",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6fbddab67897",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add VPN settings to Apple devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/ref-vpn-settings-apple.md",
-          "title": "Add VPN settings to Apple devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-vpn-settings-apple",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/ref-vpn-settings-apple.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/ref-vpn-settings-apple.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "beflamm",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-2d0bfe4de33e",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Wi-Fi settings to Apple devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "Device Configuration",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/device-configuration/templates/ref-wifi-settings-apple.md",
-          "title": "Add Wi-Fi settings to Apple devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/ref-wifi-settings-apple",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/device-configuration/templates/ref-wifi-settings-apple.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/device-configuration/templates/ref-wifi-settings-apple.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "wicale",
-          "after": null,
           "first_captured": false
         }
       ],
