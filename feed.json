@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T02:42:46.458288Z",
-  "latest_commit_at": "2026-12-11T02:41:57Z",
+  "generated_at": "2026-12-11T20:35:09.904303Z",
+  "latest_commit_at": "2026-12-11T20:34:27Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,152 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11157,
+  "total_updates": 11160,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "51368505af40-44653ea23525",
+      "observed_at": "2026-12-11T20:34:27Z",
+      "observed_date": "2026-12-11",
+      "commit_sha": "51368505af40abcbd15b9d430e26794792905d3d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/51368505af40abcbd15b9d430e26794792905d3d",
+      "title": "What's new in version 2609 of Configuration Manager current branch",
+      "summary": "The captured documentation changed in “Cloud management gateway”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Core",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Update 2609 for Configuration Manager current branch is available as an in-console update. Apply this update on sites that run version 2503 or later.\nAs of October 26, 2026, version 2609 is globally available for all customers to install.",
+      "after": "Update 2609 for Configuration Manager current branch is delivered as an in-console update. Apply this update on sites that run version 2503 or later.\nThe original generally available version 2609 update was released on October 26, 2026, and unpublished on November 11, 2026. The replacement update was released on December 11, 2026.\n\n### Blocking prerequisite check for CMG enhanced security\n\nA new upgrade prerequisite check requires **CMG enhanced security** to be enabled for existing cloud management gateways (CMGs). If enhanced security isn't enabled, the check blocks the upgrade.\n\nBefore upgrading, in the Configuration Manager console, go to **Administration** &gt; **Cloud Services** &gt; **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check.\n\nThe workflow uses managed identities and the server app to access the CMG's Azure Storage account instead of storage account keys. For background, see [CMG enhanced security option](whats-new-in-version-2409.md#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](../../servers/deploy/install/release-notes.md#cmg-shared-key-access-changes).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/core/plan-design/changes/whats-new-version-2609.md",
+          "title": "What's new in version 2609 of Configuration Manager current branch",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-version-2609",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/8bf9024dfa8d7a8ea7352597766b595a68165718/intune/configmgr/core/plan-design/changes/whats-new-version-2609.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/51368505af40abcbd15b9d430e26794792905d3d/intune/configmgr/core/plan-design/changes/whats-new-version-2609.md"
+        }
+      ],
+      "lines_added": 11,
+      "lines_removed": 3,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-05T00:00:00Z",
+          "after": "2026-11-29T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "51368505af40-91c73d969e23",
+      "observed_at": "2026-12-11T20:34:27Z",
+      "observed_date": "2026-12-11",
+      "commit_sha": "51368505af40abcbd15b9d430e26794792905d3d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/51368505af40abcbd15b9d430e26794792905d3d",
+      "title": "Release notes for Configuration Manager",
+      "summary": "The captured documentation changed in “OS deployment; Content management”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Core",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The source distribution point's IIS log records HTTP status `403.7`. **DataTransferService.log** and, for pull-distribution points, **PullDP.log** can record error `0x80190193`. Not all downloads are affected; connections that have already negotiated a valid client certificate might succeed.",
+      "after": "This issue is fixed in the replacement version 2609 update released on December 11, 2026 (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`). For more information, see [KB2377842](../../../../hotfix/2609/2377842.md#additional-fixes-and-changes-in-the-december-11-2026-release).\n\nThe source distribution point's IIS log records HTTP status `403.7`. Not all downloads are affected; connections that have already negotiated a valid client certificate might succeed.\n\n**DataTransferService.log** can record entries similar to the following:\n\n```text\nHttpRequestResponse HRESULT=87d0027e\nGetDirectoryList_HTTP Error sending DAV request. HTTP code 403, status 'Forbidden'\nGetDirectoryList_HTTP GetDirectoryList_HTTP('https://dp.contoso.com:443/SMS_DP_SMSPKG$/Content_<content-id>.1') failed with code 0x87d0027e.\n```\n\nThis issue is fixed in the replacement version 2609 update released on December 11, 2026 (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`). For more information, see [KB2377842](../../../../hotfix/2609/2377842.md#additional-fixes-and-changes-in-the-december-11-2026-release).\nThis issue is fixed in the replacement version 2609 update released on December 11, 2026 (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`). For more information, see [KB2377842](../../../../hotfix/2609/2377842.md#additional-fixes-and-changes-in-the-december-11-2026-release).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/core/servers/deploy/install/release-notes.md",
+          "title": "Release notes for Configuration Manager",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/servers/deploy/install/release-notes",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/8bf9024dfa8d7a8ea7352597766b595a68165718/intune/configmgr/core/servers/deploy/install/release-notes.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/51368505af40abcbd15b9d430e26794792905d3d/intune/configmgr/core/servers/deploy/install/release-notes.md"
+        }
+      ],
+      "lines_added": 16,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-16T00:00:00Z",
+          "after": "2026-11-29T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "51368505af40-73a866a2a2ed",
+      "observed_at": "2026-12-11T20:34:27Z",
+      "observed_date": "2026-12-11",
+      "commit_sha": "51368505af40abcbd15b9d430e26794792905d3d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/51368505af40abcbd15b9d430e26794792905d3d",
+      "title": "Summary of changes in Configuration Manager current branch, version 2609",
+      "summary": "The captured documentation changed in “Additional fixes and changes in the December 11, 2026 release; Issues that are fixed”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> As of November 11, 2026, the Configuration Manager version 2609 update (package GUID: `8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC`) has been unpublished due to an issue that might unexpectedly remove discovery data for Active Directory (AD) groups and Microsoft Entra ID groups when **Microsoft Entra ID Group Discovery** is enabled. This can subsequently cause members to be removed from collections whose membership rules are based on these groups. A new version 2609 update will be released at a later date.\n| November 11, 2026 | Version 2609 was unpublished due to a group discovery issue that can affect collection membership. |\n| October 26, 2026 | Version 2609 became globally available for all customers to install. |",
+      "after": "> The original generally available Configuration Manager version 2609 update (package GUID: `8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC`), released on October 26, 2026, was unpublished on November 11, 2026, due to an issue that might unexpectedly remove discovery data for Active Directory (AD) groups and Microsoft Entra ID groups when **Microsoft Entra ID Group Discovery** is enabled. This can subsequently cause members to be removed from collections whose membership rules are based on these groups.\n>\n> The replacement update (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`) was released on December 11, 2026.\n## Additional fixes and changes in the December 11, 2026 release\n\nThe December 11, 2026 release fixes issues introduced in the original generally available version 2609 update. It also includes security improvements and a new CMG enhanced security prerequisite check. Fixes carried forward from the original version 2609 release are listed separately below.\n\n### Microsoft Entra user group discovery removes Active Directory group relationships\n\nA full [Microsoft Entra user group discovery](../../core/servers/deploy/configure/about-discovery-methods.md#bkmk_azuregroupdisco) cycle might remove Active Directory user-group relationships from the Configuration Manager database. User collections with query-based membership rules that depend on Active Directory group membership might lose some or all members after collection evaluation. Deployments targeted to these collections might no longer reach the intended users.\n\n### Security improvements\n\nSecurity fixes address the SMS Provider, inventory, SMS Database Monitor, software updates, and management points.\n\n### Blocking prerequisite check for CMG enhanced security\n\nA new upgrade prerequisite check requires **CMG enhanced s\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2609/2377842.md",
+          "title": "Summary of changes in Configuration Manager current branch, version 2609",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/2377842",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/8bf9024dfa8d7a8ea7352597766b595a68165718/intune/configmgr/hotfix/2609/2377842.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/51368505af40abcbd15b9d430e26794792905d3d/intune/configmgr/hotfix/2609/2377842.md"
+        }
+      ],
+      "lines_added": 75,
+      "lines_removed": 4,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-11T00:00:00Z",
+          "after": "2026-11-29T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "8bf9024dfa8d-e231cd0cf806",
       "observed_at": "2026-12-11T02:41:57Z",
@@ -28577,151 +28718,6 @@
           "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/troubleshoot-win32",
           "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/troubleshoot-win32.md",
           "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/troubleshoot-win32.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-3f3cc538d920",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Guided Update Supersedence for Enterprise App Management",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/update-enterprise-supersedence.md",
-          "title": "Guided Update Supersedence for Enterprise App Management",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/update-enterprise-supersedence",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/update-enterprise-supersedence.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/update-enterprise-supersedence.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "nicolezhao",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-74f6c82eb378",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Win32 app management in Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/win32.md",
-          "title": "Win32 app management in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/win32",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/win32.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/win32.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-a0f7e5281538",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Microsoft Edge Management",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Configuration Manager",
-      "area": "Apps",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/configmgr/apps/deploy-use/deploy-edge.md",
-          "title": "Microsoft Edge Management",
-          "url": "https://learn.microsoft.com/en-us/intune/configmgr/apps/deploy-use/deploy-edge",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/configmgr/apps/deploy-use/deploy-edge.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/configmgr/apps/deploy-use/deploy-edge.md"
         }
       ],
       "lines_added": 2,
