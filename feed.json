@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T02:39:30.918058Z",
-  "latest_commit_at": "2026-12-12T02:38:53Z",
+  "generated_at": "2026-12-12T14:32:29.182154Z",
+  "latest_commit_at": "2026-12-12T14:32:01Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,245 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11161,
+  "total_updates": 11166,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "490b92bda154-1a6e01838e96",
+      "observed_at": "2026-12-12T14:32:01Z",
+      "observed_date": "2026-12-12",
+      "commit_sha": "490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "title": "Use certificates for authentication in Microsoft Intune",
+      "summary": "The captured documentation changed in “Introduction to certificates with Intune; Intune supported certificates and usage”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Use certificates with Intune to authenticate your users to applications and corporate resources through VPN, Wi-Fi, or email profiles. When you use certificates to authenticate these connections, your end users don't need to enter usernames and passwords, which can make their access seamless. Certificates are also used for signing and encryption of email using S/MIME.\n- Authentication phase: The user's authenticity is checked to confirm the user is who they claim to be.\n- Authorization phase: The user is subjected to conditions for which a determination is made on whether the user should be given access.\nTypical use scenarios for certificates include:\n- Network authentication (for example, 802.1x) with device or user certs\n- With Imported PKCS, you can deploy the same certificate that you've exported from a source, like an email server, to multiple recipients. This shared certificate is useful to ensure all your users or devices can then decrypt emails that were encrypted by that certificate.\nIn addition to the three certificate types and provisioning methods, you need a trusted root certificate from a trusted Certification Authority (CA). The CA can be an on-premises Microsoft Certification Authority, or a [third-party Certification Authority](third-party-ca-scep.md). The trusted root certificate establishes a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued. To deploy this certificate, you use the *trusted certificate* profile, and deploy it to the same devices and users that receive the certificate profiles for SCEP, PKCS, and imported PKCS.\nThe following comparisons aren't comprehensive but intended to help distinguish the use of the different certificate profile types.\n| PKCS imported certificate | Deploys\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Use certificates with Intune to authenticate your users to applications and corporate resources through VPN, Wi-Fi, or email profiles. When you use certificates to authenticate these connections, your end users don't need to enter usernames and passwords, which can make their access seamless. Certificates are also used for signing and encryption of email by using S/MIME.\n- Authentication phase: Check to confirm the user is who they claim to be.\n- Authorization phase: Determine whether the user should be given access.\nTypical scenarios for certificates include:\n- Network authentication, for example, 802.1x, with device or user certs\n- With Imported PKCS, you can deploy the same certificate that you exported from a source, like an email server, to multiple recipients. This shared certificate is useful to ensure that all your users or devices can then decrypt emails that were encrypted by that certificate.\nIn addition to the three certificate types and provisioning methods, you need a trusted root certificate from a trusted Certification Authority (CA). The CA can be an on-premises Microsoft Certification Authority, or a [third-party Certification Authority](third-party-ca-scep.md). The trusted root certificate establishes a trust from the device to your root or intermediate (issuing) CA from which the other certificates are issued. To deploy this certificate, use the *trusted certificate* profile. Deploy it to the same devices and users that receive the certificate profiles for SCEP, PKCS, and imported PKCS.\n\nThe following comparisons aren't comprehensive. Use them to help distinguish the use of the different certificate profile types.\n| PKCS imported certificate | Deploys a single certificate to multiple devices and users, which supports scenarios like S/MIME signing and\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/certificates/overview.md",
+          "title": "Use certificates for authentication in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/certificates/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/41ca7b7aee3eb15807f29bc3501f18b71fb46ad0/intune/fundamentals/certificates/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/fundamentals/certificates/overview.md"
+        }
+      ],
+      "lines_added": 17,
+      "lines_removed": 21,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn about Microsoft Intune's support for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS) certificates.",
+          "after": "Learn about Microsoft Intunes support for Simple Certificate Enrollment Protocol (SCEP), Public Key Cryptography Standards (PKCS) certificates.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-10-04T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "490b92bda154-b508cacc18fa",
+      "observed_at": "2026-12-12T14:32:01Z",
+      "observed_date": "2026-12-12",
+      "commit_sha": "490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "title": "Step 3 – Plan for compliance policies",
+      "summary": "The captured documentation changed in “Level 1 - Minimal device compliance; Level 2 - Enhanced device compliance settings”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "If you're not yet familiar with compliance policies, see [Compliance overview](../device-security/compliance/overview.md).\n- Identify a device that might be ready for retirement should it remain out of compliance for an extended time. When you're planning for and deploying your compliance policies, it can help to approach compliance policies through our recommendations through different levels. We recommend starting with the minimal compliance settings, which are common to most or all platforms, and then expanding by adding more advanced configurations and integrations that provide more capabilities.\n- **Level 1** – [**Minimal device compliance**](#level-1---minimal-device-compliance). This category includes configurations that we recommend all tenants have in place.\n- **Level 2** – [**Enhanced device compliance settings**](#level-2---enhanced-device-compliance-settings). These include common device configurations such as encryption, or system level file protections.\n- **Level 3** – [**Advanced device compliance configurations**](#level-3---advanced-device-compliance-configurations). High level recommendations include configurations that require deeper integration with other products, such as Microsoft Entra Conditional Access.\nGenerally, our recommendations place settings that are considered key configurations that are common across platforms at the minimal compliance level, providing a strong return for your investment. Settings listed for at higher levels can involve more complexity, such as settings that require integration of third-party products. Be sure to review all the range recommendations and be ready to adjust your own deployment plan to fit your organization's needs and expectations.\n- *Compliance policy settings* – Tenant-wide settings that affect how the\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "If you're unfamiliar with compliance policies, see [Compliance overview](../device-security/compliance/overview.md).\n- Identify a device that might be ready for retirement should it remain out of compliance for an extended time.\n\nWhen you're planning for and deploying your compliance policies, it can help to approach compliance policies through our recommendations through different levels. We recommend starting with the minimal compliance settings, which are common to most or all platforms, and then expanding by adding more advanced configurations and integrations that provide more capabilities.\n- **Level 1** – [Minimal device compliance](#level-1---minimal-device-compliance). This category includes configurations that we recommend all tenants have in place.\n- **Level 2** – [Enhanced device compliance settings](#level-2---enhanced-device-compliance-settings). These include common device configurations such as encryption, or system level file protections.\n- **Level 3** – [Advanced device compliance configurations](#level-3---advanced-device-compliance-configurations). High level recommendations include configurations that require deeper integration with other products, such as Microsoft Entra Conditional Access.\nGenerally, our recommendations place settings that are considered key configurations that are common across platforms at the minimal compliance level. This approach provides a strong return for your investment. Settings listed for at higher levels can involve more complexity, such as settings that require integration of third-party products. Be sure to review all the range recommendations and be ready to adjust your own deployment plan to fit your organization's needs and expectations.\n- *Compliance policy settings*. Tenant-wide settings that affect how the Intun\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/deploy-compliance-step-3.md",
+          "title": "Step 3 – Plan for compliance policies",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/deploy-compliance-step-3",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/41ca7b7aee3eb15807f29bc3501f18b71fb46ad0/intune/fundamentals/deploy-compliance-step-3.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/fundamentals/deploy-compliance-step-3.md"
+        }
+      ],
+      "lines_added": 32,
+      "lines_removed": 29,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Description for configuring compliance policies",
+          "after": "Intune compliance policies help protect organizational data. Learn to plan minimal, enhanced, and advanced device compliance settings for your deployment.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2023-11-22T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "490b92bda154-d9aef48e5d75",
+      "observed_at": "2026-12-12T14:32:01Z",
+      "observed_date": "2026-12-12",
+      "commit_sha": "490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "title": "Step 2 - Add, Configure, and Protect Apps with Intune",
+      "summary": "The captured documentation changed in “MAM configurations; Add apps to Intune”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Managing applications on devices in your organization is a central part to a secure and productive enterprise ecosystem. You can use Microsoft Intune to manage the apps that your company's workforce uses. By managing apps, you help control which apps your company uses, as well as the configuration and protection of the apps. This functionality is called mobile application management (MAM). MAM in Intune is designed to protect organization data at the application level, including custom apps and store apps. App management can be used on organization-owned devices and personal devices. When it is used with personal devices, only organization-related access and data is managed. This type of app management is called MAM without enrollment, or from an end-user perspective, bring your own device (BYOD).\nWhen apps are used without restrictions, company and personal data can get intermingled. Company data can end up in locations like personal storage or transferred to apps beyond your purview and result in data loss. One of the primary reasons to use either **MAM without device enrollment** or **Intune MDM + MAM** is to help protect your organization's data.\n- **[MAM without device management](#mam-without-device-management)**\n- **[MAM with device management](#mam-with-device-management)**\nThis configuration allows your organization's apps to be managed by Intune, but doesn't enroll the devices to be managed by Intune. This configuration is commonly referred to as **MAM without device enrollment**. IT administrators can manage apps using MAM by using Intune configuration and protection policies on devices not enrolled with Intune mobile-device management (MDM).\nMobile Application Management (MAM) is ideal to help protect organization data on mobile devices used by members of yo\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Managing applications on devices in your organization is a central part of a secure and productive enterprise ecosystem. You can use Microsoft Intune to manage the apps that your company's workforce uses. By managing apps, you help control which apps your company uses and the configuration and protection of the apps. This functionality is called *mobile application management* (MAM).\n\nMAM in Intune is designed to protect organization data at the application level, including custom apps and store apps. App management can be used on organization-owned devices and personal devices. When it's used with personal devices, only organization-related access and data is managed. This type of app management is called *MAM without enrollment*, or from an end-user perspective, bring your own device (BYOD).\nWhen apps are used without restrictions, company and personal data can get intermingled. Company data can end up in locations like personal storage or transferred to apps beyond your purview and result in data loss. One of the primary reasons to use either *MAM without device enrollment* or *Intune MDM + MAM* is to help protect your organization's data.\n- [MAM without device management](#mam-without-device-management)\n- [MAM with device management](#mam-with-device-management)\nThis configuration allows Intune to manage your organization's apps but doesn't enroll the devices. This configuration is commonly referred to as *MAM without device enrollment*. IT administrators can manage apps by using MAM through Intune configuration and protection policies on devices that aren't enrolled with Intune mobile-device management (MDM).\nMobile Application Management (MAM) is ideal to help protect organization data on mobile devices that members of your organization use for both personal and w\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/deploy-protect-apps-step-2.md",
+          "title": "Step 2 - Add, Configure, and Protect Apps with Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/deploy-protect-apps-step-2",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/41ca7b7aee3eb15807f29bc3501f18b71fb46ad0/intune/fundamentals/deploy-protect-apps-step-2.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/fundamentals/deploy-protect-apps-step-2.md"
+        }
+      ],
+      "lines_added": 88,
+      "lines_removed": 76,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Add, configure, and protect apps with Intune.",
+          "after": "Intune app management helps you add, configure, and protect apps that access organization data. Learn how MAM and app protection policies prevent data loss.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-04-16T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "490b92bda154-f54c99ad35b4",
+      "observed_at": "2026-12-12T14:32:01Z",
+      "observed_date": "2026-12-12",
+      "commit_sha": "490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "title": "Deployment guide: Manage Android devices in Microsoft Intune",
+      "summary": "The captured documentation changed in “Prerequisites; Create compliance rules”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Before you begin, complete these prerequisites to enable Android device management in Intune. For more detailed information about how to set up, onboard, or move to Intune, see the [Intune setup deployment guide](setup-migration.md).\nUse compliance policies to define the rules and conditions that users and devices should meet to access your organization's protected resources. You can also create Conditional Access policies, which work alongside your device compliance results to block access to resources from noncompliant devices. For a detailed explanation about compliance policies and how to get started, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview.md).\n| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth.md) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2. For example, you can block apps that use basic and form-based authentication. Before you block any access, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things (like meeting room calendar kiosks) you forgot about or are unaware of. |\nUse Microsoft Intune to enable or disable settings and features on devices. To configure and enforce these settings, create a device profile and then assign the profile to groups in your organization. Devices receive the profile once they enroll.\n| [Use PKCS certificates with Intune](../device-configuration/certificates/pkcs-profiles.md) | Configure required in\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Before you begin, complete these prerequisites to enable Android device management in Intune. For more information, see [the Intune setup deployment guide](setup-migration.md).\nUse compliance policies to define the rules and conditions that users and devices should meet to access your organization's protected resources. You can also create Conditional Access policies, which work alongside your device compliance results to block access to resources from noncompliant devices. For more information, see [Use compliance policies to set rules for devices you manage with Intune](../device-security/compliance/overview.md).\n| [Block access to apps that don't use modern authentication](../device-security/conditional-access-integration/block-no-modern-auth.md) | Create an app-based Conditional Access policy to block apps that use authentication methods other than OAuth2. For example, you can block apps that use basic and form-based authentication. Before you block any access, sign in to Microsoft Entra ID and review the [authentication methods activity report](https://learn.microsoft.com/en-us/azure/active-directory/authentication/howto-authentication-methods-activity) to see if users are using basic authentication to access essential things, like meeting room calendar kiosks, you forgot about or are unaware of. |\nUse Microsoft Intune to enable or disable settings and features on devices. To configure and enforce these settings, create a device profile and then assign the profile to groups in your organization. Devices receive the profile when they enroll.\n| [Use PKCS certificates with Intune](../device-configuration/certificates/pkcs-profiles.md) | Configure required infrastructure, such as on-premises certificate connectors, export a PKCS certificate, and add the certificate to\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/platform-guide-android.md",
+          "title": "Deployment guide: Manage Android devices in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-android",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/41ca7b7aee3eb15807f29bc3501f18b71fb46ad0/intune/fundamentals/platform-guide-android.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/fundamentals/platform-guide-android.md"
+        }
+      ],
+      "lines_added": 16,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn the recommended processes to manage Android devices in Microsoft Intune.",
+          "after": "Manage Android devices in Microsoft Intune with this deployment guide. Set up enrollment, compliance rules, apps, and security policies.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-04-15T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "490b92bda154-c95dfff99a15",
+      "observed_at": "2026-12-12T14:32:01Z",
+      "observed_date": "2026-12-12",
+      "commit_sha": "490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38",
+      "title": "Deployment guide: Manage devices running Windows",
+      "summary": "The captured documentation changed in “Step 1: Prerequisites; Step 3: Create compliance policies”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "This guide describes how to protect and manage Windows apps and endpoints using Microsoft Intune, and includes our setup recommendations and resources from prerequisites to enrollment.\nFor each section in this guide, review the associated tasks. Some tasks are required and some, like setting up Microsoft Entra Conditional Access, are optional. Select the provided links in each section to go to our recommended help docs on Microsoft Learn, where you can find more detailed information and how-to instructions.\nWe recommend you use the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.\nFor more information on the built-in roles and what they can do, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview.md) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles.md).\nUse compliance policies to ensure that devices accessing your data are secure and meet your organization's standards. The final stage of the enrollment process is the compliance evaluation, which verifies that the settings on the device meet your policies. Device users must resolve all compliance issues to get access to protected resources. Intune marks devices that fall short of compliance requirements as *noncompliant* and takes additional action (such as sending the user a notification, restricting access, or wiping the device) according to your *action for noncompliance* configurations.\n> [!TIP]\n>\n> For an overview of device compliance policies, see [Compliance overview](../device-security/compliance/overview.md#device-compliance-policies).\n| [Block access to apps that don't use modern authentication](.\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "This guide describes how to protect and manage Windows apps and endpoints by using Microsoft Intune. It includes setup recommendations and resources from prerequisites to enrollment.\nFor each section in this guide, review the associated tasks. Some tasks are required and some, like setting up Microsoft Entra Conditional Access, are optional. Follow the links in each section to see recommended help articles on Microsoft Learn, where you can find more detailed information and how-to instructions.\nUse the least privileged role that's needed to complete tasks. For example, the least privileged role that can complete device enrollment tasks is the built-in **Policy and Profile Manager** Intune role.\nFor more information about the built-in roles and what they can do, see [Role-based access control (RBAC) with Intune](role-based-access-control/overview.md) and [Built-in role permissions for Intune](role-based-access-control/ref-built-in-roles.md).\nUse compliance policies to ensure that devices accessing your data are secure and meet your organization's standards. The final stage of the enrollment process is the compliance evaluation, which verifies that the settings on the device meet your policies. Device users must resolve all compliance issues to get access to protected resources.\n\nIntune marks devices that fall short of compliance requirements as *noncompliant* and takes additional action, such as sending the user a notification, restricting access, or wiping the device, according to your *action for noncompliance* configurations.\nFor an overview of device compliance policies, see [Compliance overview](../device-security/compliance/overview.md#device-compliance-policies).\n| [Block access to apps that don't use modern authentication](../device-security/conditional-access-in\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/platform-guide-windows.md",
+          "title": "Deployment guide: Manage devices running Windows",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/platform-guide-windows",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/41ca7b7aee3eb15807f29bc3501f18b71fb46ad0/intune/fundamentals/platform-guide-windows.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/fundamentals/platform-guide-windows.md"
+        }
+      ],
+      "lines_added": 36,
+      "lines_removed": 35,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Use our platform deployment guide to set up Windows device management in Microsoft Intune.",
+          "after": "Windows endpoint management in Intune made simple. Plan your rollout, enforce Conditional Access, and enroll devices with Autopilot.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-11T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "41ca7b7aee3e-3747e14b8798",
       "observed_at": "2026-12-12T02:38:53Z",
@@ -28476,250 +28710,6 @@
           "label": "Microsoft owner",
           "before": "acabello",
           "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-209800f8ade2",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use iOS App Provisioning Profiles to Prevent Your Apps From Expiring",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/manage-provisioning-profiles-ios.md",
-          "title": "Use iOS App Provisioning Profiles to Prevent Your Apps From Expiring",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-provisioning-profiles-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/manage-provisioning-profiles-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/manage-provisioning-profiles-ios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-ce099e2c3324",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Manage Volume-Purchased Apps and Books with Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/manage-volume-purchased.md",
-          "title": "Manage Volume-Purchased Apps and Books with Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-volume-purchased",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/manage-volume-purchased.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/manage-volume-purchased.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-937f880d8c57",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "How to Manage iOS and macOS Apps Purchased Through Apple Business Manager with Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS",
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/manage-vpp-apple.md",
-          "title": "How to Manage iOS and macOS Apps Purchased Through Apple Business Manager with Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-vpp-apple",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/manage-vpp-apple.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/manage-vpp-apple.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-42add675cfc9",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Microsoft Intune Management Agent for macOS",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/management-agent-macos.md",
-          "title": "Microsoft Intune Management Agent for macOS",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/management-agent-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/management-agent-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/management-agent-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-2840c6881270",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Step 8 - Add and assign an app in Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/quickstart-add-assign.md",
-          "title": "Step 8 - Add and assign an app in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/quickstart-add-assign",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/quickstart-add-assign.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/quickstart-add-assign.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
           "first_captured": false
         }
       ],
