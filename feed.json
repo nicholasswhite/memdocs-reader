@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T14:32:29.182154Z",
-  "latest_commit_at": "2026-12-12T14:32:01Z",
+  "generated_at": "2026-12-14T20:33:35.327832Z",
+  "latest_commit_at": "2026-12-14T20:33:07Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,471 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11166,
+  "total_updates": 11174,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "23e8bdd024ef-98be0a8e4db1",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Set up Intune enrollment of Android Enterprise corporate-owned devices with work profile",
+      "summary": "The captured documentation changed in “Device requirements; Set up Android Enterprise corporate-owned work profile device management”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> - [Set the mobile device management (MDM) authority to Microsoft Intune](../../fundamentals/setup-mdm-authority.md). You only need to do this once, when you're first setting up Intune for mobile device management.\n> - Tokens for corporate-owned devices with a work profile will not expire automatically. If an admin decides to revoke a token, the profile associated with it will not be displayed in **Devices** &gt; **By platform** &gt; **Android** &gt; **Device onboarding** &gt; **Enrollment** &gt; **Corporate-owned devices with work profile**. To see all profiles associated with both active and inactive tokens, click on **Filter** and check the boxes for both \"Active\" and \"Inactive\" policy states.\n   - **Description**: Enter a description for the profile. This setting is optional, but recommended.\n   - **Token type**: Choose the type of token you want to use to enroll devices. For more information, see [Token types](#token-types) in this article. Your options:\n8. Optionally, select where to group devices at enrollment time. Select **Search by group name**. Then find and select a static Microsoft Entra device group. For information about how to create a device group to use for grouping, see [Set up enrollment time grouping](../setup-time-grouping.md).\n      You can use the following strings to create your naming template. Intune replaces the strings with device-specific values.\n      - {{SERIAL}} for the device's serial number.\n      - {{SERIALLAST4DIGITS}} for the last 4 digits of the device’s serial number.\n      - {{DEVICETYPE}} for the device type. Example: *AndroidForWork*\n      - {{ENROLLMENTDATETIME}} for the date and time of enrollment.\n      - {{UPNPREFIX}} for the user's first name. Example: *Eric*, when device is user affiliated.\n      - {{USERNAME}} for the u\n[Excerpt shortened — open the full change for the rest.]",
+      "after": ">\n> - [Set the mobile device management (MDM) authority to Microsoft Intune](../../fundamentals/setup-mdm-authority.md). You only need to do this once, when you first set up Intune for mobile device management.\n> - Tokens for corporate-owned devices with a work profile don't expire automatically. If an admin decides to revoke a token, the profile associated with it isn't displayed in **Devices** &gt; **By platform** &gt; **Android** &gt; **Device onboarding** &gt; **Enrollment** &gt; **Corporate-owned devices with work profile**. To see all profiles associated with both active and inactive tokens, select **Filter** and select both **Active** and **Inactive** policy states.\n   - **Description**: Enter a description for the profile.\n   - **Token type**: Choose the type of token you want to use to enroll devices. For more information, see [Token types](#token-types). Your options:\n8. Optionally, select where to group devices at enrollment time. Select **Search by group name**. Then find and select a static Microsoft Entra device group. For more, see [Set up enrollment time grouping](../setup-time-grouping.md).\n         You can use the following strings to create your naming template. Intune replaces the strings with device-specific values.\n         - {{SERIAL}} for the device's serial number.\n         - {{SERIALLAST4DIGITS}} for the last 4 digits of the device’s serial number.\n         - {{DEVICETYPE}} for the device type. Example: *AndroidForWork*\n         - {{ENROLLMENTDATETIME}} for the date and time of enrollment.\n         - {{UPNPREFIX}} for the user's first name. Example: *Eric*, when device is user affiliated.\n         - {{USERNAME}} for the user's username when the device is user affiliated. Example: *EricSolomon*\n         - {{RAND:x}} for a random string of number\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/android/setup-corporate-work-profile.md",
+          "title": "Set up Intune enrollment of Android Enterprise corporate-owned devices with work profile",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-corporate-work-profile",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/device-enrollment/android/setup-corporate-work-profile.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/device-enrollment/android/setup-corporate-work-profile.md"
+        }
+      ],
+      "lines_added": 31,
+      "lines_removed": 23,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Set up Android Enterprise work profile for corporate-owned devices enrolling in Microsoft Intune.",
+          "after": "Enroll corporate-owned Android devices with a work profile in Intune. Create enrollment profiles, manage tokens, and build dynamic device groups.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-12T00:00:00Z",
+          "after": "2026-12-04T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-cee21eadb7ad",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Enroll devices in Microsoft Intune with Samsung Knox Mobile Enrollment",
+      "summary": "The captured documentation changed in “Create profile; Upload devices”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Use Samsung Knox Mobile Enrollment as a tool to bulk enroll enterprise devices in Microsoft Intune. Knox Mobile Enrollment enables device enrollment to happen straight out-of-the-box after you turn on the device. Enrollment is supported for the following Android Enterprise device types:\n`{\"com.google.android.apps.work.clouddpc.EXTRA_ENROLLMENT_TOKEN\": \"enter Intune enrollment token string\"}`\nAdd your enrollment token to the string where indicated. Additionally, configure these device settings in the profile:\nAssign your profile to Android devices uploaded in the Knox Admin Portal. Supported upload methods include:\n- Knox Deployment App: You don't need to work with a reseller to upload devices in the Knox Deployment App. We recommend using the app for enrolling existing devices that were previously set up in Knox Mobile Enrollment. You can use Bluetooth or NFC to add devices to the Knox Admin Portal.\n## Resources\n\nFor more information about Knox Mobile Enrollment setup and requirements, see:",
+      "after": "Use Samsung Knox Mobile Enrollment to bulk enroll enterprise devices in Intune. Knox Mobile Enrollment enables device enrollment to happen straight out-of-the-box after you turn on the device. Enrollment is supported for the following Android Enterprise device types:\n```json\n{\"com.google.android.apps.work.clouddpc.EXTRA_ENROLLMENT_TOKEN\": \"enter Intune enrollment token string\"}\n```\nAdd your enrollment token to the string where indicated. Also, configure these device settings in the profile:\nAssign your profile to Android devices you upload in the Knox Admin Portal. Supported upload methods include:\n- Knox Deployment App: You don't need to work with a reseller to upload devices in the Knox Deployment App. Use the app to enroll existing devices that you previously set up in Knox Mobile Enrollment. Use Bluetooth or NFC to add devices to the Knox Admin Portal.\n## Related content",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/android/setup-samsung-knox-mobile.md",
+          "title": "Enroll devices in Microsoft Intune with Samsung Knox Mobile Enrollment",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/android/setup-samsung-knox-mobile",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/device-enrollment/android/setup-samsung-knox-mobile.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/device-enrollment/android/setup-samsung-knox-mobile.md"
+        }
+      ],
+      "lines_added": 11,
+      "lines_removed": 10,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn how to enroll Android devices in Microsoft Intune with the Knox Mobile Enrollment tool.",
+          "after": "Samsung Knox Mobile Enrollment lets you bulk enroll Android devices in Microsoft Intune right out of the box. Learn how to set up your profile and upload devices.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2023-12-01T00:00:00Z",
+          "after": "2026-12-04T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-f8645a0281a0",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Overview of shared device solutions for iOS/iPadOS",
+      "summary": "The captured documentation changed in “Compare solutions; Recommended iOS/iPadOS shared device strategy”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> Shared device mode for iOS/iPadOS isn't currently available for GCC High tenants.\nShared devices are organization-owned multi-user devices. These devices can be special-purpose or multi-purpose as needed in each environment. Shared devices enable front-line workers in healthcare, hospitality, retail, manufacturing, and other industries to access critical applications and tools essential to their role in the organization. In education, shared devices are used as learning aids or test-taking devices in classrooms.\nThe following table captures the key differences between the two available shared devices solutions on iOS/iPadOS. Review this to select the most appropriate iOS/iPadOS shared device strategy for your organization.\n| Microsoft Entra federation with Apple Business or School Manager | Required. This enables users to sign in using their Microsoft Entra username and password. | Not required |\n| Managed Apple ID | Microsoft Entra federation automatically creates Managed Apple ID when user signs in on Shared iPad for the first time. If Microsoft Entra federation isn't set up, Managed Apple IDs can be created manually in Apple Business or School Manager and shared with users for signing in. | Not required |\n| Device provisioning | Shared iPad can be enabled on iPads enrolled using Automated Device Enrollment without user affinity. | Shared Device Mode can be configured on devices enrolling using Automated Device Enrollment without user affinity. For more information, see [Microsoft Entra shared device mode for iOS devices](https://learn.microsoft.com/en-us/azure/active-directory/develop/msal-ios-shared-devices#use-intune-to-enable-shared-device-mode--sso-extension). |\n| Temporary session without signing in | Temporary sessions that don't require a Managed Apple ID or\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "> Shared device mode for iOS and iPadOS isn't currently available for GCC High tenants.\nShared devices are organization-owned multiple user devices. These devices can be special purpose or multipurpose as needed in each environment. Shared devices enable front-line workers in healthcare, hospitality, retail, manufacturing, and other industries to access critical applications and tools essential to their role in the organization. In education, shared devices are used as learning aids or test-taking devices in classrooms.\nThe following table captures the key differences between the two available shared devices solutions on iOS and iPadOS. Review this information to select the most appropriate iOS and iPadOS shared device strategy for your organization.\n| Microsoft Entra federation with Apple Business or School Manager | Required. This federation enables users to sign in by using their Microsoft Entra username and password. | Not required |\n| Managed Apple ID | Entra federation automatically creates a Managed Apple ID when a user signs in on Shared iPad for the first time. If Entra federation isn't set up, create Managed Apple IDs manually in Apple Business or School Manager and share them with users for signing in. | Not required |\n| Device provisioning | Enable Shared iPad on iPads enrolled by using Automated Device Enrollment without user affinity. | Configure Shared Device Mode on devices enrolling by using Automated Device Enrollment without user affinity. For more information, see [Microsoft Entra shared device mode for iOS devices](https://learn.microsoft.com/en-us/azure/active-directory/develop/msal-ios-shared-devices#use-intune-to-enable-shared-device-mode--sso-extension). |\n| Temporary session without signing in | By default, allow temporary sessions that don't r\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/shared-device-solutions-ios.md",
+          "title": "Overview of shared device solutions for iOS/iPadOS",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/shared-device-solutions-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/device-enrollment/apple/shared-device-solutions-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/device-enrollment/apple/shared-device-solutions-ios.md"
+        }
+      ],
+      "lines_added": 20,
+      "lines_removed": 15,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn about Shared iOS and iPadOS devices.",
+          "after": "Shared iPad vs. Shared Device Mode in Microsoft Intune. Compare requirements, supported apps, and policies to pick the best iOS/iPadOS shared device strategy.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-09-16T00:00:00Z",
+          "after": "2026-12-04T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-a58acdc11e3f",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Overview of Apple User Enrollment in Microsoft Intune",
+      "summary": "The captured documentation changed in “Apple User Enrollment methods; Supported settings”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "You can utilize Apple User Enrollment to enroll and manage user-owned iOS/iPadOS devices in Microsoft Intune. *Apple User Enrollment* is an enrollment solution specifically for bring-your-own-device (BYOD) scenarios. It sets up the personal device so that work data is stored on a separate volume and in managed apps, away from the user's personal data and apps. Supervised mode isn't available with this enrollment type. As the admin, you get access to a limited but appropriate subset of Intune management options and restrictions to ensure that your organization's data stays safe.\n> Apple user enrollment with Company Portal has been deprecated as an enrollment option, and is no longer available for newly enrolled devices. Microsoft Intune product and technical support remains available to devices that already have the enrollment profile. For new enrollments, we recommend account-driven user enrollment.\n- Account driven user enrollment: Also referred to as *account-based enrollment*. The device user initiates enrollment by going to the **Settings** app &gt; **VPN &amp; Device Management** and adding their work or school account. After the device user approves device management, the enrollment profile silently installs, and Intune policies are applied.\n- User enrollment with Company Portal: Also referred to as *profile based enrollment*. The device user initiates enrollment by signing in to the Intune Company Portal app and following a series of screens and prompts. They are redirected from the app to Safari to download a preconfigured enrollment profile, and then go to the **Settings** app to install the profile.\n| Enrollment location | User is prompted to enroll device when they sign in to an app with their work account. Enrollment takes place within a single screen in the\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Use Apple User Enrollment to enroll and manage user-owned iOS and iPadOS devices in Intune. *Apple User Enrollment* is an enrollment solution specifically for bring-your-own-device (BYOD) scenarios. It sets up the personal device so that work data is stored on a separate volume and in managed apps, away from the user's personal data and apps. Supervised mode isn't available with this enrollment type. As the admin, you get access to a limited but appropriate subset of Intune management options and restrictions to ensure that your organization's data stays safe.\n> Apple user enrollment with Microsoft Intune Company Portal is deprecated as an enrollment option, and is no longer available for newly enrolled devices. Intune product and technical support remains available to devices that already have the enrollment profile. For new enrollments, use account-driven user enrollment.\n- Account driven user enrollment, also referred to as *account-based enrollment*. The device user initiates enrollment by going to the **Settings**, selecting **VPN &amp; Device Management**, and adding their work or school account. After the device user approves device management, the enrollment profile silently installs, and Intune policies are applied.\n- User enrollment with Company Portal, also referred to as *profile based enrollment*. The device user initiates enrollment by signing in to the Intune Company Portal app and following a series of screens and prompts. They are redirected from the app to Safari to download a preconfigured enrollment profile, and then go to the **Settings** app to install the profile.\n| Enrollment location | User is prompted to enroll device when they sign in to an app with their work account. Enrollment takes place in a single screen in the device settings app. | Use\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/user-enrollment-methods-ios.md",
+          "title": "Overview of Apple User Enrollment in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/user-enrollment-methods-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/device-enrollment/apple/user-enrollment-methods-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/device-enrollment/apple/user-enrollment-methods-ios.md"
+        }
+      ],
+      "lines_added": 19,
+      "lines_removed": 20,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-08-19T00:00:00Z",
+          "after": "2026-12-04T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-2c46ed86467e",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Create device platform restrictions",
+      "summary": "The captured documentation changed in “Requirements; Best practice - Windows Server platform restrictions”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "You can create a new device platform restriction policy in the Microsoft Intune admin center or use the default policy that's already available. You can have up to 25 device platform restriction policies.\n> To create device platform restrictions, you must be signed in as [**Intune Administrator**](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator), a role built-in to Microsoft Entra ID. This role can create, edit, delete, and reprioritize device platform restrictions.\n> Only [Windows Server Insider preview builds](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver) can be enrolled in Microsoft Intune. Server enrollment is not supported in production Intune environments.\n> This is prerelease software. Windows Server Insider Preview builds may be substantially modified before they are commercially released. These builds are for testing purposes only, and not for production use. Microsoft is not obligated to provide any support services for this preview software.\n    > If you apply scope tags to a restriction, only Intune users within scope can view and manage the policy. Only people in scope can view and reorder a restriction, or change its priority level. They can also see the relative priority of the restriction, even if they can't see all restrictions.\nYou can use assignment filters to include and exclude additional devices from certain group-targeted policies. Enrollment restrictions and ESP policies both support the use of assignment filters.\nFor example, you can use a filter to allow personal Windows devices to enroll while blocking devices that run a specific operating system SKU. To achieve this outcome, apply a preconfigured filter to your enrollment restriction assignm\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "You can create a new device platform restriction policy in the Intune admin center or use the default policy that's already available. You can have up to 25 device platform restriction policies.\n> To create device platform restrictions, sign in as [**Intune Administrator**](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/permissions-reference#intune-administrator), a role built-in to Microsoft Entra ID. This role can create, edit, delete, and reprioritize device platform restrictions.\n> Only [Windows Server Insider preview builds](https://www.microsoft.com/en-us/software-download/windowsinsiderpreviewserver) can enroll in Intune. Server enrollment isn't supported in production Intune environments.\n> This software is prerelease software. Windows Server Insider Preview builds might be substantially modified before they're commercially released. These builds are for testing purposes only, and not for production use. Microsoft isn't obligated to provide any support services for this preview software.\n    > If you apply scope tags to a restriction, only Intune users in scope can view and manage the policy. Only people in scope can view and reorder a restriction, or change its priority level. They can also see the relative priority of the restriction, even if they can't see all restrictions.\nUse assignment filters to include or exclude devices from group-targeted policies. Both enrollment restrictions and ESP policies support assignment filters.\nFor example, use a filter to allow personal Windows devices to enroll but block devices that run a specific operating system SKU. To set up this filter, apply a preconfigured filter to your enrollment restriction assignments. The filter must include the `operatingSystemSKU` property in its rules. Follow thes\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/create-platform-restrictions.md",
+          "title": "Create device platform restrictions",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/create-platform-restrictions",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/device-enrollment/create-platform-restrictions.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/device-enrollment/create-platform-restrictions.md"
+        }
+      ],
+      "lines_added": 15,
+      "lines_removed": 15,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-11T00:00:00Z",
+          "after": "2026-12-04T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-c8b62e14fcfd",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Deploying Remote Help with Microsoft Intune",
+      "summary": "The captured documentation changed in “Download Remote Help apps”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Remote Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The most recent version of Remote Help is **5.2.1037.0**.",
+      "after": "The most recent version of Remote Help for Windows attended support is **5.2.1284.0**.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/remote-help/deploy.md",
+          "title": "Deploying Remote Help with Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/remote-help/deploy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/remote-help/deploy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/remote-help/deploy.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-08-13T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-1233e1e57744",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "Planning for Remote Help with Microsoft Intune",
+      "summary": "The captured documentation changed in “Limitations; Supported platforms”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Remote Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "For unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned (BYOD) devices, aren't supported for unattended control. Devices that don't meet these requirements can still receive attended support.",
+      "after": "- Remote Help isn't supported on Windows Server.\nFor unattended control, additional requirements apply. The target device must be a physical, Intune-managed, corporate-owned Windows device running an x64-based operating system and be Microsoft Entra joined or Microsoft Entra hybrid joined. Windows Education and Windows Pro Education editions aren't supported for unattended control. Virtual devices, including Windows 365 and Azure Virtual Desktop, as well as unenrolled and personally owned (BYOD) devices, aren't supported for unattended control. Devices that don't meet the unattended control requirements can still receive attended support if they meet the requirements for attended control.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/remote-help/plan.md",
+          "title": "Planning for Remote Help with Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/remote-help/plan",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/remote-help/plan.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/remote-help/plan.md"
+        }
+      ],
+      "lines_added": 3,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-09-08T00:00:00Z",
+          "after": "2026-12-03T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "23e8bdd024ef-1b095ce07f09",
+      "observed_at": "2026-12-14T20:33:07Z",
+      "observed_date": "2026-12-14",
+      "commit_sha": "23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/23e8bdd024ef0327decaa4b801aa35405e031dfb",
+      "title": "What's new in Microsoft Intune",
+      "summary": "The captured documentation changed in “Week of December 7, 2026”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "## Week of December 7, 2026\n\n### Advanced capabilities (formerly \"Microsoft Intune Suite\")\n\n#### New Remote Help for Windows attended version available\n\nRemote Help for Windows version 5.2.1284.0 for attended support is now available. This release includes stability and user experience improvements.\n\nApplies to:\n\n- Windows",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/index.md",
+          "title": "What's new in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/490b92bda15405e7c6cc7a773ff4ebdb20b2bd38/intune/whats-new/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/whats-new/index.md"
+        }
+      ],
+      "lines_added": 13,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> - [Windows Autopilot: What's new](../../autopilot/whats-new.md)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications)."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Week of November 30, 2026"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> - [Windows Autopilot: What's new](../../autopilot/whats-new.md)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "## Week of December 7, 2026"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "### Advanced capabilities (formerly \"Microsoft Intune Suite\")"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "#### New Remote Help for Windows attended version available"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Remote Help for Windows version 5.2.1284.0 for attended support is now available. This release includes stability and user experience improvements."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Applies to:"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "- Windows"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Week of November 30, 2026"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-12-08T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "490b92bda154-1a6e01838e96",
       "observed_at": "2026-12-12T14:32:01Z",
@@ -28331,385 +28791,6 @@
           "label": "Microsoft owner",
           "before": "acabello",
           "after": "wicale",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-9668a8a4eef6",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Include and Exclude App Assignments in Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/configure-assignment-scope.md",
-          "title": "Include and Exclude App Assignments in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/configure-assignment-scope",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/configure-assignment-scope.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/configure-assignment-scope.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-bec2f5fe01a6",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Win32 app supersedence",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/configure-win32-supersedence.md",
-          "title": "Add Win32 app supersedence",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/configure-win32-supersedence",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/configure-win32-supersedence.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/configure-win32-supersedence.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-aca1c1fd2477",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Prepare Win32 App Content for Upload",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/create-win32-package.md",
-          "title": "Prepare Win32 App Content for Upload",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/create-win32-package",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/create-win32-package.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/create-win32-package.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-73bcae213d00",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Deploy Windows Update Packages in Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/deploy-win32-update-package.md",
-          "title": "Deploy Windows Update Packages in Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/deploy-win32-update-package",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/deploy-win32-update-package.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/deploy-win32-update-package.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-f2f06571c65b",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Enable Win32 Apps on S Mode Devices",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/enable-win32-s-mode.md",
-          "title": "Enable Win32 Apps on S Mode Devices",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/enable-win32-s-mode",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/enable-win32-s-mode.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/enable-win32-s-mode.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-352536e5c426",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Microsoft Intune Enterprise Application Management",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/enterprise-app-management.md",
-          "title": "Microsoft Intune Enterprise Application Management",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/enterprise-app-management",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/enterprise-app-management.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/enterprise-app-management.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "dguilory",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-5ee8eae81177",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add apps to Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/index.md",
-          "title": "Add apps to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/index",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/index.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/index.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0c5e341026b1",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "How to Manage iOS/iPadOS eBooks You Purchased Through a Volume-Purchase Program with Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/manage-ebooks-ios.md",
-          "title": "How to Manage iOS/iPadOS eBooks You Purchased Through a Volume-Purchase Program with Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/manage-ebooks-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/manage-ebooks-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/manage-ebooks-ios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
           "first_captured": false
         }
       ],
