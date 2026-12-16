@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:33:35.327832Z",
-  "latest_commit_at": "2026-12-14T20:33:07Z",
+  "generated_at": "2026-12-16T14:31:53.066019Z",
+  "latest_commit_at": "2026-12-16T14:31:22Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,251 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11174,
+  "total_updates": 11176,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "52b2df400b10-375ae38f1afd",
+      "observed_at": "2026-12-16T14:31:22Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "52b2df400b10dcefd05ec5cbb3caec1f38aa595c",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/52b2df400b10dcefd05ec5cbb3caec1f38aa595c",
+      "title": "Set up account driven Apple User Enrollment",
+      "summary": "The captured documentation changed in “Step 3: Prepare employees for enrollment”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n>\n> In iOS/iPadOS 27.2, Apple introduced a **Remove Existing App** screen that can appear during account driven user enrollment when Microsoft Authenticator is already installed. Tell users to select **Skip**, not **Remove App**, to keep their existing Authenticator app and account information. Removing the app can delete stored accounts and multifactor authentication (MFA) information and disrupt sign-in. Include this guidance in your onboarding documentation and notify your help desk.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/apple/setup-account-driven-user.md",
+          "title": "Set up account driven Apple User Enrollment",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/apple/setup-account-driven-user",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/device-enrollment/apple/setup-account-driven-user.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/device-enrollment/apple/setup-account-driven-user.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This section describes the enrollment steps for device users. We recommend using this information in your organization's device onboarding documentation or for troubleshooting and support."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "1. Open the **Settings** app on your device."
+              },
+              {
+                "kind": "context",
+                "text": "2. Select **General**."
+              },
+              {
+                "kind": "context",
+                "text": "3. Select **VPN &amp; Device Management**."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This section describes the enrollment steps for device users. We recommend using this information in your organization's device onboarding documentation or for troubleshooting and support."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> In iOS/iPadOS 27.2, Apple introduced a **Remove Existing App** screen that can appear during account driven user enrollment when Microsoft Authenticator is already installed. Tell users to select **Skip**, not **Remove App**, to keep their existing Authenticator app and account information. Removing the app can delete stored accounts and multifactor authentication (MFA) information and disrupt sign-in. Include this guidance in your onboarding documentation and notify your help desk."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "1. Open the **Settings** app on your device."
+              },
+              {
+                "kind": "context",
+                "text": "2. Select **General**."
+              },
+              {
+                "kind": "context",
+                "text": "3. Select **VPN &amp; Device Management**."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-27T00:00:00Z",
+          "after": "2026-12-15T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "52b2df400b10-927c467b5877",
+      "observed_at": "2026-12-16T14:31:22Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "52b2df400b10dcefd05ec5cbb3caec1f38aa595c",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/52b2df400b10dcefd05ec5cbb3caec1f38aa595c",
+      "title": "Set up personal iOS device for work or school",
+      "summary": "The captured documentation changed in “Account driven user enrollment”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n>\n> In iOS/iPadOS 27.2, you might see a **Remove Existing App** screen for Microsoft Authenticator during enrollment. Select **Skip**, not **Remove App**, to keep your existing Authenticator app and account information. Removing the app can delete the account information you use to sign in. If you already removed the app and need help signing in, contact your organization's support person.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/enrollment/enroll-ios.md",
+          "title": "Set up personal iOS device for work or school",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/enrollment/enroll-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/23e8bdd024ef0327decaa4b801aa35405e031dfb/intune/user-help/enrollment/enroll-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/user-help/enrollment/enroll-ios.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "- Stable Wi-Fi connection"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "If this method is unavailable on your device, enroll your device with the Company Portal app or by using web enrollment."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "1. Open the Settings app on your device."
+              },
+              {
+                "kind": "context",
+                "text": "2. Go to **General** &gt; **VPN &amp; Device Management**."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "- Stable Wi-Fi connection"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "If this method is unavailable on your device, enroll your device with the Company Portal app or by using web enrollment."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> In iOS/iPadOS 27.2, you might see a **Remove Existing App** screen for Microsoft Authenticator during enrollment. Select **Skip**, not **Remove App**, to keep your existing Authenticator app and account information. Removing the app can delete the account information you use to sign in. If you already removed the app and need help signing in, contact your organization's support person."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "1. Open the Settings app on your device."
+              },
+              {
+                "kind": "context",
+                "text": "2. Go to **General** &gt; **VPN &amp; Device Management**."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-03T00:00:00Z",
+          "after": "2026-12-15T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "23e8bdd024ef-98be0a8e4db1",
       "observed_at": "2026-12-14T20:33:07Z",
@@ -28699,98 +28939,6 @@
           "label": "Microsoft owner",
           "before": "acabello",
           "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-dbd9de336dbc",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add, Assign, and Monitor a Win32 App in Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-win32.md",
-          "title": "Add, Assign, and Monitor a Win32 App in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-win32",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-win32.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-win32.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-f9483c12f050",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Assign Apps to Groups With Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/assign-groups.md",
-          "title": "Assign Apps to Groups With Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/assign-groups",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/assign-groups.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/assign-groups.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
           "first_captured": false
         }
       ],
