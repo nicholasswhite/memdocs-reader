@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T14:31:53.066019Z",
-  "latest_commit_at": "2026-12-16T14:31:22Z",
+  "generated_at": "2026-12-16T20:31:10.254615Z",
+  "latest_commit_at": "2026-12-16T20:30:48Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,662 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11176,
+  "total_updates": 11186,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "6755bcf18a31-e61457b7e941",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Configure the desktop onboarding experience in Company Portal",
+      "summary": "The captured documentation changed in “How the desktop onboarding experience in Company Portal works”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!NOTE]\n>\n> If Windows Autopilot device preparation fails during OOBE, the desktop onboarding experience in Company Portal doesn't launch.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/desktop-onboarding.md",
+          "title": "Configure the desktop onboarding experience in Company Portal",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/desktop-onboarding",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/autopilot/device-preparation/desktop-onboarding.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/autopilot/device-preparation/desktop-onboarding.md"
+        }
+      ],
+      "lines_added": 6,
+      "lines_removed": 2,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "| --- | --- |"
+              },
+              {
+                "kind": "context",
+                "text": "| **During OOBE** | The device joins Microsoft Entra ID, enrolls in Intune, installs the selected apps, and runs the selected scripts. Company Portal must be installed during this phase. |"
+              },
+              {
+                "kind": "context",
+                "text": "| **After the user reaches the desktop** | Company Portal automatically opens the Desktop onboarding page. The page shows required app installation progress and device compliance status while the remaining setup continues. |"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Selecting an app in the device preparation policy and assigning an app as **Required** are separate actions:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "| --- | --- |"
+              },
+              {
+                "kind": "context",
+                "text": "| **During OOBE** | The device joins Microsoft Entra ID, enrolls in Intune, installs the selected apps, and runs the selected scripts. Company Portal must be installed during this phase. |"
+              },
+              {
+                "kind": "context",
+                "text": "| **After the user reaches the desktop** | Company Portal automatically opens the Desktop onboarding page. The page shows required app installation progress and device compliance status while the remaining setup continues. |"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!NOTE]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> If Windows Autopilot device preparation fails during OOBE, the desktop onboarding experience in Company Portal doesn't launch."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Selecting an app in the device preparation policy and assigning an app as **Required** are separate actions:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": "msecd-doc-authoring-1032",
+          "after": "msecd-doc-authoring-1033",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-12-07T00:00:00Z",
+          "after": "2026-12-14T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "6755bcf18a31-f64ed4b6360f",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Windows Autopilot device preparation troubleshooting FAQ",
+      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Windows Autopilot",
+      "area": "Device Preparation",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "answer: Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md).\n      Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the\n      policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements).",
+      "after": "answer: |-\n      Check that the effective device preparation policy enables [the desktop onboarding experience in Company Portal](desktop-onboarding.md). Verify the app's version, **System** installation context, **Required** device-group assignment, and selection in the policy's **Apps** section. For more information, see [Requirements](desktop-onboarding.md#requirements).\n\n      If Windows Autopilot device preparation fails during the out-of-box experience (OOBE), the desktop onboarding experience in Company Portal doesn't launch.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "autopilot/device-preparation/troubleshooting-faq.yml",
+          "title": "Windows Autopilot device preparation troubleshooting FAQ",
+          "url": "https://learn.microsoft.com/en-us/autopilot/device-preparation/troubleshooting-faq",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/autopilot/device-preparation/troubleshooting-faq.yml",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/autopilot/device-preparation/troubleshooting-faq.yml"
+        }
+      ],
+      "lines_added": 7,
+      "lines_removed": 4,
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1033",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-23T00:00:00Z",
+          "after": "2026-12-14T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "6755bcf18a31-a2b46d81a89d",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "What is Microsoft Intune app management?",
+      "summary": "The captured documentation changed in “Next step”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "App Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "## Next steps",
+      "after": "## Next step",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/app-management/overview.md",
+          "title": "What is Microsoft Intune app management?",
+          "url": "https://learn.microsoft.com/en-us/intune/app-management/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/app-management/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/app-management/overview.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
+    {
+      "id": "6755bcf18a31-5bfdd6f4ddaf",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Intune Reports",
+      "summary": "The captured documentation changed in “Device compliance reports”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "For Windows, these reports can include results from standard device compliance policies and Windows [software compliance policies](../../device-security/compliance/software-compliance-policy-windows.md) (public preview).\n\nFor Windows, this report can include both standard device compliance policies and software compliance policies.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-management/reports/overview.md",
+          "title": "Intune Reports",
+          "url": "https://learn.microsoft.com/en-us/intune/device-management/reports/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/device-management/reports/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-management/reports/overview.md"
+        }
+      ],
+      "lines_added": 4,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "## Device compliance reports"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This set of reports focuses on compliance settings in your policies. You can get a list of all the devices that are noncompliant, review device compliance trends, and see the device names and their individual noncompliant settings."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "> [!TIP]"
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "## Device compliance reports"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This set of reports focuses on compliance settings in your policies. You can get a list of all the devices that are noncompliant, review device compliance trends, and see the device names and their individual noncompliant settings."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "For Windows, these reports can include results from standard device compliance policies and Windows [software compliance policies](../../device-security/compliance/software-compliance-policy-windows.md) (public preview)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "> [!TIP]"
+              },
+              {
+                "kind": "context",
+                "text": ">"
+              }
+            ]
+          },
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> This report is also known as the **Per policy device compliance status** report."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This report displays a list of compliance policies with a count of devices that are compliant or not compliant to each policy. After the report has been generated, The top-level details you'll see include:"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- Policy name"
+              },
+              {
+                "kind": "context",
+                "text": "- Policy platform"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> This report is also known as the **Per policy device compliance status** report."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This report displays a list of compliance policies with a count of devices that are compliant or not compliant to each policy. After the report has been generated, The top-level details you'll see include:"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "For Windows, this report can include both standard device compliance policies and software compliance policies."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- Policy name"
+              },
+              {
+                "kind": "context",
+                "text": "- Policy platform"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "6755bcf18a31-e8627c16ea78",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Create a device compliance policy in Microsoft Intune",
+      "summary": "The captured documentation changed in “Create the policy”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "# Create a compliance policy in Microsoft Intune\n- Lists the prerequisites and steps to create a compliance policy.\n   - [Windows](ref-windows-settings.md)",
+      "after": "# Create a device compliance policy in Microsoft Intune\n> [!IMPORTANT]\n>\n> This article covers standard device compliance policies. For Windows software compliance policies, see [Software compliance policies for Windows devices](software-compliance-policy-windows.md).\n\n- Lists the prerequisites and steps to create a device compliance policy.\n   - [Windows](ref-windows-settings.md)",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-security/compliance/create-policy.md",
+          "title": "Create a device compliance policy in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/create-policy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/device-security/compliance/create-policy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-security/compliance/create-policy.md"
+        }
+      ],
+      "lines_added": 8,
+      "lines_removed": 4,
+      "metadata_changes": [
+        {
+          "field": "title",
+          "label": "Page title",
+          "before": "Create a compliance policy in Microsoft Intune",
+          "after": "Create a device compliance policy in Microsoft Intune",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "6755bcf18a31-fd676ce72c80",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Monitor results of your Intune device compliance policies",
+      "summary": "The captured article wording changed. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "These reporting experiences apply to standard device compliance policies and to Windows [software compliance policies](software-compliance-policy-windows.md) (public preview).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-security/compliance/monitor-policy.md",
+          "title": "Monitor results of your Intune device compliance policies",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/monitor-policy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/device-security/compliance/monitor-policy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-security/compliance/monitor-policy.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "- The compliance status for an individual setting"
+              },
+              {
+                "kind": "context",
+                "text": "- The compliance status for an individual policy"
+              },
+              {
+                "kind": "context",
+                "text": "- Drill down into individual devices to view specific settings and policies that affect the device"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This article applies to:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "- The compliance status for an individual setting"
+              },
+              {
+                "kind": "context",
+                "text": "- The compliance status for an individual policy"
+              },
+              {
+                "kind": "context",
+                "text": "- Drill down into individual devices to view specific settings and policies that affect the device"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "These reporting experiences apply to standard device compliance policies and to Windows [software compliance policies](software-compliance-policy-windows.md) (public preview)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "This article applies to:"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      }
+    },
+    {
+      "id": "6755bcf18a31-19f95e18442f",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Use compliance policies to set rules for devices you manage with Intune",
+      "summary": "The captured documentation changed in “Device compliance policies; Software compliance policies”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Intune compliance policies are divided into two areas:\n- [**Create a compliance policy**](create-policy.md) - With the information in the linked article, you can review prerequisites, work through the options to configure rules, specify actions for noncompliance, and assign the policy to groups. This article also includes information about policy refresh times.\nIntune includes a device compliance dashboard that you use to monitor the compliance status of devices, and to drill into policies and devices for more information. To learn more about this dashboard, see [Monitor device compliance](monitor-policy.md).\nWhen you use Conditional Access, you can configure your Conditional Access policies to use the results of your device compliance policies to determine which devices can access your organizational resources. This access control is in addition to and separate from the actions for noncompliance that you include in your device compliance policies.\nIf you use device compliance status with Conditional Access policies, review how your tenant configures the *Mark devices with no compliance policy assigned as* option, which you manage under [Compliance policy settings](#compliance-policy-settings).\n- [Create and deploy policy](create-policy.md) and review prerequisites",
+      "after": "Intune compliance policies are divided into three areas:\n- [Software compliance policies](#software-compliance-policies) are Windows-specific compliance policies that mark devices noncompliant when Intune detects restricted software in inventory. They use the same compliance and reporting framework as device compliance policies, but they evaluate software inventory instead of built-in device settings.\n- [**Create a device compliance policy**](create-policy.md) - With the information in the linked article, you can review prerequisites, work through the options to configure rules, specify actions for noncompliance, and assign the policy to groups. This article also includes information about policy refresh times.\n## Software compliance policies\n\n> [!IMPORTANT]\n>\n> This feature is in public preview.\n\nSoftware compliance policies are a Windows-specific set of rules and settings regarding software presence on a device that you deploy to groups of users or devices. Devices evaluate the rules in the policy to report a device compliance status. A noncompliant status can result in one or more actions for noncompliance. Microsoft Entra Conditional Access policies can also use that status to block access to organizational resources from that device.\n\nUse software compliance policies to:\n\n- Define the rules and settings regarding software presence that users and managed devices must meet to be compliant. Examples of rules include restricting an app or AI agent from being present on a managed device.\n- Support [actions for noncompliance](configure-noncompliance-actions.md) that apply to devices that don't meet the policy's compliance rules. Examples of actions for noncompliance include marking the device as noncompliant, being remotely locked, and sending a device user email about t\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/compliance/overview.md",
+          "title": "Use compliance policies to set rules for devices you manage with Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/overview",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/device-security/compliance/overview.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-security/compliance/overview.md"
+        }
+      ],
+      "lines_added": 32,
+      "lines_removed": 6
+    },
+    {
+      "id": "6755bcf18a31-d43b810372a7",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Device compliance settings for Windows in Intune",
+      "summary": "The captured documentation changed in “Before you begin”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "[Create a compliance policy](create-policy.md#create-the-policy). For **Platform**, select **Windows 10 and later**.",
+      "after": "> [!IMPORTANT]\n>\n> This article documents the standard Windows device compliance settings, such as OS version, encryption, firewall, and Microsoft Defender requirements. If you want to mark Windows devices noncompliant when Intune detects restricted software on a managed device, see [Software compliance policies for Windows devices](software-compliance-policy-windows.md).\n\n[Create a device compliance policy](create-policy.md#create-the-policy). For **Platform**, select **Windows 10 and later**.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-security/compliance/ref-windows-settings.md",
+          "title": "Device compliance settings for Windows in Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/ref-windows-settings",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/device-security/compliance/ref-windows-settings.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-security/compliance/ref-windows-settings.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1
+    },
+    {
+      "id": "6755bcf18a31-415a06542340",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Create a Windows software compliance policy in Microsoft Intune",
+      "summary": "This article was newly captured in the tracker. This does not establish when Microsoft first published it or released a feature.",
+      "kind": "new",
+      "platforms": [
+        "Android",
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Security",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "# Create a Windows software compliance policy in Microsoft Intune\n\n> [!IMPORTANT]\n>\n> This feature is in public preview.\n\nSoftware compliance policies are a Windows-specific set of rules and settings regarding software presence on a device that you deploy to groups of users or devices. Devices evaluate the rules in the policy to report a device compliance status. A noncompliant status can result in one or more actions for noncompliance. Microsoft Entra Conditional Access policies can also use that status to block access to organizational resources from that device.\n\nWith this policy type, you can define software that should be restricted on a managed Windows device, and Intune marks the device noncompliant if the restricted software is detected on the device.\n\nThis article:\n\n- Lists the prerequisites and steps to create a software compliance policy.\n- Shows you how to assign the policy to your user and device groups.\n- Describes other features, including scope tags to \"filter\" your policies, and steps you can take on devices that aren't compliant.\n- Lists the check-in refresh cycle times when devices receive policy updates.\n\nThis feature applies to:\n\n- Windows 10/11\n\n## Requirements\n\n![](../../media/icons/16/devices.svg) **Device platform requirements**\n\n![](../../media/icons/16/licensing.svg) **Licensing requirements**\n\n> - Microsoft Intune subscription\n> - If you use Conditional Access, then you need Microsoft Entra ID P1 or P2 edition. [Microsoft Entra pricing](https://azure.microsoft.com/pricing/details/active-directory/) lists what you get with the different editions. Intune compliance doesn't require Microsoft Entra ID.\n\n> - Windows 10/11\n\n> [!IMPORTANT]\n>\n> Android device administrator (DA) management is deprecated. It's no longer available for devices with acces\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-security/compliance/software-compliance-policy-windows.md",
+          "title": "Create a Windows software compliance policy in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-security/compliance/software-compliance-policy-windows",
+          "old_url": null,
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-security/compliance/software-compliance-policy-windows.md"
+        }
+      ],
+      "lines_added": 165,
+      "lines_removed": 0
+    },
+    {
+      "id": "6755bcf18a31-b508cacc18fa",
+      "observed_at": "2026-12-16T20:30:48Z",
+      "observed_date": "2026-12-16",
+      "commit_sha": "6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f",
+      "title": "Step 3 – Plan for compliance policies",
+      "summary": "The captured documentation changed in “Level 2 - Enhanced device compliance settings”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "Windows",
+        "iOS/iPadOS",
+        "macOS",
+        "Linux"
+      ],
+      "product": "Intune",
+      "area": "Fundamentals",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- [Windows](../device-security/compliance/ref-windows-settings.md)\n| **Applications**    **Android Enterprise**: - Block apps from unknown sources - Company Portal app runtime integrity  - Manage source locations for apps  - Google Play services  - SafteyNet options for attestation and evaluation    **iOS/iPadOS**  - Restricted apps   **macOS**: - Allow apps from specific locations - Block apps from unknown sources - Firewall settings   **Windows**: - Block apps from unknown sources - Firewall settings | Configure requirements for various applications.    For Android, manage the use and operation of applications like Google Play, SafteyNet, and evaluation of the Company Portal app runtime integrity.    For all platforms, when supported, manage where apps can be installed from, and which apps shouldn't be allowed on devices that access your organizations resources.    For macOS and Windows, compliance settings support requiring an active and configured Firewall. |\n| **Encryption**   **Android Enterprise**: - Require encryption of data storage   **Android AOSP**: - Require encryption of data storage   **macOS**: - Require encryption of data storage   **Linux**:  - Require encryption of data storage   **Windows**: - Require encryption of data storage - BitLocker | Add compliance settings that require the encryption of data storage. Windows also supports requiring use of BitLocker. |\n| **Password configurations**    **Android Enterprise**: - Password expiration, and reuse   **iOS/iPadOS**:  - Password expiration, and reuse   **macOS**:  - Password expiration, and reuse   **Windows**:  - Password expiration, and reuse | Add password compliance settings to ensure passwords are rotated periodically, and that passwords aren't reused frequently. |\n| **System level file and boot\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "- [Windows 10/11 device compliance](../device-security/compliance/ref-windows-settings.md)\n- [Windows 10/11 software compliance (public preview)](../device-security/compliance/software-compliance-policy-windows.md)\n| **Applications**    **Android Enterprise**:  - Block apps from unknown sources  - Company Portal app runtime integrity   - Manage source locations for apps   - Google Play services   - SafteyNet options for attestation and evaluation    **iOS/iPadOS**   - Restricted apps   **macOS**:  - Allow apps from specific locations  - Block apps from unknown sources  - Firewall settings   **Windows**:  - Block apps from unknown sources  - Firewall settings  - Software compliance policies for restricted software detection (public preview) | Configure requirements for various applications.    For Android, manage the use and operation of applications like Google Play, SafteyNet, and evaluation of the Company Portal app runtime integrity.    For all platforms, when supported, manage where apps can be installed from, and which apps shouldn't be allowed on devices that access your organizations resources.    For macOS and Windows, compliance settings support requiring an active and configured Firewall. Windows also supports [software compliance policies](../device-security/compliance/software-compliance-policy-windows.md) that can mark devices noncompliant when Intune detects restricted software in inventory. |\n| **Encryption**   **Android Enterprise**:  - Require encryption of data storage   **Android AOSP**:  - Require encryption of data storage   **macOS**:  - Require encryption of data storage   **Linux**:   - Require encryption of data storage   **Windows**:  - Require encryption of data storage  - BitLocker | Add compliance settings that require the encryption of data\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/fundamentals/deploy-compliance-step-3.md",
+          "title": "Step 3 – Plan for compliance policies",
+          "url": "https://learn.microsoft.com/en-us/intune/fundamentals/deploy-compliance-step-3",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/52b2df400b10dcefd05ec5cbb3caec1f38aa595c/intune/fundamentals/deploy-compliance-step-3.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/fundamentals/deploy-compliance-step-3.md"
+        }
+      ],
+      "lines_added": 6,
+      "lines_removed": 5
+    },
     {
       "id": "52b2df400b10-375ae38f1afd",
       "observed_at": "2026-12-16T14:31:22Z",
@@ -28439,506 +29090,6 @@
           "label": "ms.reviewer",
           "before": "arnab",
           "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-97cbc213baa6",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add an Enterprise App Catalog App to Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-enterprise-catalog-app.md",
-          "title": "Add an Enterprise App Catalog App to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-enterprise-catalog-app",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-enterprise-catalog-app.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-enterprise-catalog-app.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "dguilory",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-e7d08af3e030",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add an iOS/iPadOS Line-of-Business App to Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-lob-ios.md",
-          "title": "Add an iOS/iPadOS Line-of-Business App to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-lob-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-lob-ios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-f229e56b4e85",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "How to Add macOS Line-of-Business (LOB) Apps to Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-lob-macos.md",
-          "title": "How to Add macOS Line-of-Business (LOB) Apps to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-lob-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-lob-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-28121a4c28fa",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add a Windows Line-of-Business App to Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-lob-windows.md",
-          "title": "Add a Windows Line-of-Business App to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-lob-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-lob-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-lob-windows.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6422ba055794",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Assign Microsoft 365 to macOS Devices With Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-microsoft-365-macos.md",
-          "title": "Assign Microsoft 365 to macOS Devices With Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-365-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-microsoft-365-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-microsoft-365-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-41416c300473",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Microsoft Store Apps to Intune (Legacy)",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-microsoft-store-legacy.md",
-          "title": "Add Microsoft Store Apps to Intune (Legacy)",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-store-legacy",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-microsoft-store-legacy.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-microsoft-store-legacy.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-78a4d78d2744",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Microsoft Store Apps to Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-microsoft-store.md",
-          "title": "Add Microsoft Store Apps to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-microsoft-store",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-microsoft-store.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-microsoft-store.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-a484b901eabf",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add iOS Store Apps to Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "iOS/iPadOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-store-ios.md",
-          "title": "Add iOS Store Apps to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-store-ios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-store-ios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-store-ios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "beflamm",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "beflamm",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-70b818cb3a7b",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add an Unmanaged macOS PKG App to Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-unmanaged-pkg-macos.md",
-          "title": "Add an Unmanaged macOS PKG App to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-unmanaged-pkg-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-unmanaged-pkg-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-unmanaged-pkg-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-9d033736bff2",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Web Apps to Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-web.md",
-          "title": "Add Web Apps to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-web",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-web.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-web.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
           "first_captured": false
         }
       ],
