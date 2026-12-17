@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T20:31:10.254615Z",
-  "latest_commit_at": "2026-12-16T20:30:48Z",
+  "generated_at": "2026-12-17T02:35:13.614805Z",
+  "latest_commit_at": "2026-12-17T02:34:50Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,397 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11186,
+  "total_updates": 11190,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "6d34223fea2b-713525107b22",
+      "observed_at": "2026-12-17T02:34:50Z",
+      "observed_date": "2026-12-17",
+      "commit_sha": "6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "title": "Intune data platform schema",
+      "summary": "The captured documentation changed in “`SimInfo`”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Advanced Analytics",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> **Description**: Information on the SIM cards found on the device",
+      "after": "> **Description**: Reports information about SIM cards and embedded SIM (eSIM) profiles collected from managed devices.  \n| `EntityId` | String | Composite inventory identifier for the eSIM profile instance. | Windows |\n| `IsEnabled` | Boolean | Indicates whether the eSIM profile is enabled. | Windows |\n| `State` | enum | Current profile installation state. Possible values: `unknown`, `installing`, `installed`, `deleting`, `error`, `unknownFutureValue`. | Windows |\n| `ErrorDetail` | enum | Error associated with profile download or installation. Possible values: `none`, `cardGeneralFailure`, `confirmationCodeIncorrect`, `confirmationCodeMissing`, `confirmationCodeMaxRetriesExceeded`, `forbiddenByPolicy`, `invalidMatchingId`, `noEligibleProfileForThisDevice`, `notEnoughSpaceOnCard`, `operationAborted`, `profileEidMismatch`, `profileNotAvailableForNewBinding`, `profileNotReleasedByOperator`, `remoteServerGeneralFailure`, `remoteServerUnreachable`, `timeoutWaitingForUserConsent`, `operationProhibitedByProfileClass`, `provisioningProfileNotPresent`, `noCorrespondingRequest`, `timeoutWaitingForResponse`, `iccidAlreadyExists`, `profileProcessingError`, `remoteServerNotTrusted`, `profileDownloadMaxRetriesExceeded`, `winhttpNameNotResolved`, `winhttpOperationCancelled`, `statusUnspecified`, `inProgress`, `pendingUserAction`, `errorSetupInProgress`, `errorUserDenied`, `internalError`, `errorIccIdNotFound`, `errorMultipleActiveEsimsNoAvailableSlot`, `unknownFutureValue`. | Windows |\n| `MatchingId` | String | Activation-code token used to download the profile. | Windows |\n| `ServerName` | String | Fully qualified domain name of the Subscription Manager Data Preparation+ (SM-DP+) server. | Windows |\n| `ConfiguredBy` | String | Indicates whether a user or an administrator configured\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/advanced-analytics/ref-data-platform-schema.md",
+          "title": "Intune data platform schema",
+          "url": "https://learn.microsoft.com/en-us/intune/advanced-analytics/ref-data-platform-schema",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/advanced-analytics/ref-data-platform-schema.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/advanced-analytics/ref-data-platform-schema.md"
+        }
+      ],
+      "lines_added": 17,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-26T00:00:00Z",
+          "after": "2026-12-16T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "6d34223fea2b-ef0326b8e2f0",
+      "observed_at": "2026-12-17T02:34:50Z",
+      "observed_date": "2026-12-17",
+      "commit_sha": "6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "title": "Expedite policies for Windows quality updates",
+      "summary": "The captured documentation changed in “Identify the latest applicable update”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Updates",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!TIP]\n>\n> Before you expedite, check for paused quality updates. Devices with an active pause don't get expedited updates until the pause ends or is removed.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-updates/windows/configure-expedite-policy.md",
+          "title": "Expedite policies for Windows quality updates",
+          "url": "https://learn.microsoft.com/en-us/intune/device-updates/windows/configure-expedite-policy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/device-updates/windows/configure-expedite-policy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/device-updates/windows/configure-expedite-policy.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "While expedite update policies will override an update deferral for the update version that's specified in the policy, they don't override deferrals that are in place for any other update version."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "### Example of installing an expedited update"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "The following sequence of events provides an example of how two devices, named *Test-1* and *Test-2*, install an update based on a quality update policy that's assigned to the devices."
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "While expedite update policies will override an update deferral for the update version that's specified in the policy, they don't override deferrals that are in place for any other update version."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!TIP]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> Before you expedite, check for paused quality updates. Devices with an active pause don't get expedited updates until the pause ends or is removed."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "### Example of installing an expedited update"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "The following sequence of events provides an example of how two devices, named *Test-1* and *Test-2*, install an update based on a quality update policy that's assigned to the devices."
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-03-31T00:00:00Z",
+          "after": "2026-12-16T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "6d34223fea2b-197c43bc0da0",
+      "observed_at": "2026-12-17T02:34:50Z",
+      "observed_date": "2026-12-17",
+      "commit_sha": "6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "title": "In development for Microsoft Intune",
+      "summary": "The captured documentation changed in “Device configuration”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "### View eSIM profiles and deployment status for Windows devices\n\nMicrosoft Intune will add Windows eSIM profile information and deployment status to the Properties Catalog. This visibility will make it easier to identify devices that require follow-up and validate profile deployment across your managed Windows estate.\n\nApplies to:\n\n- Windows",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/in-development.md",
+          "title": "In development for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/whats-new/in-development.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/whats-new/in-development.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 11,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-30T00:00:00Z",
+          "after": "2026-12-16T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "6d34223fea2b-1b095ce07f09",
+      "observed_at": "2026-12-17T02:34:50Z",
+      "observed_date": "2026-12-17",
+      "commit_sha": "6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/6d34223fea2b95d2a1836ab31a4f67ee062311fa",
+      "title": "What's new in Microsoft Intune",
+      "summary": "The captured documentation changed in “Week of December 14, 2026”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "## Week of December 14, 2026\n\n### Device management\n\n#### Report tenant-wide eSIM profile status with Microsoft Graph (beta)\n\nYou can use Microsoft Graph beta to retrieve read-only eSIM profile status across your Microsoft Intune tenant for bulk reporting and export. Profile details include identifiers, installation states, and reported download or installation errors.\n\nUse `GET /deviceManagement/deviceESimStatuses` to list device status objects. Each object contains an `eSimProfiles` collection for that device. The API doesn't create, update, or delete eSIM profiles.\n\nApplies to:\n\n- Windows",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/index.md",
+          "title": "What's new in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6755bcf18a31e04d7e6a81f44161c1ae1999ec3f/intune/whats-new/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/whats-new/index.md"
+        }
+      ],
+      "lines_added": 15,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "> - [Windows Autopilot: What's new](../../autopilot/whats-new.md)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications)."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Week of December 7, 2026"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "> - [Windows Autopilot: What's new](../../autopilot/whats-new.md)"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "You can use RSS to be notified when this page is updated. For more information, see [How to use the docs](../fundamentals/use-docs.md#notifications)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "## Week of December 14, 2026"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "### Device management"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "#### Report tenant-wide eSIM profile status with Microsoft Graph (beta)"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "You can use Microsoft Graph beta to retrieve read-only eSIM profile status across your Microsoft Intune tenant for bulk reporting and export. Profile details include identifiers, installation states, and reported download or installation errors."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Use `GET /deviceManagement/deviceESimStatuses` to list device status objects. Each object contains an `eSimProfiles` collection for that device. The API doesn't create, update, or delete eSIM profiles."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "Applies to:"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "- Windows"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Week of December 7, 2026"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-12-09T00:00:00Z",
+          "after": "2026-12-16T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "6755bcf18a31-e61457b7e941",
       "observed_at": "2026-12-16T20:30:48Z",
@@ -28870,219 +29256,6 @@
           "label": "Microsoft owner",
           "before": "acabello",
           "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-8bf513bd2078",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add the Windows Company Portal app by using Microsoft Intune",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-company-portal-windows.md",
-          "title": "Add the Windows Company Portal app by using Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-company-portal-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-company-portal-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-company-portal-windows.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-27b5ac2dc26d",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add a macOS DMG App to Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-dmg-macos.md",
-          "title": "Add a macOS DMG App to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-dmg-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-dmg-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-dmg-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6f87bc0d20c7",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Microsoft Edge to macOS Devices Using Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-edge-macos.md",
-          "title": "Add Microsoft Edge to macOS Devices Using Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-edge-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-edge-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-edge-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-143137ac68e4",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add Microsoft Edge for Windows to Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-edge-windows.md",
-          "title": "Add Microsoft Edge for Windows to Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-edge-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-edge-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-edge-windows.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
           "first_captured": false
         },
         {
