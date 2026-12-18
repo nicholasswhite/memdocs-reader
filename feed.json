@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T02:35:13.614805Z",
-  "latest_commit_at": "2026-12-17T02:34:50Z",
+  "generated_at": "2026-12-18T02:35:29.968951Z",
+  "latest_commit_at": "2026-12-18T02:34:49Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,996 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11190,
+  "total_updates": 11199,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "da186e177596-44653ea23525",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "What's new in version 2609 of Configuration Manager current branch",
+      "summary": "The captured documentation changed in “Cloud management gateway”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Core",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "For sites that installed version 2609 from the early update ring package `EEB7BD91-031A-4B7E-A49A-885D9EC848AC` or the original generally available package `8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC`, see [KB39838027: Catch-up update for Microsoft Configuration Manager version 2609](../../../hotfix/2609/39838027.md). This catch-up update brings those installations to the equivalent of the December 11, 2026 GA release for the fixes documented in that article.\n\nIf you already upgraded to an earlier version 2609 package, installing the catch-up hotfix doesn't enable **CMG enhanced security**. Complete the configuration process described in [KB39838027: Required action for CMG enhanced security](../../../hotfix/2609/39838027.md#required-action-for-cmg-enhanced-security).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/core/plan-design/changes/whats-new-version-2609.md",
+          "title": "What's new in version 2609 of Configuration Manager current branch",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/changes/whats-new-version-2609",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/core/plan-design/changes/whats-new-version-2609.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/core/plan-design/changes/whats-new-version-2609.md"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "Update 2609 for Configuration Manager current branch is delivered as an in-console update. Apply this update on sites that run version 2503 or later."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "The original generally available version 2609 update was released on October 26, 2026, and unpublished on November 11, 2026. The replacement update was released on December 11, 2026."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Always review the latest checklist for installing this update. For more information, see [Checklist for installing update 2609](../../servers/manage/checklist-for-installing-update-2609.md). After you update a site, also review the [Post-update checklist](../../servers/manage/checklist-for-installing-update-2609.md#post-update-checklist)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "Update 2609 for Configuration Manager current branch is delivered as an in-console update. Apply this update on sites that run version 2503 or later."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "The original generally available version 2609 update was released on October 26, 2026, and unpublished on November 11, 2026. The replacement update was released on December 11, 2026."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "For sites that installed version 2609 from the early update ring package `EEB7BD91-031A-4B7E-A49A-885D9EC848AC` or the original generally available package `8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC`, see [KB39838027: Catch-up update for Microsoft Configuration Manager version 2609](../../../hotfix/2609/39838027.md). This catch-up update brings those installations to the equivalent of the December 11, 2026 GA release for the fixes documented in that article."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "Always review the latest checklist for installing this update. For more information, see [Checklist for installing update 2609](../../servers/manage/checklist-for-installing-update-2609.md). After you update a site, also review the [Post-update checklist](../../servers/manage/checklist-for-installing-update-2609.md#post-update-checklist)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          },
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "Before upgrading, in the Configuration Manager console, go to **Administration** &gt; **Cloud Services** &gt; **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "The workflow uses managed identities and the server app to access the CMG's Azure Storage account instead of storage account keys. For background, see [CMG enhanced security option](whats-new-in-version-2409.md#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](../../servers/deploy/install/release-notes.md#cmg-shared-key-access-changes)."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "### Shared key access automatically disabled for CMG storage"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "Before upgrading, in the Configuration Manager console, go to **Administration** &gt; **Cloud Services** &gt; **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "The workflow uses managed identities and the server app to access the CMG's Azure Storage account instead of storage account keys. For background, see [CMG enhanced security option](whats-new-in-version-2409.md#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](../../servers/deploy/install/release-notes.md#cmg-shared-key-access-changes)."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "If you already upgraded to an earlier version 2609 package, installing the catch-up hotfix doesn't enable **CMG enhanced security**. Complete the configuration process described in [KB39838027: Required action for CMG enhanced security](../../../hotfix/2609/39838027.md#required-action-for-cmg-enhanced-security)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "### Shared key access automatically disabled for CMG storage"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-29T00:00:00Z",
+          "after": "2026-12-11T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "da186e177596-4c9fbeb5ba3a",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Security update for the SMS Provider and administration service",
+      "summary": "The captured documentation changed in “Release history”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> This update is superseded by [KB 39398030](39398030.md).",
+      "after": "> For Configuration Manager version 2603, this update was superseded by [KB 39398030](39398030.md). These fixes were later included in the update rollup [KB 39169655](39169655.md).\n>\n> For Configuration Manager version 2509, this update is superseded by [KB 39398030](39398030.md) and [KB 40430090](40430090.md).\n>\n> For Configuration Manager version 2503, this update is superseded by [KB 39398030](39398030.md).\n- December 2026: Added supersedence information for KB 40430090 for version 2509",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2603/38982839.md",
+          "title": "Security update for the SMS Provider and administration service",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/38982839",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/hotfix/2603/38982839.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/2603/38982839.md"
+        }
+      ],
+      "lines_added": 7,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-09-07T00:00:00Z",
+          "after": "2026-12-13T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "da186e177596-02cdbc751097",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Security update for scripts, the SMS Provider, the Message Processing Engine, and Discovery Data Record processing",
+      "summary": "The captured documentation changed in “Release history”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n>\n> For Configuration Manager version 2509, this update is superseded by [KB 40430090](40430090.md). This update remains applicable to version 2503.\n- December 2026: Added supersedence information for KB 40430090 for version 2509",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2603/39398030.md",
+          "title": "Security update for scripts, the SMS Provider, the Message Processing Engine, and Discovery Data Record processing",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/39398030",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/hotfix/2603/39398030.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/2603/39398030.md"
+        }
+      ],
+      "lines_added": 6,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "# Security update for scripts, the SMS Provider, the Message Processing Engine, and Discovery Data Record processing"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "*Applies to: Configuration Manager (current branch, version 2603, and versions 2509 and 2503 with update rollup installed)*"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Summary of KB39398030"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "# Security update for scripts, the SMS Provider, the Message Processing Engine, and Discovery Data Record processing"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "*Applies to: Configuration Manager (current branch, version 2603, and versions 2509 and 2503 with update rollup installed)*"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> For Configuration Manager version 2509, this update is superseded by [KB 40430090](40430090.md). This update remains applicable to version 2503."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Summary of KB39398030"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          },
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Release history"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- October 2026: Added inclusion information for KB 39169655"
+              },
+              {
+                "kind": "context",
+                "text": "- August 2026: Initial hotfix release"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Release history"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "- December 2026: Added supersedence information for KB 40430090 for version 2509"
+              },
+              {
+                "kind": "context",
+                "text": "- October 2026: Added inclusion information for KB 39169655"
+              },
+              {
+                "kind": "context",
+                "text": "- August 2026: Initial hotfix release"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-10-13T00:00:00Z",
+          "after": "2026-12-13T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "da186e177596-6d8a7f21bc82",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Bulk registration token verification fails after installing Configuration Manager 2603 update rollup",
+      "summary": "The captured documentation changed in “Release history”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "> [!IMPORTANT]\n>\n> This update is superseded by [KB 40430090](40430090.md) for Configuration Manager version 2603.\n- December 2026: Added supersedence information for KB 40430090",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2603/40345593.md",
+          "title": "Bulk registration token verification fails after installing Configuration Manager 2603 update rollup",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/40345593",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/hotfix/2603/40345593.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/2603/40345593.md"
+        }
+      ],
+      "lines_added": 6,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "# Bulk registration token verification fails after installing Configuration Manager 2603 update rollup"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "*Applies to: Configuration Manager (current branch, version 2603 with update rollup KB39169655 installed)*"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Summary of KB40345593"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "# Bulk registration token verification fails after installing Configuration Manager 2603 update rollup"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "*Applies to: Configuration Manager (current branch, version 2603 with update rollup KB39169655 installed)*"
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "> [!IMPORTANT]"
+              },
+              {
+                "kind": "added",
+                "text": ">"
+              },
+              {
+                "kind": "added",
+                "text": "> This update is superseded by [KB 40430090](40430090.md) for Configuration Manager version 2603."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Summary of KB40345593"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          },
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Release history"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- November 2026: Initial update release"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## References"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Release history"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "- December 2026: Added supersedence information for KB 40430090"
+              },
+              {
+                "kind": "context",
+                "text": "- November 2026: Initial update release"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## References"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-03T00:00:00Z",
+          "after": "2026-12-13T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "da186e177596-90c7db1a3b95",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Security update for Microsoft Configuration Manager versions 2603 and 2509",
+      "summary": "This article was newly captured in the tracker. This does not establish when Microsoft first published it or released a feature.",
+      "kind": "new",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "# Security update for Microsoft Configuration Manager versions 2603 and 2509\n\n*Applies to: Configuration Manager (current branch, versions 2603 and 2509 with update rollup installed)*\n\n## Summary of KB40430090\n\nThis update includes security improvements for client notification (BGB), remote control, inventory, the SMS Provider, management points (MPs), distribution points, operating system deployment (OSD), automatic deployment rules (ADRs), and SQL Server maintenance tasks in Configuration Manager versions 2603 and 2509.\n\nThe applicable update rollup must be installed before you install this update.\n\n## Hotfixes that are included in this update\n\nFor Configuration Manager version 2603, this update supersedes and includes the fixes from:\n\n- KB [40345593](40345593.md): Bulk registration token verification fails after installing Configuration Manager 2603 update rollup\n\nFor Configuration Manager version 2509, this update supersedes and includes the fixes from:\n\n- KB [38982839](38982839.md): Security update for the SMS Provider and administration service\n- KB [39398030](39398030.md): Security update for scripts, the SMS Provider, the Message Processing Engine, and Discovery Data Record processing\n\n### Update information for Microsoft Configuration Manager current branch\n\nThis update is available in the **Updates and Servicing** node of the Configuration Manager console for versions 2603 and 2509 with the applicable update rollup installed:\n\n- Version 2603: KB [39169655](39169655.md): Update rollup for Microsoft Configuration Manager version 2603\n- Version 2509: KB [37864969](../2509/37864969.md): Second update rollup for Microsoft Configuration Manager version 2509\n\n### Restart information\n\nThis update doesn't require a computer restart. However a [site reset](../../core/se\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2603/40430090.md",
+          "title": "Security update for Microsoft Configuration Manager versions 2603 and 2509",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2603/40430090",
+          "old_url": null,
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/2603/40430090.md"
+        }
+      ],
+      "lines_added": 99,
+      "lines_removed": 0
+    },
+    {
+      "id": "da186e177596-73a866a2a2ed",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Summary of changes in Configuration Manager current branch, version 2609",
+      "summary": "The captured documentation changed in “Additional fixes and changes in the December 11, 2026 release”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The December 11, 2026 release fixes issues introduced in the original generally available version 2609 update. It also includes security improvements and a new CMG enhanced security prerequisite check. Fixes carried forward from the original version 2609 release are listed separately below.\n\n### Microsoft Entra user group discovery removes Active Directory group relationships\n\nA full [Microsoft Entra user group discovery](../../core/servers/deploy/configure/about-discovery-methods.md#bkmk_azuregroupdisco) cycle might remove Active Directory user-group relationships from the Configuration Manager database. User collections with query-based membership rules that depend on Active Directory group membership might lose some or all members after collection evaluation. Deployments targeted to these collections might no longer reach the intended users.\n\n### Security improvements\n\nSecurity fixes address the SMS Provider, inventory, SMS Database Monitor, software updates, and management points.\n\n### Blocking prerequisite check for CMG enhanced security\n\nA new upgrade prerequisite check requires **CMG enhanced security** to be enabled for existing cloud management gateways (CMGs). If enhanced security isn't enabled, the check blocks the upgrade. Before upgrading, in the Configuration Manager console, go to **Administration** &gt; **Cloud Services** &gt; **Cloud Management Gateway**, select the CMG, and select **CMG enhanced security**. Complete the workflow before retrying the prerequisite check. For background, see [CMG enhanced security option](../../core/plan-design/changes/whats-new-in-version-2409.md#cmg-enhanced-security-option). For the workflow and required Azure permissions, see [CMG shared key access changes](../../core/servers/deploy/install/release-notes.md#cmg-shared-\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "For the additional fixes, security improvements, and CMG enhanced security configuration guidance for this release, see [KB39838027: Catch-up update for Microsoft Configuration Manager version 2609](39838027.md). That update brings installations of the original GA and early update ring packages to the equivalent of the December 11, 2026 GA release for those fixes. Fixes carried forward from the original version 2609 release are listed separately below.",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2609/2377842.md",
+          "title": "Summary of changes in Configuration Manager current branch, version 2609",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/2377842",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/hotfix/2609/2377842.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/2609/2377842.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 64,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/b1cfdec6-b0c3-4209-818c-736879856e0e",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/4c50f262-d533-4ba4-9d4a-08899ec3a3d1"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-29T00:00:00Z",
+          "after": "2026-12-11T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/2d0723c1-cf38-4c30-ab3d-5df787b33270",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c"
+          ],
+          "after": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/6a8c83be-f1de-4e90-bde0-bd097999a60c"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "da186e177596-e2bac4b2f4ce",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Catch-up update for Microsoft Configuration Manager version 2609",
+      "summary": "This article was newly captured in the tracker. This does not establish when Microsoft first published it or released a feature.",
+      "kind": "new",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "# Catch-up update for Microsoft Configuration Manager version 2609\n\n*Applies to: Configuration Manager (current branch, version 2609)*\n\n## Summary of KB39838027\n\nThis catch-up update brings installations of the original generally available (GA) and early update ring releases of Microsoft Configuration Manager current branch, version 2609, to the equivalent of the latest GA release for the fixes described in this article. The latest GA update (package GUID: `A0A1C385-0CE3-4B70-9397-D0128C5AF4DA`) was released on December 11, 2026.\n\nThe update applies to installations from the following version 2609 packages:\n\n| Release | Release date | Package GUID |\n| --- | --- | --- |\n| Original GA | October 26, 2026 | `8B9745E4-B815-49D6-8FAA-5FDC8B3DF4FC` |\n| Early update ring | September 30, 2026 | `EEB7BD91-031A-4B7E-A49A-885D9EC848AC` |\n\nThe issues in the following section are the additional fixes from the December 11, 2026 GA release, including security improvements. Fixes already included in the original version 2609 release are documented in [Summary of changes in Configuration Manager current branch, version 2609](2377842.md#issues-that-are-fixed).\n\n> [!IMPORTANT]\n>\n> Installing this hotfix doesn't enable **CMG enhanced security**. Administrators who upgraded to an earlier version 2609 package must still complete the configuration process described in [Required action for CMG enhanced security](#required-action-for-cmg-enhanced-security).\n\n## Issues that are fixed\n\n### Microsoft Entra user group discovery removes Active Directory group relationships\n\nA full [Microsoft Entra user group discovery](../../core/servers/deploy/configure/about-discovery-methods.md#bkmk_azuregroupdisco) cycle might remove Active Directory user-group relationships from the Configuration Manager databas\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/2609/39838027.md",
+          "title": "Catch-up update for Microsoft Configuration Manager version 2609",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/2609/39838027",
+          "old_url": null,
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/2609/39838027.md"
+        }
+      ],
+      "lines_added": 160,
+      "lines_removed": 0
+    },
+    {
+      "id": "da186e177596-460ec6ae90de",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Configuration Manager hotfixes and update rollups",
+      "summary": "The captured article wording changed. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Hotfix",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- text: KB 40430090 Security update for Configuration Manager 2603 and 2509\n      url: 2603/40430090.md\n    - text: KB 40430090 Security update for Configuration Manager 2603 and 2509\n      url: 2603/40430090.md",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/hotfix/index.yml",
+          "title": "Configuration Manager hotfixes and update rollups",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/hotfix/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/hotfix/index.yml",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/hotfix/index.yml"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "      url: 2603/39169655.md"
+              },
+              {
+                "kind": "context",
+                "text": "    - text: KB 40345593 Bulk registration token verification fails after 2603 update rollup"
+              },
+              {
+                "kind": "context",
+                "text": "      url: 2603/40345593.md"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- title: Configuration Manager 2509"
+              },
+              {
+                "kind": "context",
+                "text": "  linkLists:"
+              },
+              {
+                "kind": "context",
+                "text": "  - linkListType: overview"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "      url: 2603/39169655.md"
+              },
+              {
+                "kind": "context",
+                "text": "    - text: KB 40345593 Bulk registration token verification fails after 2603 update rollup"
+              },
+              {
+                "kind": "context",
+                "text": "      url: 2603/40345593.md"
+              },
+              {
+                "kind": "added",
+                "text": "    - text: KB 40430090 Security update for Configuration Manager 2603 and 2509"
+              },
+              {
+                "kind": "added",
+                "text": "      url: 2603/40430090.md"
+              },
+              {
+                "kind": "context",
+                "text": "- title: Configuration Manager 2509"
+              },
+              {
+                "kind": "context",
+                "text": "  linkLists:"
+              },
+              {
+                "kind": "context",
+                "text": "  - linkListType: overview"
+              }
+            ]
+          },
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "      url: 2603/38982839.md"
+              },
+              {
+                "kind": "context",
+                "text": "    - text: KB 39398030 Security update for scripts, SMS Provider, MPE, and DDR"
+              },
+              {
+                "kind": "context",
+                "text": "      url: 2603/39398030.md"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- title: Configuration Manager 2503"
+              },
+              {
+                "kind": "context",
+                "text": "  linkLists:"
+              },
+              {
+                "kind": "context",
+                "text": "  - linkListType: overview"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "      url: 2603/38982839.md"
+              },
+              {
+                "kind": "context",
+                "text": "    - text: KB 39398030 Security update for scripts, SMS Provider, MPE, and DDR"
+              },
+              {
+                "kind": "context",
+                "text": "      url: 2603/39398030.md"
+              },
+              {
+                "kind": "added",
+                "text": "    - text: KB 40430090 Security update for Configuration Manager 2603 and 2509"
+              },
+              {
+                "kind": "added",
+                "text": "      url: 2603/40430090.md"
+              },
+              {
+                "kind": "context",
+                "text": "- title: Configuration Manager 2503"
+              },
+              {
+                "kind": "context",
+                "text": "  linkLists:"
+              },
+              {
+                "kind": "context",
+                "text": "  - linkListType: overview"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-11-03T00:00:00Z",
+          "after": "2026-12-13T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "da186e177596-b437bfad404a",
+      "observed_at": "2026-12-18T02:34:49Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "da186e1775966b81285e09fcabbb28cb179a93ad",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/da186e1775966b81285e09fcabbb28cb179a93ad",
+      "title": "Available third-party software update catalogs",
+      "summary": "The captured documentation changed in “Third-party update catalogs available for import”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Sum",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "| ASUS | <https://dlcdnccls.asus.com/data/ASUSCatalog/ASUSCatalog.cab> |",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md",
+          "title": "Available third-party software update catalogs",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/6d34223fea2b95d2a1836ab31a4f67ee062311fa/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/sum/deploy-use/third-party-software-update-catalogs.md"
+        }
+      ],
+      "lines_added": 3,
+      "lines_removed": 0,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": "| Custom catalog provider | URL |"
+              },
+              {
+                "kind": "context",
+                "text": "| --- | --- |"
+              },
+              {
+                "kind": "context",
+                "text": "| Adobe | Multiple catalogs are available from Adobe.   <https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/sccm.html> |"
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "| Centero Software Manager | <https://docs.software-manager.com/docs/csm-for-sccm> |"
+              },
+              {
+                "kind": "context",
+                "text": "| Dell | *Partner catalog* available in the **Third-Party Software Update Catalogs** node   <https://www.dell.com/support/article/sln311138/>    <https://downloads.dell.com/Catalog/DellSDPCatalogPC.cab>   https://downloads.dell.com/Catalog/DellSDPCatalog.cab |"
+              },
+              {
+                "kind": "context",
+                "text": "| Fujitsu | <https://support.ts.fujitsu.com/GFSMS/globalflash/FJSVUMCatalogForSCCM.cab> |"
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": "| Custom catalog provider | URL |"
+              },
+              {
+                "kind": "context",
+                "text": "| --- | --- |"
+              },
+              {
+                "kind": "context",
+                "text": "| Adobe | Multiple catalogs are available from Adobe.   <https://www.adobe.com/devnet-docs/acrobatetk/tools/DesktopDeployment/sccm.html> |"
+              },
+              {
+                "kind": "added",
+                "text": "| ASUS | <https://dlcdnccls.asus.com/data/ASUSCatalog/ASUSCatalog.cab> |"
+              },
+              {
+                "kind": "context",
+                "text": "| Centero Software Manager | <https://docs.software-manager.com/docs/csm-for-sccm> |"
+              },
+              {
+                "kind": "context",
+                "text": "| Dell | *Partner catalog* available in the **Third-Party Software Update Catalogs** node   <https://www.dell.com/support/article/sln311138/>    <https://downloads.dell.com/Catalog/DellSDPCatalogPC.cab>   https://downloads.dell.com/Catalog/DellSDPCatalog.cab |"
+              },
+              {
+                "kind": "context",
+                "text": "| Fujitsu | <https://support.ts.fujitsu.com/GFSMS/globalflash/FJSVUMCatalogForSCCM.cab> |"
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1032",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "6d34223fea2b-713525107b22",
       "observed_at": "2026-12-17T02:34:50Z",
@@ -28790,478 +29775,6 @@
           "field": "ms.reviewer",
           "label": "ms.reviewer",
           "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-2a85639d0ac0",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Windows Autopilot user-driven mode",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/user-driven.md",
-          "title": "Windows Autopilot user-driven mode",
-          "url": "https://learn.microsoft.com/en-us/autopilot/user-driven",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/user-driven.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/user-driven.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-094a4e6d3958",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Windows Autopilot: What's new",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/whats-new.md",
-          "title": "Windows Autopilot: What's new",
-          "url": "https://learn.microsoft.com/en-us/autopilot/whats-new",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/whats-new.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/whats-new.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-d5a32a490d71",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Deploy Microsoft Entra hybrid joined devices by using Intune and Windows Autopilot",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/windows-autopilot-hybrid.md",
-          "title": "Deploy Microsoft Entra hybrid joined devices by using Intune and Windows Autopilot",
-          "url": "https://learn.microsoft.com/en-us/autopilot/windows-autopilot-hybrid",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/windows-autopilot-hybrid.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/windows-autopilot-hybrid.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-e0b2d60100f9",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Windows Autopilot Reset",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/windows-autopilot-reset.md",
-          "title": "Windows Autopilot Reset",
-          "url": "https://learn.microsoft.com/en-us/autopilot/windows-autopilot-reset",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/windows-autopilot-reset.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/windows-autopilot-reset.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-e96623dcc711",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Windows Autopilot scenarios and capabilities",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Windows Autopilot",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/windows-autopilot-scenarios.md",
-          "title": "Windows Autopilot scenarios and capabilities",
-          "url": "https://learn.microsoft.com/en-us/autopilot/windows-autopilot-scenarios",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/windows-autopilot-scenarios.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/windows-autopilot-scenarios.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-cbcd9c9898ca",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Use a VPN and Per-App VPN Policy on Android Enterprise Devices in Microsoft Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Android"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/configuration/configure-vpn-android.md",
-          "title": "Use a VPN and Per-App VPN Policy on Android Enterprise Devices in Microsoft Intune",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/configuration/configure-vpn-android",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/configuration/configure-vpn-android.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/configuration/configure-vpn-android.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "wicale",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "tycast",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-0e9c198008f8",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Tutorial: Configure Slack to Use Intune for EMM and App Configuration",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/configuration/tutorial-configure-slack.md",
-          "title": "Tutorial: Configure Slack to Use Intune for EMM and App Configuration",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/configuration/tutorial-configure-slack",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/configuration/tutorial-configure-slack.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/configuration/tutorial-configure-slack.md"
-        }
-      ],
-      "lines_added": 0,
-      "lines_removed": 1,
-      "metadata_changes": [
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "bryanke",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-7c7b7c002467",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add and assign the Windows Company Portal app for Intune managed devices",
-      "summary": "Ownership information changed. Article text is unchanged.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-company-portal-autopilot.md",
-          "title": "Add and assign the Windows Company Portal app for Intune managed devices",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-company-portal-autopilot",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-company-portal-autopilot.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-company-portal-autopilot.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 2,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "nicolezhao-msftdocs",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "nicolezhao",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-a6bd8517b3ef",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Add the macOS Company Portal App",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "macOS"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "intune/app-management/deployment/add-company-portal-macos.md",
-          "title": "Add the macOS Company Portal App",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/deployment/add-company-portal-macos",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/intune/app-management/deployment/add-company-portal-macos.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/intune/app-management/deployment/add-company-portal-macos.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "iye-ms",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "iye",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "arnab",
           "after": null,
           "first_captured": false
         }
