@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T02:35:29.968951Z",
-  "latest_commit_at": "2026-12-18T02:34:49Z",
+  "generated_at": "2026-12-18T20:32:50.272742Z",
+  "latest_commit_at": "2026-12-18T20:32:12Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,1025 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11199,
+  "total_updates": 11220,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "a756d9fa024a-8c366e9a8f6f",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Enable cloud attach for Configuration Manager",
+      "summary": "The captured documentation changed in “Import a previously created Microsoft Entra application (optional)”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Cloud Attach",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "From the onboarding page in the **Cloud Attach Configuration Wizard** (**Co-management Configuration Wizard** in versions 2103 and earlier), select **Optionally import a separate web app to synchronize Configuration Manager client data to Microsoft Intune Endpoint Manager center**. This option will prompt you to specify the following information for your Microsoft Entra app:\n- The imported application needs to be configured as follows:",
+      "after": "From the onboarding page in the **Cloud Attach Configuration Wizard** (**Co-management Configuration Wizard** in versions 2103 and earlier), select **Optionally import a separate web app to synchronize Configuration Manager client data to Microsoft Intune Endpoint Manager center**. This option prompts you to specify the following information for your Microsoft Entra app:\n- Configure the imported application as follows:",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/cloud-attach/enable.md",
+          "title": "Enable cloud attach for Configuration Manager",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/cloud-attach/enable",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/cloud-attach/enable.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/configmgr/cloud-attach/enable.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 2
+    },
+    {
+      "id": "a756d9fa024a-62f5ba30129d",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Client installation methods in Configuration Manager",
+      "summary": "The captured documentation changed in “Client push installation; Software update point-based installation”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Configuration Manager",
+      "area": "Core",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "You can use different methods to install the Configuration Manager client software. Use one method, or a combination of methods. This article describes each method, so you can learn which one works best for your organization.\n- Automatically uses client installation properties defined on the **Client** tab in the **Client Push Installation Properties** dialog box.\n- Can only be used on computers that have been discovered by Configuration Manager.\n- A client push installation account must be specified that has administrative rights to the intended client computer.\n- If Windows Server Update Services (WSUS) and group policy settings in Active Directory Domain Services are configured correctly, it can automatically install the client software on new computers.\n- Doesn't require computers to be discovered before the client can be installed.\n- Computers can read client installation properties that have been published to Active Directory Domain Services.\n- Doesn't require you to configure and maintain an installation account for the intended client computer.\n- To install new clients, you must configure a group policy object in Active Directory Domain Services with the client's active software update point and port.\n- If the Active Directory schema isn't extended for Configuration Manager, you must use group policy settings to provision computers with client installation properties.\n## Group policy installation\n- Doesn't require computers to be discovered before the client can be installed.\n- Computers can read client installation properties that have been published to Active Directory Domain Services.\n- Doesn't require you to configure and maintain an installation account for the intended client computer.\n- If the Active Directory schema isn't extended for Configuration Manag\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "You can use different methods to install the Configuration Manager client software. Use one method or a combination of methods. This article describes each method, so you can learn which one works best for your organization.\n- Automatically uses client installation properties defined on the **Client** tab in the **Client Push Installation Properties** dialog.\n- Can only be used on computers that Configuration Manager discovers.\n- You must specify a client push installation account that has administrative rights to the intended client computer.\n- If you configure Windows Server Update Services (WSUS) and Group Policy settings in Active Directory Domain Services correctly, it can automatically install the client software on new computers.\n- Doesn't require computers to be discovered before you install the client.\n- Computers can read client installation properties that you publish to Active Directory Domain Services.\n- You don't need to configure and maintain an installation account for the intended client computer.\n- To install new clients, you must configure a Group Policy object in Active Directory Domain Services with the client's active software update point and port.\n- If you don't extend the Active Directory schema for Configuration Manager, you must use Group Policy settings to provision computers with client installation properties.\n## Group Policy installation\n- Doesn't require computers to be discovered before you install the client.\n- Computers can read client installation properties that you publish to Active Directory Domain Services.\n- You don't need to configure and maintain an installation account for the intended client computer.\n- If you don't extend the Active Directory schema for Configuration Manager, you must use Group Policy settings to add client\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/core/clients/deploy/plan/client-installation-methods.md",
+          "title": "Client installation methods in Configuration Manager",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/clients/deploy/plan/client-installation-methods",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/core/clients/deploy/plan/client-installation-methods.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/configmgr/core/clients/deploy/plan/client-installation-methods.md"
+        }
+      ],
+      "lines_added": 26,
+      "lines_removed": 25,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn about the methods of installing the Configuration Manager client.",
+          "after": "Compare Configuration Manager client installation methods, including client push, group policy, and Intune MDM. Learn which method best fits your organization.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-10-18T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-da0b8db5e5d8",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "How to enable TLS 1.2",
+      "summary": "The captured documentation changed in “Enabling TLS 1.2; Tasks for Configuration Manager clients, site servers, and remote site systems”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Configuration Manager",
+      "area": "Core",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Configuration Manager relies on many different components for secure communication. The protocol that's used for a given connection depends on the capabilities of the relevant components on both the client and server side. If any component is out-of-date or not properly configured, the communication might use an older, less secure protocol. To correctly enable Configuration Manager to support TLS 1.2 for all secure communications, you must enable TLS 1.2 for all required components. The required components depend on your environment and the Configuration Manager features that you use.\n> Start this process with the clients, especially previous versions of Windows. Before enabling TLS 1.2 and disabling the older protocols on the Configuration Manager servers, make sure that all clients support TLS 1.2. Otherwise, the clients can't communicate with the servers and can be orphaned.\nTo enable TLS 1.2 for components that Configuration Manager depends on for secure communication, you'll need to do multiple tasks on both the clients and the site servers.\nThere are basically five areas that Configuration Manager uses encryption protocols like TLS 1.2:\n- Management point, SMS Executive, and SMS Provider communications with SQL. Configuration Manager always encrypts SQL Server communications.\nHTTPS will always negotiate the highest protocol version that is supported by both the client and server in an encrypted conversation. On establishing a connection, the client sends a message to the server with its highest available protocol. If the server supports the same version, it sends a message using that version. This negotiated version is the one that is used for the connection. If the server doesn't support the version presented by the client, the server message will specify the hig\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Configuration Manager relies on many different components for secure communication. The protocol that you use for a connection depends on the capabilities of the components of both the client and server. If any component is out-of-date or not properly configured, the communication might use an older, less secure protocol. To correctly enable Configuration Manager to support TLS 1.2 for all secure communications, enable TLS 1.2 for all required components. The required components depend on your environment and the Configuration Manager features that you use.\n> Start this process with the clients, especially previous versions of Windows. Before you enable TLS 1.2 and disable the older protocols on the Configuration Manager servers, ensure that all clients support TLS 1.2. Otherwise, the clients can't communicate with the servers and can be orphaned.\nTo enable TLS 1.2 for components that Configuration Manager depends on for secure communication, complete the following tasks on both the clients and the site servers.\nConfiguration Manager uses encryption protocols like TLS 1.2 in these five areas:\n- Management point, SMS Executive, and SMS Provider communications with SQL Server. Configuration Manager always encrypts SQL Server communications.\nHTTPS always negotiates the highest protocol version that both the client and server support in an encrypted conversation. When you establish a connection, the client sends a message to the server with its highest available protocol.\n\nIf the server supports the same version, it sends a message by using that version. This negotiated version is the one that is used for the connection. If the server doesn't support the version presented by the client, the server message specifies the highest version it can use.\n\nFor more information, see\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/core/plan-design/security/enable-tls-1-2.md",
+          "title": "How to enable TLS 1.2",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/plan-design/security/enable-tls-1-2",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/core/plan-design/security/enable-tls-1-2.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/configmgr/core/plan-design/security/enable-tls-1-2.md"
+        }
+      ],
+      "lines_added": 21,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Overview of how to enable TLS 1.2 for Configuration Manager.",
+          "after": "Enable TLS 1.2 in Configuration Manager to secure client and server communication. Learn which components to update and how to avoid orphaning older clients.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-10-18T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-a449049c5d0a",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Frequently asked questions for Configuration Manager branches and licensing",
+      "summary": "The captured article wording changed. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Core",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "or with equivalent subscription rights, may install and use the current branch of Configuration Manager.\n      of Configuration Manager. Customers who have perpetual license rights to Configuration Manager may then install and",
+      "after": "or with equivalent subscription rights, can install and use the current branch of Configuration Manager.\n      of Configuration Manager. Customers who have perpetual license rights to Configuration Manager can then install and",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/configmgr/core/understand/product-and-licensing-faq.yml",
+          "title": "Frequently asked questions for Configuration Manager branches and licensing",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/core/understand/product-and-licensing-faq",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/core/understand/product-and-licensing-faq.yml",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/configmgr/core/understand/product-and-licensing-faq.yml"
+        }
+      ],
+      "lines_added": 5,
+      "lines_removed": 4,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Find answers for common product and license questions for Configuration Manager.",
+          "after": "Find answers for common product and license questions for Configuration Manager, including current branch and the long-term servicing branch (LTSB) versions.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-12-16T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-40df0613cdb2",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Windows Defender Application Control management with Configuration Manager",
+      "summary": "The captured documentation changed in “Using Application Control with Configuration Manager; What can run when you deploy an Application Control policy?”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Configuration Manager",
+      "area": "Protect",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Windows Defender Application Control is designed to protect devices against malware and other untrusted software. It prevents malicious code from running by ensuring that only approved code, that you know, can be run.\n1. **Enforcement enabled** - Only trusted executables are allowed to run.\n2. **Audit only** - Allow all executables to run, but log untrusted executables that run in the local client event log.\n- Windows OS components\n  - Optionally, software with a good reputation as determined by the Microsoft Intelligent Security Graph (ISG). The ISG includes Windows Defender SmartScreen and other Microsoft services. The device must be running Windows Defender SmartScreen and Windows 10 version 1709 or later for this software to be trusted.\nTo use Application Control with Configuration Manager, devices must be running supported versions of:\n> Existing Application Control policies created with Configuration Manager version 2006 or earlier won't work with Windows Server. To support Windows Server, create new Application Control policies.\n- Once a policy is successfully processed on a device, Configuration Manager is configured as a *managed installer* on that client. After the policy processes, software deployed by Configuration Manager is automatically trusted. Before the device processes the Application Control policy, software installed by Configuration Manager isn't automatically trusted.\n  > For example, you can't use the **Install Application** step in a task sequence to install applications during an OS deployment. For more information, see [Task sequence steps - Install Application](../../osd/understand/task-sequence-steps.md#BKMK_InstallApplication).\n- The default compliance evaluation schedule for Application Control policies is every day. This schedule is confi\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Windows Defender Application Control is designed to protect devices against malware and other untrusted software. It prevents malicious code from running by ensuring that only approved code can run.\n- **Enforcement enabled**. Only trusted executables are allowed to run.\n- **Audit only**. Allow all executables to run, but log untrusted executables that run in the local client event log.\n- Windows operating system components\n\n  - Optionally, software with a good reputation as determined by the Microsoft Intelligent Security Graph (ISG). The ISG includes Windows Defender SmartScreen and other Microsoft services. The device must run Windows Defender SmartScreen and Windows 10 version 1709 or later for this software to be trusted.\nTo use Application Control with Configuration Manager, devices must run supported versions of:\n> Existing Application Control policies created with Configuration Manager version 2006 or earlier don't work with Windows Server. To support Windows Server, create new Application Control policies.\n- When a device successfully processes a policy, Configuration Manager is configured as a *managed installer* on that client. After the policy processes, software deployed by Configuration Manager is automatically trusted. Before the device processes the Application Control policy, software installed by Configuration Manager isn't automatically trusted.\n  > For example, you can't use the **Install Application** step in a task sequence to install applications during an operating system deployment. For more information, see [Task sequence steps - Install Application](../../osd/understand/task-sequence-steps.md#BKMK_InstallApplication).\n- The default compliance evaluation schedule for Application Control policies is every day. You can configure this schedule duri\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager.md",
+          "title": "Windows Defender Application Control management with Configuration Manager",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/configmgr/protect/deploy-use/use-device-guard-with-configuration-manager.md"
+        }
+      ],
+      "lines_added": 25,
+      "lines_removed": 25,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn how to use Configuration Manager to manage Windows Defender Application Control.",
+          "after": "Windows Defender Application Control in Configuration Manager helps block untrusted software. Learn how to create, deploy, and monitor policies to secure devices.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-12-16T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-2ce2363b87b8",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Enable Microsoft Intune tenant attach: Device sync and device actions",
+      "summary": "The captured documentation changed in “Enable device upload when co-management is already enabled; Enable device upload when co-management isn't enabled”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Configuration Manager",
+      "area": "Tenant Attach",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Microsoft Intune family of products is an integrated solution for managing all of your devices. Microsoft brings together Configuration Manager and Intune into a single console called **Microsoft Intune admin center**. You can upload your Configuration Manager devices to the cloud service and take actions from the **Devices** blade in the admin center.\n> When you attach your Configuration Manager site with a Microsoft Intune tenant, the site sends more data to Microsoft. [Tenant attach data collection](data-collection.md) article summarizes the data that is sent.\nIf you have co-management enabled currently, you must use the co-management properties to enable device upload. When co-management isn't already enabled, [Use the **Cloud Attach Configuration Wizard**](#bkmk_config) to enable device upload instead. Before you enable tenant attach, verify that the [prerequisites for tenant attach](prerequisites.md) are met.\nWhen co-management is already enabled, edit the co-management properties to enable device upload using the instructions below:\n4. Check the option to **Enable Endpoint analytics for devices uploaded to Microsoft Endpoint Manager** if you also want to get insights for optimizing the end-user experience in [endpoint analytics](../../endpoint-analytics/index.md).\n5. Check the option to **Enforce Role-based Access Control** for the devices uploading to cloud service. By default, SCCM RBAC is enforced along with Intune RBAC when you're uploading your Configuration Manager devices to the cloud service. Hence, the checkbox is checked by default. If you want to enforce only Intune RBAC or if you're using cloud-only account, you must uncheck the option.\n6. Check the option to **Enable Uploading Microsoft Defender for Endpoint data for reporting on devices uploaded\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "The Microsoft Intune family of products is an integrated solution for managing all of your devices. Microsoft brings together Configuration Manager and Intune into a single console called **Microsoft Intune admin center**. You can upload your Configuration Manager devices to the cloud service and take actions from the **Devices** pane in the admin center.\n> When you attach your Configuration Manager site with a Microsoft Intune tenant, the site sends more data to Microsoft. For more information about that data, see [Tenant attach data collection](data-collection.md).\nIf you currently have co-management enabled, use the co-management properties to enable device upload. When co-management isn't already enabled, [Use the **Cloud Attach Configuration Wizard**](#bkmk_config) to enable device upload instead. Before you enable tenant attach, verify that the [prerequisites for tenant attach](prerequisites.md) are met.\nWhen co-management is already enabled, edit the co-management properties to enable device upload by using the following instructions:\n4. Select the option to **Enable Endpoint analytics for devices uploaded to Microsoft Endpoint Manager** if you also want to get insights for optimizing the end-user experience in [endpoint analytics](../../endpoint-analytics/index.md).\n5. Check the option to **Enforce Role-based Access Control** for the devices uploading to cloud service. By default, SCCM RBAC is enforced along with Intune RBAC when you upload your Configuration Manager devices to the cloud service. Hence, the checkbox is selected by default. If you want to enforce only Intune RBAC or if you're using cloud-only account, unselect the option.\n6. Select the option to **Enable Uploading Microsoft Defender for Endpoint data for reporting on devices uploaded to Microsoft\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/configmgr/tenant-attach/device-sync-actions.md",
+          "title": "Enable Microsoft Intune tenant attach: Device sync and device actions",
+          "url": "https://learn.microsoft.com/en-us/intune/configmgr/tenant-attach/device-sync-actions",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/configmgr/tenant-attach/device-sync-actions.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/configmgr/tenant-attach/device-sync-actions.md"
+        }
+      ],
+      "lines_added": 42,
+      "lines_removed": 36,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-12-16T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-d7b4af3cf6c4",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Create a Settings Catalog policy using your imported GPOs in Microsoft Intune",
+      "summary": "The captured documentation changed in “Before you begin; Review and migrate your GPOs to a Settings Catalog policy”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "You can import your on-premises Group Policy Objects (GPOs), and create an Intune policy using these imported settings. This policy can be deployed to users and devices managed by your organization.\nWith Group Policy Analytics, you import your on-premises GPOs. It analyzes your imported GPOs, and shows the settings that are also available in Microsoft Intune. For the settings that are available, you can create a [Settings Catalog policy](settings-catalog/index.md), and then deploy the policy to your managed devices.\nThis article shows you how to create the policy from your imported GPOs. For more information and an overview on Group Policy Analytics, go to [Analyze your on-premises group policy objects (GPO) using Group Policy analytics in Microsoft Intune](import-group-policy-analytics.md).\n  For more information about the permissions included with the built-in Intune roles, go to [built-in admin roles](../fundamentals/role-based-access-control/overview.md#built-in-roles). For information on custom roles, go to [assign permissions to custom roles](../fundamentals/role-based-access-control/create-custom-role.md#custom-role-permissions).\n  For the specific steps, go to [Import and analyze your on-premises GPOs using Group Policy analytics in Intune](import-group-policy-analytics.md#import-gpos-and-run-analytics).\n- Only admins scoped to the GPO can create a settings catalog policy from that imported GPO. Scope tags are first applied during import of the GPO and can be edited. If a scope tag isn't or wasn't selected during the GPO import, then the **Default** scope tag is automatically used.\nAfter you [import your GPOs](import-group-policy-analytics.md#import-gpos-and-run-analytics), review the settings that can be migrated. Remember, some settings don't make sense on clo\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "You can import your on-premises Group Policy Objects (GPOs). Create an Intune policy using these imported settings. Deploy this policy to users and devices managed by your organization.\nBy using Group Policy Analytics, import your on-premises GPOs. It analyzes your imported GPOs, and shows the settings that are also available in Intune. For the settings that are available, you can create a [Settings Catalog policy](settings-catalog/index.md), and then deploy the policy to your managed devices.\nThis article shows you how to create the policy from your imported GPOs. For more information and an overview on Group Policy Analytics, see [Analyze your on-premises group policy objects (GPO) using Group Policy analytics in Microsoft Intune](import-group-policy-analytics.md).\n  For more information about the permissions included with the built-in Intune roles, see [built-in admin roles](../fundamentals/role-based-access-control/overview.md#built-in-roles). For information on custom roles, see [assign permissions to custom roles](../fundamentals/role-based-access-control/create-custom-role.md#custom-role-permissions).\n  For the specific steps, see [Import and analyze your on-premises GPOs using Group Policy analytics in Intune](import-group-policy-analytics.md#import-gpos-and-run-analytics).\n- Only admins scoped to the GPO can create a settings catalog policy from that imported GPO. You apply scope tags during import of the GPO and can edit them. If you don't select a scope tag during the GPO import, the **Default** scope tag is automatically used.\nAfter you [import your GPOs](import-group-policy-analytics.md#import-gpos-and-run-analytics), review the settings that you can migrate. Some settings don't make sense on cloud native endpoints, like Windows devices. After you review th\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/migrate-group-policy.md",
+          "title": "Create a Settings Catalog policy using your imported GPOs in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/migrate-group-policy",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/migrate-group-policy.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/migrate-group-policy.md"
+        }
+      ],
+      "lines_added": 36,
+      "lines_removed": 35,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "After you import your Windows group policy objects in Microsoft Intune, use the migrate feature to transfer your GPOs to a Settings Catalog policy. This policy uses your imported GPOs, and can be assigned to users and devices managed by your organizations.",
+          "after": "After you import your Windows group policy objects in Microsoft Intune, use the migrate feature to transfer your GPOs to a Settings Catalog policy.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-20T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-9cd7ffd4a495",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Configure ADMX settings using the settings catalog in Microsoft Intune",
+      "summary": "The captured documentation changed in “Before you begin; Create the policy”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The [Intune settings catalog](index.md) includes **Administrative Templates** that you can use to help manage Windows client devices. These settings are built in to Intune (no downloading), and don't require any customizations, including using OMA-URI.\nThis article describes the steps to use the administrative templates in the settings catalog. When the settings catalog policy is created, you can assign or deploy this profile to Windows client devices in your organization.\n- The Windows settings use the [Windows policy CSPs](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies). The CSPs work on different editions of Windows, such as Home, Professional, Enterprise, and so on. To see if a CSP works on a specific edition, go to [Windows policy CSPs](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies).\n- The Windows settings in Intune correlate to the on-premises group policy path you see in Local Group Policy Editor (`gpedit`).\n- Starting with the December 2412 release, the **Templates** &gt; **Administrative Templates** profile type in the Intune admin center is deprecated and read-only. For more information on this change, see [Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/t5/intune-customer-success/support-tip-windows-device-configuration-policies-migrating-to/ba-p/4189665).\n   [![See the settings that apply to users and that apply to devices in the settings catalog in Microsoft Intune and Intune admin center](media/configure-admx-templates-windows/settings-catalog-administrat\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "The [Intune settings catalog](index.md) includes **Administrative Templates** that you can use to help manage Windows client devices. Intune includes these settings. You don't need to download them, and they don't require any customizations, including using OMA-URI.\nThis article describes the steps to use the administrative templates in the settings catalog. When you create the settings catalog policy, you can assign or deploy this profile to Windows client devices in your organization.\n- The Windows settings use the [Windows policy CSPs](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies). The CSPs work on different editions of Windows, such as Home, Professional, and Enterprise. To see if a CSP works on a specific edition, see [Windows policy CSPs](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-configuration-service-provider#policies-supported-by-group-policy-and-admx-backed-policies).\n- The Windows settings in Intune correlate to the on-premises Group Policy path you see in Local Group Policy Editor (`gpedit`).\n- Starting with the December 2412 release, the **Templates** &gt; **Administrative Templates** profile type in the Intune admin center is deprecated and read-only. For more information, see [Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/t5/intune-customer-success/support-tip-windows-device-configuration-policies-migrating-to/ba-p/4189665).\n   [![Screenshot that shows the settings that apply to users and that apply to devices in the settings catalog in Microsoft Intune and Intune admin center.](media/configure-admx-templates-windows/settings-catalog-ad\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/settings-catalog/configure-admx-templates-windows.md",
+          "title": "Configure ADMX settings using the settings catalog in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/configure-admx-templates-windows",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/settings-catalog/configure-admx-templates-windows.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/settings-catalog/configure-admx-templates-windows.md"
+        }
+      ],
+      "lines_added": 17,
+      "lines_removed": 17,
+      "metadata_changes": [
+        {
+          "field": "author",
+          "label": "Author",
+          "before": "iceorbital",
+          "after": "TimShererWithAquent",
+          "first_captured": false
+        },
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Use the settings catalog to configure administrative templates (ADMX) in Microsoft Intune on Windows 10/11 client devices. You can configure some Control Panel features, Start menu and task bar notifications, event log service, prevent IIS installation, and more.",
+          "after": "Use the settings catalog to configure administrative templates (ADMX) in Microsoft Intune on Windows client devices.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-09-25T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "ms.update-cycle",
+          "label": "ms.update-cycle",
+          "before": "180-days",
+          "after": null,
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-0e2d60380430",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Use BIOS configuration profiles on Windows devices in Microsoft Intune",
+      "summary": "The captured documentation changed in “Prerequisites; Step 1 - Create the configuration file and deploy the app”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "For example, you want to prevent end users from reimaging the device and getting out of Intune management. For this task, you create a BIOS configuration file that disables booting from USB. Then, you add this file to the Intune policy and enable a BIOS password. These steps make sure the configuration isn't overwritten.\n- To configure the Intune policies, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, go to:\n- Make sure the devices don't have an existing BIOS password configured. This feature requires that Intune have the BIOS password. If Intune doesn't have the BIOS password of the device, then it can't update the BIOS configuration.\n1. Create the configuration file using an OEM tool. In the file, add and configure the features you want to configure. You can add any configuration settings that the OEM supports.\n2. When you create the configuration file, there's a coordinating Win32 app provided by the OEM. Deploy the OEM Win32 app to the devices. This app:\n   For Dell, you can download the [Dell Command](https://www.dell.com/support/kbdoc/000214308/dell-command-endpoint-configure-for-microsoft-intune) (opens Dell's web site) app.\n   - Assign the app to the group or assignment filter you create in [the next step](#step-2---create-a-group-or-use-an-assignment-filter) (in this article).\n   For information on Win32 apps in Intune, go to [Add, assign, and monitor a Win32 app in Microsoft Intune](../../app-management/deployment/add-win32.md).\n- **Option 1** - Create a group that includes the devices. When you create the app policy and the BIOS configuration policy, you assign the policies to this group.\n- **Option 2** - Use an assignment filter based on th\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "For example, you want to prevent end users from reimaging the device and getting out of Intune management. For this task, you create a BIOS configuration file that disables booting from USB. Add this file to the Intune policy and enable a BIOS password. These steps make sure the configuration isn't overwritten.\n- To configure the Intune policies, at a minimum, sign in to the Intune admin center with the **Policy and Profile manager** role. For information on the built-in roles in Intune, and what they can do, see:\n- Make sure the devices don't have an existing BIOS password configured. This feature requires that Intune have the BIOS password. If Intune doesn't have the BIOS password of the device, it can't update the BIOS configuration.\n1. Create the configuration file using an OEM tool. In the file, add and configure the features you want to configure. You can add any configuration settings that the manufacturer supports.\n2. When you create the configuration file, there's a coordinating Win32 app provided by the manufacturer. Deploy the OEM Win32 app to the devices. This app:\n   For Dell, you can download the [Dell Command](https://www.dell.com/support/kbdoc/000214308/dell-command-endpoint-configure-for-microsoft-intune) app.\n   - Assign the app to the group or assignment filter you create in [the next step](#step-2---create-a-group-or-use-an-assignment-filter).\n   For information on Win32 apps in Intune, see [Add, assign, and monitor a Win32 app in Microsoft Intune](../../app-management/deployment/add-win32.md).\n- **Option 1**. Create a group that includes the devices. When you create the app policy and the BIOS configuration policy, you assign the policies to this group.\n- **Option 2**. Use an assignment filter based on the device manufacturer. When you create the fi\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-bios-windows.md",
+          "title": "Use BIOS configuration profiles on Windows devices in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-bios-windows",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/templates/configure-bios-windows.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/templates/configure-bios-windows.md"
+        }
+      ],
+      "lines_added": 34,
+      "lines_removed": 33,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. You use an OEM tool to create a configuration file with the settings. You deploy an OEM Win32 app to the devices to read the configuration file and BIOS passwords. Then, you create a BIOS configuration policy in Intune to add the configuration file and assign the policy to your devices.",
+          "after": "Learn more about the BIOS configuration profile that can manage traditional BIOS settings in Microsoft Intune. Create a configuration file with the settings.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-06-06T00:00:00Z",
+          "after": "2026-12-07T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-a9850811fe28",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Delivery Optimization settings in Microsoft Intune",
+      "summary": "The captured documentation changed in “Create the profile; Related content”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> In April 2025, the settings format of the Delivery Optimization template was updated. Profiles for this new platform use the settings format as found in the Settings Catalog. With this change you can no longer create new versions of the old profile. Your existing instances of the old profile remain available to use.\n> For more information about this change, see the Intune Customer Success blog at [Support tip: Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-windows-device-configuration-policies-migrating-to-unified-settings-/4189665).\n- Learn about [Delivery Optimization updates](https://learn.microsoft.com/en-us/windows/deployment/update/waas-delivery-optimization) in the Windows documentation.\n   - **Description**: Enter a description for the profile. This setting is optional, but recommended.\n7. On the **Configuration settings** page, define how you want updates and apps to download. For information about the settings that are available in the template, drill in to the information icon and then select the *Learn more* link to view that settings Configuration Service Provider (CSP) details directly from Windows.\n   When you're done configuring settings, select **Next**.\n8. On the **Scope tags** page (optional), assign scope tags to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information about scope tags, see [Use RBAC and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags.md).\n9. On the **Assignments** page, select the groups that receive this profile. For more information on assigning profiles, see [Assign user and device profiles](../assign-device-profile.m\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "> In April 2025, the settings format of the Delivery Optimization template was updated. Profiles for this new platform use the settings format as found in the Settings Catalog. With this change, you can no longer create new versions of the old profile. Your existing instances of the old profile remain available to use.\n> For more information, see the Intune Customer Success blog at [Support tip: Windows device configuration policies migrating to unified settings platform in Intune](https://techcommunity.microsoft.com/blog/intunecustomersuccess/support-tip-windows-device-configuration-policies-migrating-to-unified-settings-/4189665).\nLearn about [Delivery Optimization updates](https://learn.microsoft.com/en-us/windows/deployment/update/waas-delivery-optimization).\n   - **Description**: Enter a description for the profile.\n7. On the **Configuration settings** page, define how you want updates and apps to download. For information about the settings that are available in the template, select the information icon and then select **Learn more** to view that settings Configuration Service Provider (CSP) details directly from Windows.\n   When you finish configuring settings, select **Next**.\n8. On the **Scope tags** page (optional), assign scope tags to filter the profile to specific IT groups, such as `US-NC IT Team` or `JohnGlenn_ITDepartment`. For more information, see [Use RBAC and scope tags for distributed IT](../../fundamentals/role-based-access-control/scope-tags.md).\n9. On the **Assignments** page, select the groups that receive this profile. For more information, see [Assign user and device profiles](../assign-device-profile.md).\n10. On the **Review + create** page, choose **Create**. The profile is created and is shown in the list.\n## Related content",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-delivery-optimization-windows.md",
+          "title": "Delivery Optimization settings in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-delivery-optimization-windows",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/templates/configure-delivery-optimization-windows.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/templates/configure-delivery-optimization-windows.md"
+        }
+      ],
+      "lines_added": 11,
+      "lines_removed": 11,
+      "metadata_changes": [
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-04-23T00:00:00Z",
+          "after": "2026-12-07T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-6f7949573fc6",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Add email settings to devices using Intune",
+      "summary": "The captured documentation changed in “Before you begin; Step 1 - Deploy your email app”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Microsoft Intune includes different email settings you can deploy to devices in your organization. Email device configuration profiles include the connection settings used by your email app to access organization email.\nConfiguring email settings in Intune is a two-step process. First, you deploy the email app, and then you create and deploy the email profile.\nMost platforms have a native or built-in email app on the device. Using Intune, you can configure the built-in email app or deploy other email apps that connect to your email system, like Microsoft Exchange. In another Intune profile, you add your email system settings, like an email server name and authentication method.\nWhen the policies are ready, you assign them to your users and groups. Once assigned, your users get access to your organization's email without configuring it themselves.\nWhen you configure the email settings using Intune, you:\nYou can use email profiles to configure email settings for the following devices:\n- Email profiles are deployed for the user who enrolled the device. To configure the email profile, Intune uses the Microsoft Entra properties in the email profile of the user during enrollment. The email app your organization uses must support Microsoft Entra identities.\n- Email is based on identity and user settings. Email profiles are typically assigned to user groups, not device groups. Some considerations:\n  - If the email profile includes user certificates, then assign the email profile to user groups. You can assign multiple user certificate profiles. These multiple profiles create a chain of profile deployments. Deploy this profile chain to user groups.\n    If one profile in this chain is deployed to a device group, users can be continuously prompted to enter their password.\n  - Devi\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Intune includes different email settings you can deploy to devices in your organization. Email device configuration profiles include the connection settings your email app uses to access organization email.\nConfiguring email settings in Intune is a two-step process. First, deploy the email app. Then, create and deploy the email profile.\nMost platforms have a native or built-in email app on the device. By using Intune, you can configure the built-in email app or deploy other email apps that connect to your email system, like Exchange. In another Intune profile, add your email system settings, like an email server name and authentication method.\nWhen the policies are ready, assign them to your users and groups. When assigned, your users get access to your organization's email without configuring it themselves.\nWhen you configure the email settings by using Intune, you:\nUse email profiles to configure email settings for the following devices:\n- Intune deploys email profiles for the user who enrolls the device. To configure the email profile, Intune uses the Microsoft Entra properties in the user's email profile during enrollment. The email app your organization uses must support Entra identities.\n- Email is based on identity and user settings. Typically, you assign email profiles to user groups, not device groups. Some considerations:\n  - If the email profile includes user certificates, assign the email profile to user groups. You can assign multiple user certificate profiles. These multiple profiles create a chain of profile deployments. Deploy this profile chain to user groups.\n    If you deploy one profile in this chain to a device group, users might be continuously prompted to enter their password.\n  - Device groups are typically used when there's no primary user, or i\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-email.md",
+          "title": "Add email settings to devices using Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-email",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/templates/configure-email.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/templates/configure-email.md"
+        }
+      ],
+      "lines_added": 91,
+      "lines_removed": 90,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Create an email device configuration profile in Microsoft Intune, and deploy this profile to Android device administrator, Android Enterprise, iOS, iPadOS, and Windows devices. Use email profiles to configure common email settings, including a Microsoft Exchange email server. Add authentication methods to connect to corporate email on devices you manage.",
+          "after": "Create an email device configuration profile in Microsoft Intune, and deploy this profile to Android, iOS, iPadOS, and Windows devices.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-19T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-3604f06e7432",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Set up per-app Virtual Private Network (VPN) for iOS/iPadOS devices in Intune",
+      "summary": "The captured documentation changed in “Per-app VPN with Microsoft Tunnel or Zscaler; Prerequisites”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Some VPNs allow username and password authentication with per-app VPN. Meaning, users need to enter a username and password to connect to the VPN.\n> - On iOS/iPadOS, per-app VPN isn't supported for IKEv2 VPN profiles.\nMicrosoft Tunnel and Zscaler Private Access (ZPA) integrate with Microsoft Entra ID for authentication. When using Tunnel or ZPA, you don't need the [trusted certificate](#step-2---create-a-trusted-certificate-profile) or [SCEP or PKCS certificate](#step-3---create-a-scep-or-pkcs-certificate-profile) profiles (described in this article).\nIf you have a per-app VPN profile set up for Zscaler, then opening one of the associated apps doesn't automatically connect to ZPA. Instead, the user needs to sign in to the Zscaler app. Then, remote access is limited to the associated apps.\n  4. Add the name of the certificate authority (CA) that issued the certificate for authentication to the VPN server.\n     If the CA presented by the device matches a CA in the Trusted CA list on the VPN server, then the VPN server successfully authenticates the device.\n  To prove its identity, the VPN server presents the certificate to the device. The device must accept the certificate without prompting the user. To confirm the automatic approval of the certificate, you create a trusted certificate profile in Intune (in this article). The Intune trusted certificate profile must include the VPN server's root certificate (`.cer` file) issued by the Certification Authority (CA).\n- Must include the users or devices that will use per-app VPN.\n- Will receive all the Intune policies you create in this article.\nFor the steps to create a new group, go to [Add groups to organize users and devices](../../fundamentals/tenant-administration/add-groups.md).\nImport the VPN server's root certificate\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Some VPNs allow username and password authentication with per-app VPN. Users need to enter a username and password to connect to the VPN.\n> On iOS/iPadOS, per-app VPN isn't supported for IKEv2 VPN profiles.\nMicrosoft Tunnel and Zscaler Private Access (ZPA) integrate with Microsoft Entra ID for authentication. When you use Tunnel or ZPA, you don't need the [trusted certificate](#step-2---create-a-trusted-certificate-profile) or [SCEP or PKCS certificate](#step-3---create-a-scep-or-pkcs-certificate-profile) profiles.\nIf you have a per-app VPN profile set up for Zscaler, opening one of the associated apps doesn't automatically connect to ZPA. Instead, the user needs to sign in to the Zscaler app. Then remote access is limited to the associated apps.\n  4. Add the name of the certificate authority (CA) that issues the certificate for authentication to the VPN server.\n     If the CA presented by the device matches a CA in the Trusted CA list on the VPN server, the VPN server successfully authenticates the device.\n  To prove its identity, the VPN server presents the certificate to the device. The device must accept the certificate without prompting the user. To confirm the automatic approval of the certificate, create a trusted certificate profile in Intune, described in this article. The Intune trusted certificate profile must include the VPN server's root certificate (`.cer` file) issued by the Certification Authority (CA).\n- Must include the users or devices that use per-app VPN.\n- Receives all the Intune policies you create in this article.\nFor the steps to create a new group, see [Add groups to organize users and devices](../../fundamentals/tenant-administration/add-groups.md).\nImport the VPN server's root certificate issued by the CA into an Intune profile. This root cer\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-per-app-vpn-ios.md",
+          "title": "Set up per-app Virtual Private Network (VPN) for iOS/iPadOS devices in Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-per-app-vpn-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/templates/configure-per-app-vpn-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/templates/configure-per-app-vpn-ios.md"
+        }
+      ],
+      "lines_added": 41,
+      "lines_removed": 40,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "See the prerequisites, create a group for the virtual private network (VPN) users, add a SCEP certificate profile, configure a per-app VPN profile, and assign some apps to the VPN profile in Microsoft Intune on iOS/iPadOS devices. Also lists the steps to verify the VPN connection on the device.",
+          "after": "Set up per-app VPN for iOS/iPadOS devices in Microsoft Intune. Create certificate and VPN profiles, assign apps, and give users seamless access to resources.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-20T00:00:00Z",
+          "after": "2026-12-07T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-629e0487e557",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Add a property list file to macOS devices using Microsoft Intune",
+      "summary": "The captured documentation changed in “Prerequisites; What you need to know”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Property list files, also called preference files, include information about your macOS apps. You define app properties or settings that you want to preconfigure. When the file is ready, you can use Intune to deploy the file to your devices and configure the app settings in your file.\nProperty list files are typically used for web browsers, like Google Chrome, [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint-mac), and custom apps.\n> There are sample `.plist` files at [ManagedPreferencesApplications examples on GitHub](https://github.com/ProfileCreator/ProfileManifests/tree/master/Manifests/ManagedPreferencesApplications). This GitHub repository is not owned, not maintained, and not created by Microsoft. Use the information at your own risk.\n> For Microsoft Edge version 77 and newer, you can use the settings catalog. You don't have to use a preference file. For more information, go to [Settings catalog](../settings-catalog/index.md).\nFor more information on `plist` files, go to [About Information Property List Files](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html) (Apple's website).\nThese settings are added to a device configuration profile in Intune, and then assigned or deployed to your macOS devices.\n- The device must be enrolled and MDM managed by Intune. For information on the enrollment options for macOS devices, go to [macOS enrollment guide for Microsoft Intune](../../device-enrollment/apple/guide-macos.md).\n- Review the app's preference file using [Xcode](https://developer.apple.com/xcode/) to see how the setting is configured. If you're not sure how to enter an app key, change\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "Property list files, also called *preference files*, include information about your macOS apps. You define app properties or settings that you want to preconfigure. When the file is ready, you can use Intune to deploy the file to your devices and configure the app settings in your file.\nYou typically use property list files for web browsers, like Google Chrome, [Microsoft Defender for Endpoint](https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/microsoft-defender-endpoint-mac), and custom apps.\n> There are sample `.plist` files at [ManagedPreferencesApplications examples on GitHub](https://github.com/ProfileCreator/ProfileManifests/tree/master/Manifests/ManagedPreferencesApplications). This GitHub repository isn't owned, maintained, or created by Microsoft. Use the information at your own risk.\n> For Microsoft Edge version 77 and newer, use the settings catalog. You don't have to use a preference file. For more information, see [Settings catalog](../settings-catalog/index.md).\nFor more information about `plist` files, see [About Information Property List Files](https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/AboutInformationPropertyListFiles.html).\nAdd these settings to a device configuration profile in Intune, and then assign or deploy the profile to your macOS devices.\n- The device must be enrolled and MDM managed by Intune. For more information, see [macOS enrollment guide for Microsoft Intune](../../device-enrollment/apple/guide-macos.md).\n- Review the app's preference file by using [Xcode](https://developer.apple.com/xcode/) to see how the setting is configured. If you're not sure how to enter an app key, change the setting within the app. Then, review the app's preference file by us\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/configure-preference-file-macos.md",
+          "title": "Add a property list file to macOS devices using Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/configure-preference-file-macos",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/templates/configure-preference-file-macos.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/templates/configure-preference-file-macos.md"
+        }
+      ],
+      "lines_added": 28,
+      "lines_removed": 27,
+      "metadata_changes": [
+        {
+          "field": "author",
+          "label": "Author",
+          "before": "iceorbital",
+          "after": "TimShererWithAquent",
+          "first_captured": false
+        },
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Add an xml or plist file that includes key information about your app. Use a preference file device configuration profile to change key information in the property list file, and assign it to your macOS devices in Microsoft Intune.",
+          "after": "Use a preference file device configuration profile to change key information in the property list file, and assign it to your macOS devices in Microsoft Intune.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.author",
+          "label": "Microsoft owner",
+          "before": "acabello",
+          "after": "v-tishe",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-08-22T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-41ebfd1dba9e",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Configure eSIM cellular profiles using imported activation codes in Intune (public preview)",
+      "summary": "The captured documentation changed in “Prerequisites; Deploy eSIM to devices - overview”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "eSIM is an embedded SIM chip, and lets you connect to the Internet over a cellular data connection on an eSIM-capable device, such as the [Surface LTE Pro](https://www.microsoft.com/surface/business/surface-pro). With an eSIM, you don't need to get a SIM card from your mobile operator. As a global traveler, you can also switch between mobile operators and data plans to always stay connected.\nFor example, you have a cellular data plan for work, and another data plan with a different mobile operator for personal use. When traveling, you can get Internet access by finding mobile operators with data plans in that area.\n| **Import activation codes using a CSV file   (this article)** | ![check-icon](../../media/icons/16/check.svg) Windows 11 (**supported, but not recommended**) - [Use an eSIM download server](configure-esim-download-server.md) instead   ![check-icon](../../media/icons/16/check.svg) Windows 10 | In an eSIM policy, import one-time-use activation codes. The eSIM hardware uses the activation codes to contact the mobile operator, download the eSIM policy, and configure cellular activation.   Requires individual activation codes given to you by the mobile operator. |\nThis article describes how to import the activation codes in bulk, and then deploy these codes to your eSIM-capable devices. This feature is in [public preview](../../fundamentals/public-preview.md).\n> You can create a custom OMA-URI profile using the [eUICCs CSP](https://learn.microsoft.com/en-us/windows/client-management/mdm/euiccs-csp). Be sure to deploy one custom profile for each device. The profile must include the device ICCID and matching activation code from the carrier for each device.\n- **Windows** devices that are enrolled and MDM managed by Intune. For information on the enrollment options\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "eSIM is an embedded SIM chip. It lets you connect to the Internet over a cellular data connection on an eSIM-capable device, such as the [Surface LTE Pro](https://www.microsoft.com/surface/business/surface-pro). With an eSIM, you don't need to get a SIM card from your mobile operator. As a global traveler, you can also switch between mobile operators and data plans to always stay connected.\nFor example, you might have a cellular data plan for work, and another data plan with a different mobile operator for personal use. When traveling, you can get Internet access by finding mobile operators with data plans in that area.\n| **Import activation codes by using a CSV file   (this article)** | ![check-icon](../../media/icons/16/check.svg) Windows 11 (**supported, but not recommended**) - [Use an eSIM download server](configure-esim-download-server.md) instead   ![check-icon](../../media/icons/16/check.svg) Windows 10 | In an eSIM policy, import one-time-use activation codes. The eSIM hardware uses the activation codes to contact the mobile operator, download the eSIM policy, and configure cellular activation.   Requires individual activation codes that the mobile operator gives you. |\nThis article describes how to import activation codes in bulk and deploy these codes to your eSIM-capable devices. This feature is in [public preview](../../fundamentals/public-preview.md).\n> You can create a custom OMA-URI profile by using the [eUICCs CSP](https://learn.microsoft.com/en-us/windows/client-management/mdm/euiccs-csp). Be sure to deploy one custom profile for each device. The profile must include the device ICCID and matching activation code from the carrier for each device.\n- **Windows** devices that are enrolled and MDM managed by Intune. For more information, see [Windows enroll\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/device-configuration/templates/enable-esim.md",
+          "title": "Configure eSIM cellular profiles using imported activation codes in Intune (public preview)",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/templates/enable-esim",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/device-configuration/templates/enable-esim.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/device-configuration/templates/enable-esim.md"
+        }
+      ],
+      "lines_added": 53,
+      "lines_removed": 53,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Add or use eSIM to get internet and data access using different data plans. In Intune, add or import activation codes, and then assign these activation codes using a configuration profile. You can also monitor the eSIM profiles and check the status of the eSIM-enabled devices.",
+          "after": "In Intune, add or import activation codes, and then assign these activation codes using a configuration profile. Check status of eSIM-enabled devices.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-06-25T00:00:00Z",
+          "after": "2026-12-10T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-cd57faf62260",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Use audit logs to track and monitor events in Microsoft Intune",
+      "summary": "The captured documentation changed in “Who can access the data?; View the audit logs”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Governance",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "In Microsoft Intune, there are audit logs that include a record of activities that generate a change. For example, the create, update (edit), delete, assign, and remote actions all create audit events.\n- Administrators assigned to an Intune role with **Audit data** - **Read** permissions. For a list of built-in Intune roles that have this permission, go to [Built-in role permissions for Microsoft Intune](../fundamentals/role-based-access-control/ref-built-in-roles.md).\nYou can review audit logs in the monitoring group for each Intune workload, like compliance or Conditional Access.\n3. A list of the logs is shown. Select a log from the list to see the activity details.\n      ![Filter audit logs by date in Microsoft Intune and Intune admin center.](media/monitor-audit-logs/audit-logs-date-range.png)\n      ![Filter audit logs by compliance category and select an activity in Microsoft Intune and Intune admin center.](media/monitor-audit-logs/audit-logs-compliance-category-activity-options.png)\nFor related information about audit logs, go to:\nAudit logs and operational logs can also be routed to [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview). In the Intune admin center, select **Tenant administration** &gt; **Audit logs** &gt; **Export**:\n![Export log data to Azure monitor by selecting Export data settings in Microsoft Intune and Intune admin center.](media/monitor-audit-logs/audit-logs-export-data-settings.png)\nWhen you export, a `.csv` file is created and saved locally, possibly in `C:\\Users\\UserName\\AppData\\Local\\Temp\\MicrosoftEdgeDownloads\\GUID`.\nWhen looking at the `.csv` file:\n- **Initiated by (actor)** includes information on who ran the task, and where it was run.\n  For example, if you run the activity in Intune in the Azure portal, t\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "In Intune, audit logs include a record of activities that generate a change. For example, the create, update (edit), delete, assign, and remote actions all create audit events.\n- Administrators assigned to an Intune role with **Audit data** - **Read** permissions. For a list of built-in Intune roles that have this permission, see [Built-in role permissions for Microsoft Intune](../fundamentals/role-based-access-control/ref-built-in-roles.md)\nYou can review Audit logs in the monitoring group for each Intune workload, like compliance or Conditional Access.\n3. View the list of logs. Select a log from the list to see the activity details.\n      ![Screenshot shows the settings to filter audit logs by date in Microsoft Intune and Intune admin center.](media/monitor-audit-logs/audit-logs-date-range.png)\n      ![Screenshot shows the settings to filter audit logs by compliance category and select an activity in Microsoft Intune and Intune admin center.](media/monitor-audit-logs/audit-logs-compliance-category-activity-options.png)\nFor related information about audit logs, see:\nYou can also route audit logs and operational logs to [Azure Monitor](https://learn.microsoft.com/en-us/azure/azure-monitor/overview). In the Intune admin center, select **Tenant administration** &gt; **Audit logs** &gt; **Export**.\n![Screenshot shows the option to export log data to Azure monitor by selecting Export data settings in Microsoft Intune and Intune admin center.](media/monitor-audit-logs/audit-logs-export-data-settings.png)\nWhen you export, you create and save a `.csv` file locally, possibly in `C:\\Users\\UserName\\AppData\\Local\\Temp\\MicrosoftEdgeDownloads\\GUID`.\nWhen you look at the `.csv` file:\n- **Initiated by (actor)** includes information on who ran the task, and where they ran it.\n  For exa\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/governance/monitor-audit-logs.md",
+          "title": "Use audit logs to track and monitor events in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/governance/monitor-audit-logs",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/governance/monitor-audit-logs.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/governance/monitor-audit-logs.md"
+        }
+      ],
+      "lines_added": 19,
+      "lines_removed": 18,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Learn how to review audit logs that record Microsoft Intune activities.",
+          "after": "Intune audit logs record create, update, delete, and assign activities. Learn how to view, filter, and export audit events to track changes in your tenant.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-03-17T00:00:00Z",
+          "after": "2026-12-07T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-50861fe79fa6",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "View details about your Tenant on the Intune tenant status page",
+      "summary": "The captured documentation changed in “Prerequisites; Tenant details tab”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Governance",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Microsoft Intune tenant status page is a centralized hub where you can view important details about your tenant. Details include:\nYou can also view the status of the Intune connectors you've configured, and health messages for the Intune service and general messages for Tenants.\n> A tenant is an instance of Microsoft Entra ID. Your subscription to Intune is hosted by a Microsoft Entra tenant. For more information, see [Set up a tenant](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-create-new-tenant) in the Microsoft Entra documentation.\nTo access the Tenant administration page, you need to have the following Intune permissions: `Organization.Read`, `ManagedDevice.Read`, and `ManagedApp.Read`. These permissions are granted to the **Intune Read Only Operator** RBAC built-in role.\nYou can create a custom role that contains those permissions (recommended for least-permission). Or, you can use the **Intune Administrator** Microsoft Entra role. Use of Entra Identity Management (PIM) roles is supported when elevated prior to viewing the tenant status page.\nTenant details provide at-a-glance information about your tenant. View details like your tenant name and location, your MDM Authority, and your tenants service release number. The service release number is a link that opens [What's new in Intune](../whats-new/index.md). In *What's new*, you can read about the latest features and updates to the Intune service.\nOn this tab, you'll also find basic information about your available licenses and how many are assigned to users. Licenses for devices aren't shown.\n> Note that *Total licensed users* refers to all users which have one license containing an Intune SKU, if the Intune SKU is enable or disable they still count as a licensed user.\nConnector status\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "The Intune tenant status page is a centralized hub where you can view important details about your tenant. Details include:\nYou can also view the status of the Intune connectors you configured, and health messages for the Intune service and general messages for Tenants.\n> A tenant is an instance of Microsoft Entra ID. Your subscription to Intune is hosted by a Microsoft Entra tenant. For more information, see [Set up a tenant](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-create-new-tenant).\nTo access the Tenant administration page, you need to have the following Intune permissions: `Organization.Read`, `ManagedDevice.Read`, and `ManagedApp.Read`. The **Intune Read Only Operator** RBAC built-in role grants these permissions.\nYou can create a custom role that contains those permissions, which is recommended for least-permission. Or, you can use the **Intune Administrator** Microsoft Entra role. Use of Entra Identity Management (PIM) roles is supported when elevated prior to viewing the tenant status page.\nThe tenant details tab provides at-a-glance information about your tenant. View details like your tenant name and location, your MDM Authority, and your tenant's service release number. The service release number is a link that opens [What's new in Intune](../whats-new/index.md). You can read about the latest features and updates to the Intune service.\nOn this tab, you also find basic information about your available licenses and how many are assigned to users. Licenses for devices aren't shown.\n> *Total licensed users* refers to all users that have one license containing an Intune SKU. Whether the Intune SKU is enabled or disabled, they still count as a licensed user.\nConnector status is a single location where you can review the status of all av\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/governance/tenant-status.md",
+          "title": "View details about your Tenant on the Intune tenant status page",
+          "url": "https://learn.microsoft.com/en-us/intune/governance/tenant-status",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/governance/tenant-status.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/governance/tenant-status.md"
+        }
+      ],
+      "lines_added": 34,
+      "lines_removed": 30,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "The Intune tenant status page displays details about your tenant and the status of connectors you've configured, and messages intended for tenants and about the Intune service health.",
+          "after": "The Intune tenant status page displays details about your tenant and the status of connectors and messages for tenants and about the Intune service health.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-24T00:00:00Z",
+          "after": "2026-12-07T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-303aa1807ea3",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Check status on Intune Company Portal website",
+      "summary": "The captured documentation changed in “Device status; Next step”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Remotely check the status of a device from the Company Portal website. During a status check, Company Portal assesses the selected device to determine whether or not it has work access.\n- **Can access**: Your device is allowed to access work or school resources.\n- **Out of compliance - can still access company resources**: Your device is allowed to access work or school resources, but one or more settings don't meet your organization's requirements. Update your device settings by the date shown to keep your access.\n- **Cannot access company resources**: Your device isn't allowed to access work or school resources. Make the required changes to gain access.\nThe specific requirements and next steps are determined by your organization's policies. If you're required to make any changes to your device, Company Portal will include that information next to the device status.",
+      "after": "Remotely check the status of a device from the Company Portal website. During a status check, the Company Portal assesses the selected device to determine whether it has work access.\n- **Can access**: Your device can access work or school resources.\n- **Out of compliance - can still access company resources**: Your device can access work or school resources, but one or more settings don't meet your organization's requirements. Update your device settings by the date shown to keep your access.\n- **Cannot access company resources**: Your device can't access work or school resources. Make the required changes to gain access.\nYour organization's policies determine the specific requirements and next steps. If you need to make any changes to your device, Company Portal includes that information next to the device status.\n\n## Next step\n\n[Manage apps from the Company Portal website](../apps/manage-apps-company-portal-website.md)",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/compliance/validate-status-company-portal-website.md",
+          "title": "Check status on Intune Company Portal website",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/compliance/validate-status-company-portal-website",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/user-help/compliance/validate-status-company-portal-website.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/user-help/compliance/validate-status-company-portal-website.md"
+        }
+      ],
+      "lines_added": 12,
+      "lines_removed": 7,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Check device status to verify whether or not your device has access to work resources.",
+          "after": "Check device status on the Intune Company Portal website to confirm whether your device can access work resources. Learn how to run a status check in three steps.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-11-08T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-1817a6170bfa",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Check status in Microsoft Intune app for Linux",
+      "summary": "The captured documentation changed in “View device status; View compliance issues”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Linux"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Intune app routinely checks in with your device to verify that it complies with setting requirements. Check-ins occur at the time of enrollment, and thereafter whenever you're using your device for work. The status reveals the result of the last check-in. To view the status of a device, sign in to the Intune app and select the device.\n- **Compliant** – Your device meets your organization's requirements. It should have access to work or school resources.\n- **Checking status** – Intune is checking the device settings.\n- **Not compliant** – Your device doesn't meet your organization's requirements. It may be restricted from accessing work or school resources. Additional action is needed from you to update your settings.\nWhen OS and version requirements are enforced, devices running Linux flavors or versions that aren't supported are marked as noncompliant. To resolve this issue, upgrade to or install a version that's supported by your organization.\nContact your support person for more information about your organization's OS requirements.\n- Pseudo-filesystems (such as */proc* or *tmpfs*) are ignored.",
+      "after": "The Intune app routinely checks in with your device to verify that it complies with setting requirements. Check-ins occur at the time of enrollment, and thereafter whenever you use your device for work. The status reveals the result of the last check-in. To view the status of a device, sign in to the Intune app and select the device.\n- **Compliant**. Your device meets your organization's requirements. It should have access to work or school resources.\n- **Checking status**. Intune is checking the device settings.\n- **Not compliant**. Your device doesn't meet your organization's requirements. It might be restricted from accessing work or school resources. Action is needed from you to update your settings.\nWhen operating system and version requirements are enforced, devices that run Linux flavors or versions that aren't supported are marked as noncompliant. To resolve this issue, upgrade to or install a version that's supported by your organization.\nContact your support person for more information about your organization's requirements.\n- Pseudo-filesystems, such as */proc* or *tmpfs*, are ignored.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/compliance/validate-status-linux.md",
+          "title": "Check status in Microsoft Intune app for Linux",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/compliance/validate-status-linux",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/user-help/compliance/validate-status-linux.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/user-help/compliance/validate-status-linux.md"
+        }
+      ],
+      "lines_added": 10,
+      "lines_removed": 9,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Verify work access and resolve compliance issues in the Intune app for Linux.",
+          "after": "Check device status in the Intune app for Linux to verify work access. Learn how to view compliance issues, refresh status, and resolve problems quickly.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-10-08T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-8be95e33dca6",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Remove device on Intune Company Portal website",
+      "summary": "The captured documentation changed in “Related content”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Use the Company Portal website to remotely unenroll and unregister a personal device from work or school. Once you remove a device, your organization no longer manages the device and it is removed from the Company Portal app and website. You might lose access to protected work data, such as files, apps, and email, on the device after you unenroll.",
+      "after": "Use the Company Portal website to remotely unenroll and unregister a personal device from work or school. After you remove a device, your organization no longer manages the device and it is removed from the Company Portal app and website. You might lose access to protected work data, such as files, apps, and email, on the device after you unenroll.\n\n## Related content\n\n- [Reset device passcode from Company Portal website](reset-passcode-company-portal-website.md)\n- [Reset device from Company Portal website](reset-device-company-portal-website.md)",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/device-actions/remove-device-company-portal-website.md",
+          "title": "Remove device on Intune Company Portal website",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/device-actions/remove-device-company-portal-website",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/user-help/device-actions/remove-device-company-portal-website.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/user-help/device-actions/remove-device-company-portal-website.md"
+        }
+      ],
+      "lines_added": 11,
+      "lines_removed": 3,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Sign in to the Intune Company Portal website to unregister a personal device from work or school.",
+          "after": "Unenroll your personal device using the Intune Company Portal website. Learn how to remove Android, iOS, macOS, or Windows devices from work or school management.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-11-08T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-be7deb87ee74",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Reset device passcode from Company Portal website",
+      "summary": "The captured documentation changed in “Reset your passcode; Set up a new passcode”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android",
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> - Personal devices that have an Android work profile, running Android 8.0 and later\n> - Dedicated Android Enterprise work devices, such as kiosks, running Android 8.0 and later\n> - Devices utilizing Android device administrator, running Android 8.0 and later\n   ![Device details page for a selected device on the Company Portal website, with a list of links at the top showing Rename, Remove, Reset Device, Reset Passcode, and Remote Lock. ](media/reset-passcode-company-portal-website/rename-reset-device-1808.png)\n5. When prompted, choose **Sign out**. When prompted again, sign back in. Sign back in to the Company Portal website within five minutes, or Company Portal won't reset the device passcode. You must sign back in to confirm your identity. This step prevents malicious attempts to reset your device passcode.\n   ![Example screenshots showing a prompt to sign out of the Company Portal. The buttons for user input are Sign Out and Cancel.](media/reset-passcode-company-portal-website/iwp-reset-passcode-popup-1808.png)\n6. A message appears to warn you that the existing device passcode is about to be removed. Select **Reset passcode** to confirm.\n   ![Example screenshot showing second reset passcode message. Includes link to learn more about setting a new passcode in the documentation, and individual buttons to reset passcode and cancel.](media/reset-passcode-company-portal-website/iwp-reset-passcode-popup2-1808.png)\n7. If you're resetting the passcode for an iOS device, its existing passcode is removed. For Android devices, you are issued a temporary passcode to unlock the device and set a new passcode.\n8. On your device, go to the **Settings** app and change your passcode.\n9. Select the notification that appears on the Company Portal website. Confirm that the password wa\n[Excerpt shortened — open the full change for the rest.]",
+      "after": "> - Personal devices that have an Android work profile, that run Android 8.0 and later\n> - Dedicated Android Enterprise work devices, such as kiosks, that run Android 8.0 and later\n> - Devices utilizing Android device administrator, that run Android 8.0 and later\n   ![Screenshot shows the device details page for a selected device on the Company Portal website, with a list of links at the top. ](media/reset-passcode-company-portal-website/rename-reset-device-1808.png)\n5. When prompted, choose **Sign out**.\n6. When prompted again, sign back in.\n   You must sign back in to the Company Portal website within five minutes, or Company Portal doesn't reset the device passcode. You must sign back in to confirm your identity. This step prevents malicious attempts to reset your device passcode.\n\n   ![Screenshot shows a prompt to sign out of the Company Portal.](media/reset-passcode-company-portal-website/iwp-reset-passcode-popup-1808.png)\n7. A message appears to warn you that the existing device passcode is about to be removed. Select **Reset passcode** to confirm.\n   ![Screenshot shows the second reset passcode message, including a link to learn more about setting a new passcode in the documentation.](media/reset-passcode-company-portal-website/iwp-reset-passcode-popup2-1808.png)\n8. If you reset the passcode for an iOS device, its existing passcode is removed. For Android devices, you are issued a temporary passcode to unlock the device and set a new passcode.\n9. On your device, go to the **Settings** app and change your passcode.\n10. Select the notification that appears on the Company Portal website. Confirm that the password was successfully reset.\n- **Android**: Removes the existing passcode and creates a temporary passcode made up of letters and numbers.\n- **iOS**: Removes th\n[Excerpt shortened — open the full change for the rest.]",
+      "excerpts_truncated": true,
+      "articles": [
+        {
+          "path": "intune/user-help/device-actions/reset-passcode-company-portal-website.md",
+          "title": "Reset device passcode from Company Portal website",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/device-actions/reset-passcode-company-portal-website",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/user-help/device-actions/reset-passcode-company-portal-website.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/user-help/device-actions/reset-passcode-company-portal-website.md"
+        }
+      ],
+      "lines_added": 24,
+      "lines_removed": 16,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Go to the Company Portal website to reset a lost or forgotten PIN on an enrolled device.",
+          "after": "Reset a forgotten device passcode from the Intune Company Portal website. Learn how to remotely unlock your enrolled Android or iOS/iPadOS device.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-02-04T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "a756d9fa024a-179b76a489ed",
+      "observed_at": "2026-12-18T20:32:12Z",
+      "observed_date": "2026-12-18",
+      "commit_sha": "a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/a756d9fa024ae284dceca4f45c7b1754a92ab13d",
+      "title": "Check status in Company Portal for macOS",
+      "summary": "The captured documentation changed in “Check status; Next step”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "macOS"
+      ],
+      "product": "Intune",
+      "area": "User Help",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "The Intune Company Portal app regularly checks the settings on work or school devices to ensure they're meeting access requirements. However, if you ever need to disconnect from Wi-Fi for an extended period of time, or if you're in a hurry to resolve a current access issue, you can use the Company Portal *check status* action to reconnect without waiting.\n> The Intune Company Portal app is required for this feature. If you're trying to sync a Mac that's owned by your organization, and it doesn't have the Company Portal app, contact your support person for help. They must facilitate the status check on their end.\n3. If you only have one device, skip to step 4. If you have multiple devices, select the device you're currently using.\n## Next steps",
+      "after": "The Company Portal app regularly checks the settings on work or school devices to ensure they meet access requirements. If you need to disconnect from Wi-Fi for an extended period, or if you want to resolve an access issue quickly, use the Company Portal *check status* action to reconnect without waiting.\n> You need the Company Portal app for this feature. If you're trying to sync a Mac that your organization owns, and it doesn't have the Company Portal app, contact your support person for help. They must facilitate the status check on their end.\n3. If you have only one device, skip to step 4. If you have multiple devices, select the device you're currently using.\n## Next step",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/user-help/device-actions/sync-device-macos.md",
+          "title": "Check status in Company Portal for macOS",
+          "url": "https://learn.microsoft.com/en-us/intune/user-help/device-actions/sync-device-macos",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/da186e1775966b81285e09fcabbb28cb179a93ad/intune/user-help/device-actions/sync-device-macos.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/a756d9fa024ae284dceca4f45c7b1754a92ab13d/intune/user-help/device-actions/sync-device-macos.md"
+        }
+      ],
+      "lines_added": 7,
+      "lines_removed": 6,
+      "metadata_changes": [
+        {
+          "field": "description",
+          "label": "Page description",
+          "before": "Check status of work or school devices in Company Portal app for macOS.",
+          "after": "Check the status of your work or school Mac in the Company Portal app for macOS. Learn how to confirm access requirements and resolve issues without waiting.",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2024-11-08T00:00:00Z",
+          "after": "2026-12-09T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "da186e177596-44653ea23525",
       "observed_at": "2026-12-18T02:34:49Z",
@@ -28617,1141 +29631,6 @@
           "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-register-device",
           "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/self-deploying/self-deploying-register-device.md",
           "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/self-deploying/self-deploying-register-device.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-32ec033b80d1",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Step by step tutorial for Windows Autopilot self-deploying mode in Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/self-deploying/self-deploying-workflow.md",
-          "title": "Step by step tutorial for Windows Autopilot self-deploying mode in Intune",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-workflow",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/self-deploying/self-deploying-workflow.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/self-deploying/self-deploying-workflow.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-be22026f0bee",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Allow users to join devices to Microsoft Entra ID",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-allow-users-to-join.md",
-          "title": "User-driven Microsoft Entra join: Allow users to join devices to Microsoft Entra ID",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-allow-users-to-join",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-allow-users-to-join.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-allow-users-to-join.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-ececc0cc19c2",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Assign Windows Autopilot device to a user (optional)",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-assign-device-to-user.md",
-          "title": "User-driven Microsoft Entra join: Assign Windows Autopilot device to a user (optional)",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-assign-device-to-user",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-assign-device-to-user.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-assign-device-to-user.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-87398e12154d",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Set up Windows automatic Intune enrollment",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-automatic-enrollment.md",
-          "title": "User-driven Microsoft Entra join: Set up Windows automatic Intune enrollment",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-automatic-enrollment",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-automatic-enrollment.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-automatic-enrollment.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-117d330eec45",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Create and assign user-driven Microsoft Entra join Windows Autopilot profile",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-autopilot-profile.md",
-          "title": "User-driven Microsoft Entra join: Create and assign user-driven Microsoft Entra join Windows Autopilot profile",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-autopilot-profile",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-autopilot-profile.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-autopilot-profile.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-630503e5a4c4",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Deploy the device",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-deploy-device.md",
-          "title": "User-driven Microsoft Entra join: Deploy the device",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-deploy-device",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-deploy-device.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-deploy-device.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-314268bfc56f",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Create a device group",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-device-group.md",
-          "title": "User-driven Microsoft Entra join: Create a device group",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-device-group",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-device-group.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-device-group.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-ba9277903d21",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Configure and assign the Enrollment Status Page (ESP)",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-esp.md",
-          "title": "User-driven Microsoft Entra join: Configure and assign the Enrollment Status Page (ESP)",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-esp",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-esp.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-esp.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-30322fe194a0",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra join: Register devices as Windows Autopilot devices",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-register-device.md",
-          "title": "User-driven Microsoft Entra join: Register devices as Windows Autopilot devices",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-register-device",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-register-device.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-register-device.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-711a8b0db922",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Step by step tutorial for Windows Autopilot user-driven Microsoft Entra join in Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/azure-ad-join-workflow.md",
-          "title": "Step by step tutorial for Windows Autopilot user-driven Microsoft Entra join in Intune",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/azure-ad-join-workflow",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/azure-ad-join-workflow.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/azure-ad-join-workflow.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-3aba413aaa53",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Assign Windows Autopilot device to a user (optional)",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-assign-device-to-user.md",
-          "title": "User-driven Microsoft Entra hybrid join: Assign Windows Autopilot device to a user (optional)",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-assign-device-to-user",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-assign-device-to-user.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-assign-device-to-user.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6ab2aa244090",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Set up Windows automatic Intune enrollment",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-automatic-enrollment.md",
-          "title": "User-driven Microsoft Entra hybrid join: Set up Windows automatic Intune enrollment",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-automatic-enrollment",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-automatic-enrollment.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-automatic-enrollment.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-231f5fcbcc71",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Create and assign user-driven Microsoft Entra hybrid join Windows Autopilot profile",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-autopilot-profile.md",
-          "title": "User-driven Microsoft Entra hybrid join: Create and assign user-driven Microsoft Entra hybrid join Windows Autopilot profile",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-autopilot-profile",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-autopilot-profile.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-autopilot-profile.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-5223ef4751fd",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Increase the computer account limit in the Organizational Unit (OU)",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-computer-account-limit.md",
-          "title": "User-driven Microsoft Entra hybrid join: Increase the computer account limit in the Organizational Unit (OU)",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-computer-account-limit",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-computer-account-limit.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-computer-account-limit.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-55e7a66b63b4",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Deploy the device",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-deploy-device.md",
-          "title": "User-driven Microsoft Entra hybrid join: Deploy the device",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-deploy-device",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-deploy-device.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-deploy-device.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-52dad2c7abf7",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Create a device group",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-device-group.md",
-          "title": "User-driven Microsoft Entra hybrid join: Create a device group",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-device-group",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-device-group.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-device-group.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-60629414cccd",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Create and assign a domain join profile",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-domain-join-profile.md",
-          "title": "User-driven Microsoft Entra hybrid join: Create and assign a domain join profile",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-domain-join-profile",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-domain-join-profile.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-domain-join-profile.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-5344bf16c060",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Configure and assign the Enrollment Status Page (ESP)",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-esp.md",
-          "title": "User-driven Microsoft Entra hybrid join: Configure and assign the Enrollment Status Page (ESP)",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-esp",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-esp.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-esp.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6e3dde96d8a9",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Install the Intune Connector for Active Directory",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector.md",
-          "title": "User-driven Microsoft Entra hybrid join: Install the Intune Connector for Active Directory",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-intune-connector.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-22fdbf91848b",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "User-driven Microsoft Entra hybrid join: Register devices as Windows Autopilot devices",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-register-device.md",
-          "title": "User-driven Microsoft Entra hybrid join: Register devices as Windows Autopilot devices",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-register-device",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-register-device.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-register-device.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6498651474a4",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Step by step tutorial for Windows Autopilot user-driven Microsoft Entra hybrid join in Intune",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/user-driven/hybrid-azure-ad-join-workflow.md",
-          "title": "Step by step tutorial for Windows Autopilot user-driven Microsoft Entra hybrid join in Intune",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/user-driven/hybrid-azure-ad-join-workflow",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/user-driven/hybrid-azure-ad-join-workflow.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/user-driven/hybrid-azure-ad-join-workflow.md"
         }
       ],
       "lines_added": 2,
