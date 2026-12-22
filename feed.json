@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T02:35:18.016158Z",
-  "latest_commit_at": "2026-12-19T02:34:37Z",
+  "generated_at": "2026-12-22T02:35:06.322163Z",
+  "latest_commit_at": "2026-12-22T02:34:33Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,208 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11222,
+  "total_updates": 11226,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "30e77c94fe82-c09155958a2b",
+      "observed_at": "2026-12-22T02:34:33Z",
+      "observed_date": "2026-12-22",
+      "commit_sha": "30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "title": "Review Android settings catalog settings in Microsoft Intune",
+      "summary": "The captured documentation changed in “Android settings”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "Device Configuration",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "- **Number of days work profile is allowed to be switched off**: Enter the number of days the work profile can stay off. Enter `0` to disable this setting. For any other value, the minimum is `3` days. There's no documented upper limit.",
+      "after": "- **Maximum days to turn off work profile**: Enter the number of days the work profile can stay off. Enter `0` to disable this setting. For any other value, the minimum is `3` days. There's no documented upper limit.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-configuration/settings-catalog/ref-android-settings.md",
+          "title": "Review Android settings catalog settings in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/device-configuration/settings-catalog/ref-android-settings",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/2f25e4f311450eba568c4a21f1c3a3584b457afe/intune/device-configuration/settings-catalog/ref-android-settings.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/30e77c94fe82f78ba851b56bbe458b1701ee075a/intune/device-configuration/settings-catalog/ref-android-settings.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
+    {
+      "id": "30e77c94fe82-11c024a4f360",
+      "observed_at": "2026-12-22T02:34:33Z",
+      "observed_date": "2026-12-22",
+      "commit_sha": "30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "title": "Device action: collect diagnostics",
+      "summary": "The captured documentation changed in “Prerequisites”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [],
+      "product": "Intune",
+      "area": "Device Management",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> For diagnostics to be able to upload successfully from the client, make sure that the URL for your region isn't blocked on the network. Refer to endpoint.microsoft.com, Tenant Administration | Tenant Status, to identify the geo and data center for your tenant:",
+      "after": "> Devices must be able to access the endpoints listed in [Network endpoints for Microsoft Intune](../../fundamentals/endpoints.md).\n>\n> Diagnostics uploads also require access to the URLs for your tenant's region. To find your tenant's geographic location and data center, open the [Microsoft Intune admin center](https://go.microsoft.com/fwlink/?linkid=2109431) and select **Tenant administration** &gt; **Tenant status**. Allow access to the URLs listed for that region:",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-management/actions/collect-diagnostics.md",
+          "title": "Device action: collect diagnostics",
+          "url": "https://learn.microsoft.com/en-us/intune/device-management/actions/collect-diagnostics",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/2f25e4f311450eba568c4a21f1c3a3584b457afe/intune/device-management/actions/collect-diagnostics.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/30e77c94fe82f78ba851b56bbe458b1701ee075a/intune/device-management/actions/collect-diagnostics.md"
+        }
+      ],
+      "lines_added": 8,
+      "lines_removed": 2,
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/fcc3cd4a-59ea-47a2-9cc1-784142a5a25d",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1033",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2025-10-27T00:00:00Z",
+          "after": "2026-12-21T00:00:00Z",
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/d7a55faf-a992-4e27-aa3a-eadc9830e778",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "30e77c94fe82-197c43bc0da0",
+      "observed_at": "2026-12-22T02:34:33Z",
+      "observed_date": "2026-12-22",
+      "commit_sha": "30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "title": "In development for Microsoft Intune",
+      "summary": "The captured documentation changed in “Device configuration”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "## Device enrollment\n\n### Just-in-time registration automatically enabled for eligible iOS/iPadOS tenants\n\nMicrosoft Intune will automatically enable just-in-time (JIT) registration for eligible iOS/iPadOS tenants with the 2611 release. This change will apply to tenants with Microsoft Authenticator deployed as a required app and an existing device single sign-on (SSO) extension policy that doesn't already include the required JIT registration configuration. Intune will add the required configuration to the existing policy, so no administrator action will be needed. Users will be able to complete device registration from a supported work or school app without an additional Company Portal sign-in.\n\nApplies to:\n\n- iOS/iPadOS",
+      "after": "",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/in-development.md",
+          "title": "In development for Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/in-development",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/2f25e4f311450eba568c4a21f1c3a3584b457afe/intune/whats-new/in-development.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/30e77c94fe82f78ba851b56bbe458b1701ee075a/intune/whats-new/in-development.md"
+        }
+      ],
+      "lines_added": 2,
+      "lines_removed": 10,
+      "metadata_changes": [
+        {
+          "field": "cmproducts",
+          "label": "Product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/bcbcbad5-4208-4783-8035-8481272c98b8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/a72e95ff-4b4f-4cc1-90c6-7dcba67ff05f"
+          ],
+          "first_captured": false
+        },
+        {
+          "field": "spproducts",
+          "label": "Service product classification",
+          "before": [
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "after": [
+            "https://authoring-docs-microsoft.poolparty.biz/devrel/43b2e5aa-8a6d-4de2-a252-692232e5edc8",
+            "https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/24dc3ccd-591a-4415-a1fe-8759afafcb12"
+          ],
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
+    {
+      "id": "30e77c94fe82-1b095ce07f09",
+      "observed_at": "2026-12-22T02:34:33Z",
+      "observed_date": "2026-12-22",
+      "commit_sha": "30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/30e77c94fe82f78ba851b56bbe458b1701ee075a",
+      "title": "What's new in Microsoft Intune",
+      "summary": "The captured documentation changed in “Week of August 25, 2026 (Service release 2608)”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "Android"
+      ],
+      "product": "Intune",
+      "area": "What's new",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "Microsoft Intune now supports the **Number of days work profile is allowed to be switched off** setting in the Android Enterprise settings catalog, so you can limit how long a work profile stays turned off. Enter the maximum number of days, with a minimum of three, or enter **0** to disable the restriction. There's no documented upper limit, giving you flexibility for your organization's needs.",
+      "after": "Microsoft Intune now supports the **Maximum days to turn off work profile** setting in the Android Enterprise settings catalog, so you can limit how long a work profile stays turned off. Enter the maximum number of days, with a minimum of three, or enter **0** to disable the restriction. There's no documented upper limit, giving you flexibility for your organization's needs.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/whats-new/index.md",
+          "title": "What's new in Microsoft Intune",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/2f25e4f311450eba568c4a21f1c3a3584b457afe/intune/whats-new/index.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/30e77c94fe82f78ba851b56bbe458b1701ee075a/intune/whats-new/index.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 1
+    },
     {
       "id": "2f25e4f31145-38b29e72be45",
       "observed_at": "2026-12-19T02:34:37Z",
@@ -29603,222 +29800,6 @@
           "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/reset/remote-autopilot-reset",
           "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/reset/remote-autopilot-reset.md",
           "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/reset/remote-autopilot-reset.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-30e13d75287c",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Self-deploying mode: Set up Windows automatic Intune enrollment",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment.md",
-          "title": "Self-deploying mode: Set up Windows automatic Intune enrollment",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/self-deploying/self-deploying-automatic-enrollment.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-78b0b9b3d98b",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Self-deploying mode: Create and assign self-deploying Windows Autopilot profile",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/self-deploying/self-deploying-autopilot-profile.md",
-          "title": "Self-deploying mode: Create and assign self-deploying Windows Autopilot profile",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-autopilot-profile",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/self-deploying/self-deploying-autopilot-profile.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/self-deploying/self-deploying-autopilot-profile.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-254325c93b95",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Self-deploying mode: Deploy the device",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/self-deploying/self-deploying-deploy-device.md",
-          "title": "Self-deploying mode: Deploy the device",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-deploy-device",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/self-deploying/self-deploying-deploy-device.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/self-deploying/self-deploying-deploy-device.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-6a561f1a7d34",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Self-deploying mode: Create a device group",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/self-deploying/self-deploying-device-group.md",
-          "title": "Self-deploying mode: Create a device group",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/self-deploying/self-deploying-device-group",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/self-deploying/self-deploying-device-group.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/self-deploying/self-deploying-device-group.md"
         }
       ],
       "lines_added": 2,
