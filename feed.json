@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T02:35:06.322163Z",
-  "latest_commit_at": "2026-12-22T02:34:33Z",
+  "generated_at": "2026-12-23T20:32:39.742617Z",
+  "latest_commit_at": "2026-12-23T20:31:59Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,149 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11226,
+  "total_updates": 11227,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "3fd5c1dc8a92-533b8ec395da",
+      "observed_at": "2026-12-23T20:31:59Z",
+      "observed_date": "2026-12-23",
+      "commit_sha": "3fd5c1dc8a929dd62a7769cd0321f5a9045f1557",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/3fd5c1dc8a929dd62a7769cd0321f5a9045f1557",
+      "title": "Set up automatic enrollment for Windows devices",
+      "summary": "The captured documentation changed in “Best practices and troubleshooting”. Compare the added wording and its surrounding context below.",
+      "kind": "updated",
+      "platforms": [
+        "Windows"
+      ],
+      "product": "Intune",
+      "area": "Device Enrollment",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "",
+      "after": "- **Allow time for MDM user scope changes to take effect.** Changes to **MDM user scope** (**None**, **Some**, or **All**) might not take effect immediately across Microsoft Entra services. During this propagation period, some device sign-ins might use the previous configuration.\n\n  If the previous configuration doesn't include the user in MDM user scope, Windows might complete the Microsoft Entra join without initiating Intune enrollment. Intune enrollment restrictions aren't evaluated when no enrollment request is made.\n\n  Before starting Windows device joins that depend on the updated scope, allow time for the change to take effect. This includes joins during the out-of-box experience (OOBE).",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/device-enrollment/windows/enable-automatic-mdm.md",
+          "title": "Set up automatic enrollment for Windows devices",
+          "url": "https://learn.microsoft.com/en-us/intune/device-enrollment/windows/enable-automatic-mdm",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/30e77c94fe82f78ba851b56bbe458b1701ee075a/intune/device-enrollment/windows/enable-automatic-mdm.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/3fd5c1dc8a929dd62a7769cd0321f5a9045f1557/intune/device-enrollment/windows/enable-automatic-mdm.md"
+        }
+      ],
+      "lines_added": 8,
+      "lines_removed": 1,
+      "addition_context": {
+        "hunks": [
+          {
+            "before": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- Device users must access the Company Portal website through Microsoft Edge to view apps assigned for specific versions of Windows. Other browsers such as Google Chrome, Mozilla Firefox, and Internet Explorer do not support this type of filtering."
+              },
+              {
+                "kind": "context",
+                "text": "- After enrollment, you'll see two records in the Microsoft Intune admin center if automatic MDM enrollment is disabled and devices are joined to Microsoft Entra ID. To stop the duplicate records, instruct users on joined devices to **Settings** &gt; **Accounts** &gt; **Access work or school**. Then they can **Connect** using the same account."
+              },
+              {
+                "kind": "insertion",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Known issues"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ],
+            "after": [
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "- Device users must access the Company Portal website through Microsoft Edge to view apps assigned for specific versions of Windows. Other browsers such as Google Chrome, Mozilla Firefox, and Internet Explorer do not support this type of filtering."
+              },
+              {
+                "kind": "context",
+                "text": "- After enrollment, you'll see two records in the Microsoft Intune admin center if automatic MDM enrollment is disabled and devices are joined to Microsoft Entra ID. To stop the duplicate records, instruct users on joined devices to **Settings** &gt; **Accounts** &gt; **Access work or school**. Then they can **Connect** using the same account."
+              },
+              {
+                "kind": "added",
+                "text": "- **Allow time for MDM user scope changes to take effect.** Changes to **MDM user scope** (**None**, **Some**, or **All**) might not take effect immediately across Microsoft Entra services. During this propagation period, some device sign-ins might use the previous configuration."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "  If the previous configuration doesn't include the user in MDM user scope, Windows might complete the Microsoft Entra join without initiating Intune enrollment. Intune enrollment restrictions aren't evaluated when no enrollment request is made."
+              },
+              {
+                "kind": "added",
+                "text": ""
+              },
+              {
+                "kind": "added",
+                "text": "  Before starting Windows device joins that depend on the updated scope, allow time for the change to take effect. This includes joins during the out-of-box experience (OOBE)."
+              },
+              {
+                "kind": "context",
+                "text": ""
+              },
+              {
+                "kind": "context",
+                "text": "## Known issues"
+              },
+              {
+                "kind": "context",
+                "text": ""
+              }
+            ]
+          }
+        ],
+        "truncated": false
+      },
+      "metadata_changes": [
+        {
+          "field": "ai-usage",
+          "label": "ai-usage",
+          "before": null,
+          "after": "ai-assisted",
+          "first_captured": false
+        },
+        {
+          "field": "ms.custom",
+          "label": "Custom classifications",
+          "before": null,
+          "after": "msecd-doc-authoring-1033",
+          "first_captured": false
+        },
+        {
+          "field": "ms.date",
+          "label": "Document date",
+          "before": "2026-03-06T00:00:00Z",
+          "after": "2026-12-21T00:00:00Z",
+          "first_captured": false
+        }
+      ],
+      "metadata_baseline": false
+    },
     {
       "id": "30e77c94fe82-c09155958a2b",
       "observed_at": "2026-12-22T02:34:33Z",
@@ -29745,61 +29883,6 @@
           "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/reset/local-autopilot-reset",
           "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/reset/local-autopilot-reset.md",
           "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/reset/local-autopilot-reset.md"
-        }
-      ],
-      "lines_added": 2,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "author",
-          "label": "Author",
-          "before": "iceorbital",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.author",
-          "label": "Microsoft owner",
-          "before": "acabello",
-          "after": "madakeva",
-          "first_captured": false
-        },
-        {
-          "field": "ms.reviewer",
-          "label": "ms.reviewer",
-          "before": "madakeva",
-          "after": null,
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "926de72a7b87-f9b6992ea64b",
-      "observed_at": "2026-11-13T02:34:34Z",
-      "observed_date": "2026-11-13",
-      "commit_sha": "926de72a7b875f220c7183b9361a0634f7b2334a",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/926de72a7b875f220c7183b9361a0634f7b2334a",
-      "title": "Reset devices with remote Windows Autopilot Reset",
-      "summary": "Document metadata changed. Article text is unchanged. Expand to see the fields and values.",
-      "kind": "metadata",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Windows Autopilot",
-      "area": "Tutorial",
-      "minor": true,
-      "summary_source": "automatic",
-      "before": "",
-      "after": "",
-      "excerpts_truncated": false,
-      "articles": [
-        {
-          "path": "autopilot/tutorial/reset/remote-autopilot-reset.md",
-          "title": "Reset devices with remote Windows Autopilot Reset",
-          "url": "https://learn.microsoft.com/en-us/autopilot/tutorial/reset/remote-autopilot-reset",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/93b34c561688a0a071d473992fc161aefdbdc39b/autopilot/tutorial/reset/remote-autopilot-reset.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/926de72a7b875f220c7183b9361a0634f7b2334a/autopilot/tutorial/reset/remote-autopilot-reset.md"
         }
       ],
       "lines_added": 2,
