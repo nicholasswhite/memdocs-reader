@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T02:36:11.714883Z",
-  "latest_commit_at": "2026-12-24T02:35:55Z",
+  "generated_at": "2026-12-31T02:36:11.473962Z",
+  "latest_commit_at": "2026-12-31T02:35:55Z",
   "history_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commits/main/",
   "archive_url": "https://github.com/nicholasswhite/memdocs/tree/4b5429df8b47046c6b251e572ee61199fb5d4a5d",
   "baseline": {
@@ -11,11 +11,42 @@
     "note": "Initial article and image captures are excluded from this feed. The preserved source archive is from September 2, 2026."
   },
   "note": "Dates describe tracker observations, not private Microsoft editing times. Captured content can include reconstruction and media maintenance. Excerpts show exact changed text, with unchanged context for insertion-only edits; they are not a complete article comparison.",
-  "total_updates": 11406,
+  "total_updates": 11407,
   "loaded_updates": 500,
   "truncated": true,
   "selection_note": "Recent metadata changes are included alongside reserved space for article updates. Complete history remains on GitHub.",
   "updates": [
+    {
+      "id": "c1db19dbf0d9-d23df378d4ce",
+      "observed_at": "2026-12-31T02:35:55Z",
+      "observed_date": "2026-12-31",
+      "commit_sha": "c1db19dbf0d905c52bee4792d535cc6f5f5efc10",
+      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/c1db19dbf0d905c52bee4792d535cc6f5f5efc10",
+      "title": "Microsoft Tunnel for MAM iOS SDK Developer Guide",
+      "summary": "The captured documentation changed in “MicrosoftTunnelAPI methods”. Compare the actual removed and added wording below.",
+      "kind": "updated",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "product": "Intune",
+      "area": "Developer",
+      "minor": false,
+      "summary_source": "automatic",
+      "before": "> [!WARNING]\n>\n> Don't use debug keys in deployed apps. The keys can log and show user identifiable information and security data.\n\nIntegrating the SDK doesn't automatically enable logging. The developer must add the appropriate code to implement the logging delegate framework and make the appropriate logging calls. The specific implementation varies depending on the SDK and the developer's requirements.",
+      "after": "The Tunnel for MAM SDK exposes a logging callback for customers to collect and process logs. The developer must add the appropriate code to implement the logging delegate framework and make the appropriate logging calls. The specific implementation varies depending on the SDK and the developer's requirements.",
+      "excerpts_truncated": false,
+      "articles": [
+        {
+          "path": "intune/developer/app-sdk/tunnel-mam-ios.md",
+          "title": "Microsoft Tunnel for MAM iOS SDK Developer Guide",
+          "url": "https://learn.microsoft.com/en-us/intune/developer/app-sdk/tunnel-mam-ios",
+          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/d3c7e9a3511faf9b6fd4d850c554c8661ef2b564/intune/developer/app-sdk/tunnel-mam-ios.md",
+          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/c1db19dbf0d905c52bee4792d535cc6f5f5efc10/intune/developer/app-sdk/tunnel-mam-ios.md"
+        }
+      ],
+      "lines_added": 1,
+      "lines_removed": 5
+    },
     {
       "id": "d3c7e9a3511f-78fe8229458e",
       "observed_at": "2026-12-24T02:35:55Z",
@@ -25505,61 +25536,6 @@
           "field": "ms.date",
           "label": "Document date",
           "before": "2026-10-29T00:00:00Z",
-          "after": "2026-11-13T00:00:00Z",
-          "first_captured": false
-        }
-      ],
-      "metadata_baseline": false
-    },
-    {
-      "id": "37c0b091f8ac-babe4aab54c5",
-      "observed_at": "2026-11-16T20:33:23Z",
-      "observed_date": "2026-11-16",
-      "commit_sha": "37c0b091f8ac3e7f71c56988452907c0bb02f7fa",
-      "commit_url": "https://github.com/nicholasswhite/memdocs-change-tracker/commit/37c0b091f8ac3e7f71c56988452907c0bb02f7fa",
-      "title": "App Protection Policy Settings for Windows",
-      "summary": "The captured documentation changed in “Data protection”. Compare the actual removed and added wording below.",
-      "kind": "updated",
-      "platforms": [
-        "Windows"
-      ],
-      "product": "Intune",
-      "area": "App Management",
-      "minor": false,
-      "summary_source": "automatic",
-      "before": "| **Receive data from** | Select one of the following options to specify the sources org users can receive data from:   - **All sources**: Org users can open data from any account, document, location, or application into the org context. - **No sources**: Org users can't open data from external accounts, documents, locations, or applications into the org context. **NOTE**: For Microsoft Edge, **No sources** controls file upload behavior either via drag and drop or the file open dialog. Local file viewing and sharing files between sites/tabs is blocked. | **All sources** |\n| **Send org data to** | Select one of the following options to specify the destinations org users can send data to:   - **All destinations**: Org users can send org data to any account, document, location, or application. - **No destinations**: Org users can't send org data to external accounts, documents, locations, or applications from the org context. **NOTE**: For Microsoft Edge, **No destinations** blocks file download. This means sharing files between sites/tabs are blocked. | **All destinations** |",
-      "after": "| **Receive data from** | Select one of the following options to specify the sources org users can receive data from:   - **All sources**: Org users can open data from any account, document, location, or application into the org context. - **No sources**: Org users can't open data from external accounts, documents, locations, or applications into the org context. **NOTE**: For Microsoft Edge, **No sources** controls file upload behavior either via drag and drop or the file open dialog. Local file viewing and sharing files between sites/tabs is blocked. - **Selected apps**: Org users can open data only from allowed data sources into the org context. | **All sources** |\n| **Allowed data sources** | Select one of the following options to specify the sources org users can receive data from:   - **No sources**: Org users can't open data from external accounts, documents, locations, or applications into the org context. - **OneDrive for Business**: Org users can open data only from OneDrive for Business into the org context. Support for this setting will be introduced in a Microsoft Edge update to be released in the first quarter of calendar year 2027. Users will need that version or a later version for this setting to apply. This page will be updated with the specific version number when it becomes available. | **No sources** |\n| **Send org data to** | Select one of the following options to specify the destinations org users can send data to:   - **All destinations**: Org users can send org data to any account, document, location, or application. - **No destinations**: Org users can't send org data to external accounts, documents, locations, or applications from the org context. **NOTE**: For Microsoft Edge, **No destinations** blocks file download. This means sharing files\n[Excerpt shortened — open the full change for the rest.]",
-      "excerpts_truncated": true,
-      "articles": [
-        {
-          "path": "intune/app-management/protection/ref-settings-windows.md",
-          "title": "App Protection Policy Settings for Windows",
-          "url": "https://learn.microsoft.com/en-us/intune/app-management/protection/ref-settings-windows",
-          "old_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/04407243c231eb8da4488e3314ea89be98bbcebd/intune/app-management/protection/ref-settings-windows.md",
-          "new_url": "https://github.com/nicholasswhite/memdocs-change-tracker/blob/37c0b091f8ac3e7f71c56988452907c0bb02f7fa/intune/app-management/protection/ref-settings-windows.md"
-        }
-      ],
-      "lines_added": 7,
-      "lines_removed": 3,
-      "metadata_changes": [
-        {
-          "field": "ai-usage",
-          "label": "ai-usage",
-          "before": null,
-          "after": "ai-assisted",
-          "first_captured": false
-        },
-        {
-          "field": "ms.custom",
-          "label": "Custom classifications",
-          "before": null,
-          "after": "msecd-doc-authoring-1032",
-          "first_captured": false
-        },
-        {
-          "field": "ms.date",
-          "label": "Document date",
-          "before": "2025-11-06T00:00:00Z",
           "after": "2026-11-13T00:00:00Z",
           "first_captured": false
         }
